@@ -8,6 +8,7 @@ import { getPost, listPosts, postLanguages, publishedSlugs } from "@/lib/blog";
 import { LOCALES, LOCALE_TAGS, isLocale, localePath, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT } from "@/lib/i18n/t";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -113,7 +114,7 @@ export default async function BlogPost({ params }: Props) {
           </ul>
         </section>
       )}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </article>
   );
 }

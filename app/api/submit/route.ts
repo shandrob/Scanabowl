@@ -13,6 +13,15 @@ export const runtime = "nodejs";
 const hits = new Map<string, { n: number; reset: number }>();
 function limited(ip: string): boolean {
   const now = Date.now();
+  if (hits.size > 10_000) {
+    for (const [k, v] of hits) {
+      if (v.reset < now) hits.delete(k);
+    }
+    if (hits.size > 10_000) {
+      const oldest = hits.keys().next().value;
+      if (oldest !== undefined) hits.delete(oldest);
+    }
+  }
   const h = hits.get(ip);
   if (!h || h.reset < now) {
     hits.set(ip, { n: 1, reset: now + 3600_000 });
@@ -23,6 +32,25 @@ function limited(ip: string): boolean {
 }
 
 export async function POST(req: Request) {
+  if ((req.headers.get("sec-fetch-site") ?? "").toLowerCase() === "cross-site") {
+    return NextResponse.json({ ok: false, error: "forbidden" }, { status: 403 });
+  }
+  const origin = req.headers.get("origin");
+  const host = req.headers.get("host");
+  if (origin && host) {
+    try {
+      if (new URL(origin).host.toLowerCase() !== host.toLowerCase()) {
+        return NextResponse.json({ ok: false, error: "forbidden" }, { status: 403 });
+      }
+    } catch {
+      return NextResponse.json({ ok: false, error: "forbidden" }, { status: 403 });
+    }
+  }
+  const ct = (req.headers.get("content-type") ?? "").toLowerCase();
+  if (!ct.includes("application/json")) {
+    return NextResponse.json({ ok: false, error: "invalid" }, { status: 415 });
+  }
+
   let body: unknown;
   try {
     body = await req.json();
@@ -31,12 +59,17 @@ export async function POST(req: Request) {
   }
   const b = body as Record<string, unknown>;
 
-  // bots fill the hidden field or submit within a second of loading the page
+  // bots fill the hidden field or submit within a second of loading the page (or omit ts)
   if (typeof b.website === "string" && b.website.trim() !== "") return NextResponse.json({ ok: true });
   const loaded = Number(b.ts);
-  if (Number.isFinite(loaded) && Date.now() - loaded < 2500) return NextResponse.json({ ok: false, error: "too_fast" }, { status: 429 });
+  if (!Number.isFinite(loaded) || Date.now() - loaded < 2500) {
+    return NextResponse.json({ ok: false, error: "too_fast" }, { status: 429 });
+  }
 
-  const ip = (req.headers.get("x-forwarded-for") ?? "unknown").split(",")[0].trim();
+  const ip =
+    req.headers.get("x-vercel-forwarded-for")?.split(",")[0].trim() ||
+    req.headers.get("x-real-ip")?.trim() ||
+    (req.headers.get("x-forwarded-for") ?? "unknown").split(",")[0].trim();
   if (limited(ip)) return NextResponse.json({ ok: false, error: "rate" }, { status: 429 });
 
   const parsed = parseSubmission(body);

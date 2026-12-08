@@ -23,10 +23,12 @@ export function Rich({ text }: { text: string }) {
             <a key={i} href={href}>
               {label}
             </a>
-          ) : (
+          ) : href.startsWith("/") && !href.startsWith("//") ? (
             <Link key={i} href={href}>
               {label}
             </Link>
+          ) : (
+            <Fragment key={i}>{label}</Fragment>
           );
         }
         return <Fragment key={i}>{part}</Fragment>;

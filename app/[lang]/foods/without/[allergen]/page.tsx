@@ -12,6 +12,7 @@ import { isLocale, localePath, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT } from "@/lib/i18n/t";
 import { pageMeta } from "@/lib/meta";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 export const revalidate = false;
@@ -181,7 +182,7 @@ export default async function AllergenFreePage({ params }: Props) {
         searchPlaceholder={t("allergenPages.searchPlaceholder", { allergen: allergenLower })}
       />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </div>
   );
 }

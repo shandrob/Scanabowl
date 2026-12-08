@@ -1,9 +1,9 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
-import matter from "gray-matter";
 import { marked } from "marked";
 import { DEFAULT_LOCALE, LOCALES, type Locale } from "./i18n/config";
+import { safeHref, safeMatter } from "./security";
 
 /**
  * Blog posts are plain Markdown files:
@@ -64,7 +64,7 @@ function coverUrl(slug: string, cover: unknown): string | undefined {
 function readFile(slug: string, lang: Locale) {
   const file = path.join(DIR, slug, `${lang}.md`);
   if (!fs.existsSync(file)) return null;
-  const { data, content } = matter(fs.readFileSync(file, "utf8"));
+  const { data, content } = safeMatter(fs.readFileSync(file, "utf8"));
   const date = toDate(data.date);
   if (!date || !data.title) return null;
   return { data, content, date };
@@ -109,10 +109,17 @@ export function getPost(lang: Locale, slug: string, now = new Date()): Post | nu
   const b = build(slug, lang, now);
   if (!b) return null;
   const renderer = new marked.Renderer();
+  renderer.html = () => "";
+  const origLink = renderer.link.bind(renderer);
+  renderer.link = (token) => {
+    const safe = safeHref(token.href);
+    return safe ? origLink({ ...token, href: safe }) : token.text;
+  };
   const image = renderer.image.bind(renderer);
   renderer.image = (token) => {
-    const href = token.href && !/^(https?:)?\/\//.test(token.href) && !token.href.startsWith("/") ? `/blog-images/${slug}/${token.href.replace(/\.(png|jpe?g)$/i, ".webp")}` : token.href;
-    return image({ ...token, href });
+    const rawHref = token.href && !/^(https?:)?\/\//.test(token.href) && !token.href.startsWith("/") ? `/blog-images/${slug}/${token.href.replace(/\.(png|jpe?g)$/i, ".webp")}` : token.href;
+    const safe = safeHref(rawHref);
+    return safe ? image({ ...token, href: safe }) : "";
   };
   const html = marked.parse(b.content, { renderer, async: false }) as string;
   return { ...b.meta, html };

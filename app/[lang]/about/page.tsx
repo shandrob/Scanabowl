@@ -9,6 +9,7 @@ import { isLocale, localePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createRaw, createT } from "@/lib/i18n/t";
 import { pageMeta } from "@/lib/meta";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -61,7 +62,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
 
       <SupportBanner lang={lang} t={t} />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </div>
   );
 }

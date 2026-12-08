@@ -12,6 +12,7 @@ import { alternateLanguages, isLocale, localePath, type Locale } from "@/lib/i18
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT } from "@/lib/i18n/t";
 import { speciesLabel } from "@/lib/labels";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 /**
@@ -190,7 +191,7 @@ export default async function GuidePage({ params }: Props) {
         </section>
       )}
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </div>
   );
 }

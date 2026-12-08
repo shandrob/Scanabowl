@@ -21,6 +21,7 @@ import { alternateLanguages, isLocale, localePath, type Locale } from "@/lib/i18
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT, type TFunction } from "@/lib/i18n/t";
 import { foodTypeLabel, speciesLabel, stageLabel } from "@/lib/labels";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 /**
@@ -290,7 +291,7 @@ export default async function ProductPage({ params }: Props) {
         </aside>
       </div>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </div>
   );
 }
@@ -298,11 +299,12 @@ export default async function ProductPage({ params }: Props) {
 /** Credit required by the licence of photos from open sources (e.g. Open Pet Food Facts, CC BY-SA 3.0). */
 function PhotoCredit({ credit, t }: { credit: ImageCredit; t: TFunction }) {
   const [before, after] = t("product.photoCredit", { license: credit.license }).split("{source}");
+  const safeCreditUrl = credit.url && /^https:\/\//i.test(credit.url) ? credit.url : null;
   return (
     <>
       {before}
-      {credit.url ? (
-        <a href={credit.url} rel="noopener" className="underline underline-offset-2 hover:text-ink">{credit.source}</a>
+      {safeCreditUrl ? (
+        <a href={safeCreditUrl} rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">{credit.source}</a>
       ) : (
         credit.source
       )}

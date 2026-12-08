@@ -11,6 +11,7 @@ import { alternateLanguages, isLocale, localePath, type Locale } from "@/lib/i18
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT } from "@/lib/i18n/t";
 import { foodTypeLabel } from "@/lib/labels";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 /**
@@ -310,7 +311,7 @@ export default async function BrandPage({ params }: Props) {
         </p>
       </div>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     </div>
   );
 }

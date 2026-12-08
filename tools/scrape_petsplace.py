@@ -208,7 +208,8 @@ def parse_product(html: str, url: str) -> dict[str, str] | None:
         if table.get(label):
             attrs[key] = table[label]
     ld = json_ld_product(soup)
-    ean = attrs.get("ean") or str(ld.get("gtin13") or "") or ean_from_url(url)
+    raw_ean = attrs.get("ean") or str(ld.get("gtin13") or "") or ean_from_url(url)
+    ean = re.sub(r"\D+", "", str(raw_ean))
     name = clean(str(ld.get("name") or ""))
     if not name and soup.title:
         name = clean(soup.title.get_text().split("|")[0])
@@ -306,12 +307,13 @@ def main() -> None:
                 done.add(url)
                 continue
             if args.images and row["ean"]:
+                safe_ean = re.sub(r"\D+", "", str(row["ean"]))
                 img = BeautifulSoup(html, "lxml").find("meta", property="og:image")
-                if img and img.get("content"):
+                if safe_ean and img and img.get("content"):
                     try:
                         data = session.get(img["content"], timeout=40).content
                         (DB / "images").mkdir(exist_ok=True)
-                        (DB / "images" / f"{row['ean'].zfill(13)}.jpg").write_bytes(data)
+                        (DB / "images" / f"{safe_ean.zfill(13)}.jpg").write_bytes(data)
                     except requests.RequestException:
                         pass
             writer.writerow(row)

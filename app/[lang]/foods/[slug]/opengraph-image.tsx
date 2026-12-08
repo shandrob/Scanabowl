@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { notFound } from "next/navigation";
 import { getProduct } from "@/lib/data/products";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
@@ -35,8 +36,10 @@ function tagline(lang: Locale): string {
 
 export default async function OpenGraphImage({ params }: { params: Promise<{ lang: string; slug: string }> }) {
   const { lang: rawLang, slug } = await params;
-  const lang: Locale = isLocale(rawLang) ? rawLang : "nl";
+  if (!isLocale(rawLang)) notFound();
+  const lang: Locale = rawLang;
   const p = await getProduct(slug);
+  if (!p) notFound();
   const t = createT(await getDictionary(lang));
 
   const name = p?.name ?? "Scanabowl";

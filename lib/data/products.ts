@@ -24,6 +24,7 @@ async function table(species: Species): Promise<Map<string, ProductDetail>> {
 }
 
 export async function getProduct(slug: string): Promise<ProductDetail | null> {
+  if (!Object.hasOwn(slugMap, slug)) return null;
   const species = (slugMap as Record<string, Species>)[slug];
   if (!species) return null;
   return (await table(species)).get(slug) ?? null;

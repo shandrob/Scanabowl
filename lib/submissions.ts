@@ -54,6 +54,34 @@ const MAX_PHOTO_CHARS = 950_000;
 const MAX_PHOTOS_TOTAL_CHARS = 3_800_000;
 const BASE64_RE = /^[A-Za-z0-9+/]+={0,2}$/;
 
+function hasImageMagic(type: string, b64: string): boolean {
+  const head = Buffer.from(b64.slice(0, 24), "base64");
+  if (type === "image/jpeg") {
+    return head.length >= 3 && head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff;
+  }
+  if (type === "image/png") {
+    return (
+      head.length >= 8 &&
+      head[0] === 0x89 &&
+      head[1] === 0x50 &&
+      head[2] === 0x4e &&
+      head[3] === 0x47 &&
+      head[4] === 0x0d &&
+      head[5] === 0x0a &&
+      head[6] === 0x1a &&
+      head[7] === 0x0a
+    );
+  }
+  if (type === "image/webp") {
+    return (
+      head.length >= 12 &&
+      head.subarray(0, 4).toString("ascii") === "RIFF" &&
+      head.subarray(8, 12).toString("ascii") === "WEBP"
+    );
+  }
+  return false;
+}
+
 function cleanPhotos(raw: unknown): { photos: PhotoAttachment[]; ok: boolean } {
   if (raw === undefined || raw === null) return { photos: [], ok: true };
   if (!Array.isArray(raw) || raw.length > MAX_PHOTOS) return { photos: [], ok: false };
@@ -63,7 +91,7 @@ function cleanPhotos(raw: unknown): { photos: PhotoAttachment[]; ok: boolean } {
     const r = (item && typeof item === "object" ? item : {}) as Record<string, unknown>;
     const type = typeof r.type === "string" ? r.type : "";
     const data = typeof r.data === "string" ? r.data : "";
-    if (!/^image\/(jpeg|png|webp)$/.test(type) || !data || data.length > MAX_PHOTO_CHARS || !BASE64_RE.test(data)) return { photos: [], ok: false };
+    if (!/^image\/(jpeg|png|webp)$/.test(type) || !data || data.length > MAX_PHOTO_CHARS || !BASE64_RE.test(data) || !hasImageMagic(type, data)) return { photos: [], ok: false };
     total += data.length;
     const ext = type === "image/png" ? "png" : type === "image/webp" ? "webp" : "jpg";
     const base = (typeof r.name === "string" ? r.name : "").replace(/\.[^.]*$/, "").replace(/[^A-Za-z0-9_-]+/g, "-").slice(0, 40) || "foto";
@@ -182,40 +210,46 @@ const CATEGORY_NL: Record<Category, string> = {
   supplement: "Supplement",
 };
 
+const csvSafe = (v: string) => (/^[=+\-@\t\r]/.test(v) ? `'${v}` : v);
+
 /** One CSV line per product in the master-database format, ready to paste into database/manual/*.csv */
 export function toCsvRows(s: Submission): string {
   const source = s.kind === "brand" ? "brand" : "user";
-  const rows = s.products.map((p) => ({
-    ean: p.ean,
-    naam: p.name,
-    merk: p.brand || s.company?.name || "",
-    doeldier: SPECIES_NL[p.species],
-    voertype: TYPE_NL[p.foodType],
-    levensfase: STAGE_NL[p.lifeStage],
-    categorie: CATEGORY_NL[p.category],
-    ingredienten: p.ingredients,
-    analyse: p.analysis,
-    verpakking: p.pack,
-    prijs: "",
-    bol_url: "",
-    afbeelding: "",
-    bron: source,
-    url: p.url,
-    opmerking: s.kind === "brand" ? `Ingezonden door ${s.company?.name ?? ""} (${s.email}) - nog controleren` : "Ingezonden door bezoeker - nog controleren",
-  }));
+  const rows = s.products.map((p) => {
+    const rawRow = {
+      ean: p.ean,
+      naam: p.name,
+      merk: p.brand || s.company?.name || "",
+      doeldier: SPECIES_NL[p.species],
+      voertype: TYPE_NL[p.foodType],
+      levensfase: STAGE_NL[p.lifeStage],
+      categorie: CATEGORY_NL[p.category],
+      ingredienten: p.ingredients,
+      analyse: p.analysis,
+      verpakking: p.pack,
+      prijs: "",
+      bol_url: "",
+      afbeelding: "",
+      bron: source,
+      url: p.url,
+      opmerking: s.kind === "brand" ? `Ingezonden door ${s.company?.name ?? ""} (${s.email}) - nog controleren` : "Ingezonden door bezoeker - nog controleren",
+    };
+    return Object.fromEntries(Object.entries(rawRow).map(([k, v]) => [k, csvSafe(v)]));
+  });
   return stringify(rows, { columns: MASTER_COLUMNS, delimiter: ";", quoted_string: true });
 }
 
 export const esc = (v: string) => v.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
 
 export function subject(s: Submission): string {
+  const clean = (v: string) => v.replace(/[\r\n]+/g, " ").trim();
   switch (s.kind) {
     case "product":
-      return `[Scanabowl] Productsuggestie: ${s.products[0]?.brand ?? ""} ${s.products[0]?.name ?? ""}`.trim();
+      return clean(`[Scanabowl] Productsuggestie: ${s.products[0]?.brand ?? ""} ${s.products[0]?.name ?? ""}`);
     case "brand":
-      return `[Scanabowl] MERK-inzending: ${s.company?.name ?? ""} (${s.products.length} product${s.products.length === 1 ? "" : "en"})`;
+      return clean(`[Scanabowl] MERK-inzending: ${s.company?.name ?? ""} (${s.products.length} product${s.products.length === 1 ? "" : "en"})`);
     case "report":
-      return `[Scanabowl] Foutmelding: ${s.reportName ?? s.reportRef ?? ""}`;
+      return clean(`[Scanabowl] Foutmelding: ${s.reportName ?? s.reportRef ?? ""}`);
     default:
       return "[Scanabowl] Bericht via contactformulier";
   }

@@ -11,7 +11,8 @@ import { LOCALES, LOCALE_COOKIE, LOCALE_NAMES, localePath, stripLocale } from "@
 import { usePets } from "@/lib/pets/store";
 
 function rememberLanguage(l: string) {
-  document.cookie = `${LOCALE_COOKIE}=${l}; path=/; max-age=31536000; samesite=lax`;
+  const secure = typeof window !== "undefined" && window.location.protocol === "https:" ? "; secure" : "";
+  document.cookie = `${LOCALE_COOKIE}=${l}; path=/; max-age=31536000; samesite=lax${secure}`;
 }
 
 const NAV = [

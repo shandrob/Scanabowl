@@ -120,7 +120,7 @@ describe("supplements", () => {
 });
 
 describe("photo attachments", () => {
-  const photo = (data = "QUJD", type = "image/jpeg") => ({ name: "voorkant.HEIC", type, data });
+  const photo = (data = "/9j/QUJD", type = "image/jpeg") => ({ name: "voorkant.HEIC", type, data });
   const base = { kind: "product", products: [{ name: "Testvoer Kip", brand: "Test" }] };
   it("accepts up to four photos and names them safely", () => {
     const r = parseSubmission({ ...base, photos: [photo(), photo()], photoPermission: true });
@@ -134,7 +134,8 @@ describe("photo attachments", () => {
   it("rejects too many, too large or non-image files", () => {
     expect(parseSubmission({ ...base, photos: [photo(), photo(), photo(), photo(), photo()] }).ok).toBe(false);
     expect(parseSubmission({ ...base, photos: [photo("A".repeat(1_000_000))] }).ok).toBe(false);
-    expect(parseSubmission({ ...base, photos: [photo("QUJD", "application/pdf")] }).ok).toBe(false);
+    expect(parseSubmission({ ...base, photos: [photo("/9j/QUJD", "application/pdf")] }).ok).toBe(false);
+    expect(parseSubmission({ ...base, photos: [photo("QUJD", "image/jpeg")] }).ok).toBe(false);
     expect(parseSubmission({ ...base, photos: [photo("<script>")] }).ok).toBe(false);
   });
   it("ignores photos on the contact form", () => {

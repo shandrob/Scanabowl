@@ -17,6 +17,7 @@ import { LOCALE_TAGS, alternateLanguages, isLocale, localePath } from "@/lib/i18
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createRaw, createT } from "@/lib/i18n/t";
 import { Rich } from "@/components/ui/Rich";
+import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -568,7 +569,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(faqLd) }} />
       <span className="hidden">{SITE.name}</span>
     </>
   );
