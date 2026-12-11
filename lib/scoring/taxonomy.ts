@@ -61,7 +61,7 @@ export function speciesIn(text: string): string[] {
 const FAT_RE = /(?<!ont)(vet|vetten|olie|oil|fat|fats|fett|graisse|huile)(?![a-z])/;
 const MEAL_RE = /(meel|meal|gedroogd|gedehydreerd|dehydrat|dried|getrocknet|deshydrat|poeder|powder)/;
 const HYDRO_RE = /(gehydrolyseerd|hydrolys|hydroliz|extract|digest|eiwit|protein|eiweiss|proteine)/;
-const BROTH_RE = /(bouillon|broth|brodo|fond(?![a-z])|jus(?![a-z]))/;
+const BROTH_RE = /(bouillon|broth|brodo|fond(?![a-z])|jus(?![a-z])|bruhe|sud(?![a-z]))/;
 
 const GENERIC_ANIMAL_RE = new RegExp(
   [
@@ -116,7 +116,7 @@ const FIBRE_RE = /(cellulose|houtvezel\w*|bietenpulp|beet pulp|betterave|pulp(?!
 const PREBIOTIC_RE = /(inulin\w*|cichorei\w*|chicory|chicoree|fos(?![a-z])|fructo|oligosacchar\w*|mos(?![a-z])|manno)/;
 const TUBER_RE = /(zetmeel|starch|starke|amidon|tapioca|cassave|cassava|maniok|quinoa|boekweit|buckwheat|amarant\w*|topinamboer)/;
 const BOTANICAL_RE = /(kruiden|herbs?(?![a-z])|kraeuter|kruidenmix|rozemarijn|rosemary|yucca|brandnetel|kamille|heermoes|mariadistel|sint-?janskruid|weegbree|pepermunt|munt(?![a-z])|peterselie|parsley|dille|salie|tijm|kurkuma|turmeric|curcuma|gember|ginger|ginseng|aloe|paardenbloem|dandelion|tagetes|kurkuma|extract)/;
-const VEG_FRUIT_RE = /(wortel\w*|peen(?![a-z])|carrot\w*|pompoen\w*|pumpkin|kurbis|courgette\w*|spinazie|spinach|broccoli|tomaat|tomaten\w*|tomato\w*|biet(?![a-z])|bieten|rode biet|appel\w*|apple|cranberr\w*|veenbes\w*|bosbes\w*|blueberr\w*|banaan|banana|kokos\w*|coconut|zeewier|seaweed|kelp|alg(?:en)?(?![a-z])|spirulina|chlorella|komkommer|selderij|celery|pastinaak|groente\w*|vegetable\w*|gemuse|legumes verts|fruit\w*|mango|papaya|granaatappel|sinaasappel|citrus|peer(?![a-z])|pear|aardbei\w*|kool(?![a-z])|kale|boerenkool|lijnzaad|flax\w*|chia|hennepzaad|hemp|sesam\w*|zaden|seeds?(?![a-z])|kelp|noten|nuts?(?![a-z]))/;
+const VEG_FRUIT_RE = /(wortel\w*|karotte\w*|peen(?![a-z])|carrot\w*|pompoen\w*|pumpkin|kurbis|courgette\w*|spinazie|spinach|broccoli|tomaat|tomaten\w*|tomato\w*|biet(?![a-z])|bieten|rode biet|appel\w*|apple|cranberr\w*|veenbes\w*|bosbes\w*|blueberr\w*|bessen|beeren|berr(?:y|ies)|banaan|banana|kokos\w*|coconut|zeewier|seaweed|kelp|alg(?:en)?(?![a-z])|spirulina|chlorella|komkommer|selderij|celery|pastinaak|groente\w*|vegetable\w*|gemuse|legumes verts|fruit\w*|mango|papaya|granaatappel|sinaasappel|citrus|peer(?![a-z])|pear|aardbei\w*|kool(?![a-z])|kale|boerenkool|lijnzaad|flax\w*|chia|hennepzaad|hemp|sesam\w*|zaden|seeds?(?![a-z])|kelp|noten|nuts?(?![a-z]))/;
 
 // ---------------------------------------------------------------------------
 // The classifier
@@ -218,6 +218,7 @@ export function classifyIngredient(rawName: string, sub = ""): IngredientInfo {
     // "granen (tarwe, mais)" style tokens are not animal; a lone species word wins
     return animalForm(t, u, animal.id, animal.clarity);
   }
+  if (BROTH_RE.test(t)) return info("broth", 0.02, 0.5);
 
   // 6. Unspecified animal ingredients
   if (ANIMAL_FAT_GENERIC_RE.test(t)) return info("animal_fat", 0, 0);

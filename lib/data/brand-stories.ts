@@ -272,6 +272,15 @@ export const BRAND_STORIES: Record<string, BrandEditorial> = {
       fr: "Wellness CORE est la gamme sans céréales et riche en protéines de Wellness Pet Company pour chiens et chats, avec de la viande ou du poisson frais en premier ingrédient.",
     },
   },
+  "herzblut-tiernahrung": {
+    origin: "DE",
+    text: {
+      nl: "Herzblut Tiernahrung is een Duits familiebedrijf uit Beieren dat natvoer voor honden produceert met een hoog vleesgehalte, bouillon en een korte, transparante ingrediëntenlijst zonder suiker of soja.",
+      en: "Herzblut Tiernahrung is a Bavarian family-owned German brand producing wet dog foods with a high meat share, natural broth and short, transparent ingredient lists free from added sugar and soy.",
+      de: "Herzblut Tiernahrung ist ein bayerischer Familienbetrieb, der Nassfutter für Hunde mit hohem Fleischanteil, eigenem Sud und kurzer, offener Deklaration ohne Zuckerzusatz oder Soja herstellt.",
+      fr: "Herzblut Tiernahrung est une entreprise familiale bavaroise proposant des aliments humides pour chiens riches en viande, préparés avec du bouillon et une liste d'ingrédients courte et transparente sans sucre ajouté ni soja.",
+    },
+  },
 };
 
 export interface SharedProducer {

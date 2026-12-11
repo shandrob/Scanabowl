@@ -465,6 +465,9 @@ const DICT: Record<string, Quad> = {
   "leverhydrolysaat": ["leverhydrolysaat", "liver hydrolysate", "Leberhydrolysat", "hydrolysat de foie"],
   "bouillon": ["bouillon", "broth", "Brühe", "bouillon"],
   "broth": ["bouillon", "broth", "Brühe", "bouillon"],
+  "runderbouillon": ["runderbouillon", "beef broth", "Rinderbrühe", "bouillon de bœuf"],
+  "lamsbouillon": ["lamsbouillon", "lamb broth", "Lammbrühe", "bouillon d'agneau"],
+  "wildbouillon": ["wildbouillon", "game broth", "Wildbrühe", "bouillon de gibier"],
   "hydrolysaat van dierlijke eiwitten": [
     "hydrolysaat van dierlijke eiwitten",
     "hydrolysed animal proteins",
@@ -1046,6 +1049,7 @@ const DICT: Record<string, Quad> = {
   "dried cranberries": ["gedroogde cranberries", "dried cranberries", "getrocknete Cranberrys", "canneberges séchées"],
 
   "bosbessen": ["bosbessen", "blueberries", "Heidelbeeren", "myrtilles"],
+  "bessen": ["bessen", "berries", "Beeren", "baies"],
   "blauwe bessen": ["blauwe bessen", "blueberries", "Heidelbeeren", "myrtilles"],
   "blueberries": ["blauwe bessen", "blueberries", "Heidelbeeren", "myrtilles"],
   "verse bosbessen": ["verse bosbessen", "fresh blueberries", "frische Heidelbeeren", "myrtilles fraîches"],
