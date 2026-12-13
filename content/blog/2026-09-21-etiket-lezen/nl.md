@@ -1,7 +1,8 @@
 ---
 title: "Etiket lezen in 5 minuten: zo zie je wat er echt in het voer zit"
 description: "Waarom “verse kip” als eerste ingrediënt minder zegt dan je denkt, hoe je de analyse omrekent naar droge stof en waar je op moet letten."
-date: 2026-09-21
+date: 2026-09-21
+
 cover: cover.png
 tags: [etiket, ingrediënten, uitleg]
 ---
@@ -46,6 +47,6 @@ Alleen **volledig** voer mag de enige voeding van je dier zijn. “Aanvullend vo
 
 Een ingrediëntenlijst zegt niets over verteerbaarheid, kwaliteitscontrole of of het voer in voedingsproeven is getest. De World Small Animal Veterinary Association (WSAVA) stelt dat een lijst alleen geen garantie geeft voor de kwaliteit van de gebruikte grondstoffen. Vraag bij twijfel de fabrikant naar zijn kwaliteitscontrole en of er een gekwalificeerd voedingsdeskundige bij de receptuur betrokken is.
 
-## Laat Scanabowl het rekenwerk doen
+## Laat ScanABowl het rekenwerk doen
 
-Op Scanabowl doen we stap 1 t/m 5 automatisch voor je: we schatten de ingrediëntenverhoudingen, rekenen naar droge stof en energie, en vergelijken met FEDIAF. Op de pagina [Zo scoren wij](/nl/how-we-score) staat precies hoe.
+Op ScanABowl doen we stap 1 t/m 5 automatisch voor je: we schatten de ingrediëntenverhoudingen, rekenen naar droge stof en energie, en vergelijken met FEDIAF. Op de pagina [Zo scoren wij](/nl/how-we-score) staat precies hoe.

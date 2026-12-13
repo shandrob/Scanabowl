@@ -25,7 +25,7 @@ Votre animal a l’estomac sensible, ou vous passez des croquettes à la pâtée
 
 ## Attention à la portion
 
-Un nouvel aliment contient presque jamais exactement le même nombre de calories pour 100 grammes que l’ancien. Les croquettes tournent généralement autour de 350 à 400 kcal pour 100 grammes, la pâtée souvent autour de 70 à 110 kcal. Pesez donc à nouveau la ration. Dans le [profil de votre animal](/fr/my-pet), Scanabowl calcule pour chaque aliment combien de grammes par jour correspondent au poids, à l’âge et à l’activité de votre compagnon.
+Un nouvel aliment contient presque jamais exactement le même nombre de calories pour 100 grammes que l’ancien. Les croquettes tournent généralement autour de 350 à 400 kcal pour 100 grammes, la pâtée souvent autour de 70 à 110 kcal. Pesez donc à nouveau la ration. Dans le [profil de votre animal](/fr/my-pet), ScanABowl calcule pour chaque aliment combien de grammes par jour correspondent au poids, à l’âge et à l’activité de votre compagnon.
 
 ## Les chats sont un cas à part
 
@@ -52,6 +52,6 @@ Si votre vétérinaire prescrit un aliment thérapeutique, par exemple en cas de
 
 ## Choisir le nouvel aliment
 
-Vous hésitez encore ? En bas de chaque fiche produit sur Scanabowl, vous trouverez des **alternatives mieux notées** du même type et pour le même stade de vie. Si vous avez renseigné des allergies dans le profil de votre animal, seuls les aliments sans ces ingrédients s’afficheront. Vous pouvez aussi parcourir les produits via [toutes les marques](/fr/foods/brand).
+Vous hésitez encore ? En bas de chaque fiche produit sur ScanABowl, vous trouverez des **alternatives mieux notées** du même type et pour le même stade de vie. Si vous avez renseigné des allergies dans le profil de votre animal, seuls les aliments sans ces ingrédients s’afficheront. Vous pouvez aussi parcourir les produits via [toutes les marques](/fr/foods/brand).
 
 *Ces informations sont générales et ne remplacent pas un avis vétérinaire. En cas de doute concernant votre animal, consultez votre vétérinaire.*

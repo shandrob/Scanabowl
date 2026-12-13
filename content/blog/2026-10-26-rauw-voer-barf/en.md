@@ -37,7 +37,7 @@ A ready-made raw food sold as a **complete feed** has to meet the same nutrition
 - Be extra careful – or choose a cooked food – if **young children, older people, pregnant women or people with a weakened immune system** live in the home.
 - Pick up stools in the garden straight away.
 
-## How Scanabowl rates raw food
+## How ScanABowl rates raw food
 
 Ready-made raw food is listed in our database as **frozen food**. If it is a complete food, it gets a score with exactly the same method as kibble and wet food: based on ingredients and nutrient values. Important to know: **that score says nothing about the microbiological safety** of a product. You cannot see that on a label.
 

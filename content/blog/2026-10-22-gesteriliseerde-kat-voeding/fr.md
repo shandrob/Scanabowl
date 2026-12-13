@@ -35,9 +35,9 @@ C'est un point de départ. Pour savoir si cela convient à votre chat, fiez-vous
 
 Pas nécessairement. La mention « stérilisé » ou « sterilised » ne correspond pas à une définition légale. Ces aliments ont généralement une densité énergétique un peu plus faible, parfois plus de fibres ou une formule pensée pour les voies urinaires. Cela peut aider, car votre chat peut alors manger une portion légèrement plus grande pour le même nombre de calories. Mais n'importe quel aliment complet convient si vous donnez la bonne quantité. La pâtée présente en outre l'avantage d'être très riche en eau et moins calorique au gramme – lisez aussi [pourquoi la pâtée pour chat est bien plus qu'une friandise](/fr/blog/2026-09-28-natvoer-kat-water).
 
-## Comment Scanabowl vous aide
+## Comment ScanABowl vous aide
 
-Dans le [profil de votre chat](/fr/my-pet), cochez qu'il est stérilisé ou castré. Scanabowl prend alors en compte ses besoins énergétiques réduits et affiche sur chaque fiche produit la quantité quotidienne en grammes adaptée à votre chat.
+Dans le [profil de votre chat](/fr/my-pet), cochez qu'il est stérilisé ou castré. ScanABowl prend alors en compte ses besoins énergétiques réduits et affiche sur chaque fiche produit la quantité quotidienne en grammes adaptée à votre chat.
 
 ## Sources
 

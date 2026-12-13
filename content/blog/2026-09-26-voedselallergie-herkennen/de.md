@@ -40,7 +40,7 @@ Es werden viele Tests verkauft, die ein „Futtermittelallergie-Profil“ verspr
 
 Eine Ausschlussdiät bedeutet nicht, einfach „mal eine andere Marke auszuprobieren“. Viele Futter mit Lamm oder Lachs im Namen auf der Vorderseite enthalten trotzdem Huhn oder vage Begriffe wie „Fleisch und tierische Nebenerzeugnisse“ oder „Geflügel“. Dahinter kann sich genau das Eiweiß verstecken, auf das dein Tier reagiert.
 
-## Wie Scanabowl hilft
+## Wie ScanABowl hilft
 
 - Im [Profil deines Haustiers](/de/my-pet) hakst du die Allergien an. Futter mit diesen Zutaten verschwindet dann aus jeder Liste auf der Website.
 - Mit der Option **„Auch Futter mit vagen Zutaten ausblenden“** verschwinden zusätzlich alle Futter, in denen sich das Allergen hinter einem Sammelbegriff verbergen könnte.

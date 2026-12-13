@@ -38,7 +38,7 @@ export interface Submission {
   reportName?: string;
   /** photos of the pack (product suggestions and reports), sent to the owner as e-mail attachments */
   photos?: PhotoAttachment[];
-  /** the visitor allows Scanabowl to use the front photo as the product photo */
+  /** the visitor allows ScanABowl to use the front photo as the product photo */
   photoPermission?: boolean;
 }
 
@@ -245,13 +245,13 @@ export function subject(s: Submission): string {
   const clean = (v: string) => v.replace(/[\r\n]+/g, " ").trim();
   switch (s.kind) {
     case "product":
-      return clean(`[Scanabowl] Productsuggestie: ${s.products[0]?.brand ?? ""} ${s.products[0]?.name ?? ""}`);
+      return clean(`[ScanABowl] Productsuggestie: ${s.products[0]?.brand ?? ""} ${s.products[0]?.name ?? ""}`);
     case "brand":
-      return clean(`[Scanabowl] MERK-inzending: ${s.company?.name ?? ""} (${s.products.length} product${s.products.length === 1 ? "" : "en"})`);
+      return clean(`[ScanABowl] MERK-inzending: ${s.company?.name ?? ""} (${s.products.length} product${s.products.length === 1 ? "" : "en"})`);
     case "report":
-      return clean(`[Scanabowl] Foutmelding: ${s.reportName ?? s.reportRef ?? ""}`);
+      return clean(`[ScanABowl] Foutmelding: ${s.reportName ?? s.reportRef ?? ""}`);
     default:
-      return "[Scanabowl] Bericht via contactformulier";
+      return "[ScanABowl] Bericht via contactformulier";
   }
 }
 
@@ -273,7 +273,7 @@ export function toText(s: Submission): string {
       `== FOTO'S ==`,
       `${s.photos.length} foto${s.photos.length === 1 ? "" : "'s"} van de verpakking bijgevoegd.`,
       s.photoPermission
-        ? "Toestemming: de voorkantfoto mag als productfoto op Scanabowl (opslaan als database/images/<EAN>.jpg)."
+        ? "Toestemming: de voorkantfoto mag als productfoto op ScanABowl (opslaan als database/images/<EAN>.jpg)."
         : "Geen toestemming om de foto's op de site te gebruiken - alleen om de gegevens over te nemen.",
     );
   }

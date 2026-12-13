@@ -24,7 +24,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section>
         <h2>{t("legal.companyTitle")}</h2>
         <p>
-          Scanabowl<br />
+          ScanABowl<br />
           {SITE.company.address && <>{SITE.company.address}<br /></>}
           {t("legal.email")}: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
           {SITE.company.kvk && <><br />KvK: {SITE.company.kvk}</>}

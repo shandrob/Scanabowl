@@ -10,7 +10,7 @@ export const runtime = "nodejs";
 export const revalidate = false;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Scanabowl score card";
+export const alt = "ScanABowl score card";
 
 function scorePalette(score: number | null) {
   if (score === null) return { ring: "#9CA3AF", bg: "#F3F4F6", text: "#4B5563" };
@@ -42,7 +42,7 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ lan
   if (!p) notFound();
   const t = createT(await getDictionary(lang));
 
-  const name = p?.name ?? "Scanabowl";
+  const name = p?.name ?? "ScanABowl";
   const brand = p?.brand ?? "";
   const score = p?.score ?? null;
   const palette = scorePalette(score);
@@ -94,7 +94,7 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ lan
                 S
               </div>
               <div style={{ fontSize: "30px", fontWeight: 800, color: "#1E4D3B", letterSpacing: "-0.02em" }}>
-                Scanabowl
+                ScanABowl
               </div>
             </div>
             <div

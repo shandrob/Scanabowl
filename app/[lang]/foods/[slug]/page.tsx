@@ -105,7 +105,7 @@ export default async function ProductPage({ params }: Props) {
           ? {
               review: {
                 "@type": "Review",
-                author: { "@type": "Organization", name: "Scanabowl", url: SITE.url },
+                author: { "@type": "Organization", name: "ScanABowl", url: SITE.url },
                 reviewRating: { "@type": "Rating", ratingValue: p.score, bestRating: 100, worstRating: 0 },
               },
             }

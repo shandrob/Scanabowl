@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 export const revalidate = false;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Scanabowl brand score card";
+export const alt = "ScanABowl brand score card";
 
 function scorePalette(score: number | null) {
   if (score === null) return { ring: "#9CA3AF", bg: "#F3F4F6", text: "#4B5563" };
@@ -21,7 +21,7 @@ function copy(lang: Locale, count: number) {
       eyebrow: "Merkoverzicht",
       sub: `${count} producten onafhankelijk beoordeeld op het etiket`,
       avg: "Gemiddeld",
-      footer: "Vergelijk elk recept gratis op Scanabowl",
+      footer: "Vergelijk elk recept gratis op ScanABowl",
     };
   }
   if (lang === "de") {
@@ -29,7 +29,7 @@ function copy(lang: Locale, count: number) {
       eyebrow: "Markenübersicht",
       sub: `${count} Produkte unabhängig anhand des Etiketts bewertet`,
       avg: "Durchschnitt",
-      footer: "Vergleiche jede Sorte kostenlos auf Scanabowl",
+      footer: "Vergleiche jede Sorte kostenlos auf ScanABowl",
     };
   }
   if (lang === "fr") {
@@ -37,14 +37,14 @@ function copy(lang: Locale, count: number) {
       eyebrow: "Aperçu de la marque",
       sub: `${count} produits évalués en toute indépendance`,
       avg: "Moyenne",
-      footer: "Comparez chaque recette gratuitement sur Scanabowl",
+      footer: "Comparez chaque recette gratuitement sur ScanABowl",
     };
   }
   return {
     eyebrow: "Brand overview",
     sub: `${count} products independently scored from the label`,
     avg: "Average",
-    footer: "Compare every recipe for free on Scanabowl",
+    footer: "Compare every recipe for free on ScanABowl",
   };
 }
 
@@ -53,7 +53,7 @@ export default async function BrandOpenGraphImage({ params }: { params: Promise<
   const lang: Locale = isLocale(rawLang) ? rawLang : "nl";
   const b = await getBrand(slug);
 
-  const name = b?.name ?? "Scanabowl";
+  const name = b?.name ?? "ScanABowl";
   const count = b?.count ?? 0;
   const avg = b?.avg !== null && b?.avg !== undefined ? Math.round(b.avg) : null;
   const palette = scorePalette(avg);
@@ -102,7 +102,7 @@ export default async function BrandOpenGraphImage({ params }: { params: Promise<
               >
                 S
               </div>
-              <div style={{ fontSize: "30px", fontWeight: 800, color: "#1E4D3B" }}>Scanabowl</div>
+              <div style={{ fontSize: "30px", fontWeight: 800, color: "#1E4D3B" }}>ScanABowl</div>
             </div>
             <div
               style={{

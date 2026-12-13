@@ -37,9 +37,9 @@ Taurin kommt vor allem in **tierischem Gewebe** vor: in Fleisch, Fisch und Meere
 
 Hunde stellen Taurin normalerweise selbst aus anderen Aminosäuren her. Dennoch wurde bei einigen Hunden mit einer Herzmuskelerkrankung ein niedriger Taurinspiegel festgestellt, unter anderem im Zuge der Untersuchungen zu getreidefreiem Futter. Mehr dazu liest du unter [Ist getreidefreies Futter besser für deinen Hund oder deine Katze?](/de/blog/2026-10-12-graanvrij-voer-beter).
 
-## Wie Scanabowl hilft
+## Wie ScanABowl hilft
 
-Auf jeder Futterseite siehst du unter *Zutaten* den vollständigen Deklarationstext des Etiketts einschließlich der Zusatzstoffe. Bei Katzenfutter findest du dort in der Regel das zugesetzte Taurin. Scanabowl bewertet ausschließlich **Alleinfuttermittel** für Katzen, die die gesetzlichen Nährstoffnormen erfüllen müssen – lies dazu auch [Alleinfuttermittel oder Ergänzungsfuttermittel?](/de/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
+Auf jeder Futterseite siehst du unter *Zutaten* den vollständigen Deklarationstext des Etiketts einschließlich der Zusatzstoffe. Bei Katzenfutter findest du dort in der Regel das zugesetzte Taurin. ScanABowl bewertet ausschließlich **Alleinfuttermittel** für Katzen, die die gesetzlichen Nährstoffnormen erfüllen müssen – lies dazu auch [Alleinfuttermittel oder Ergänzungsfuttermittel?](/de/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
 
 ## Quellen
 

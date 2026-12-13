@@ -43,9 +43,9 @@ Voici un repère général :
 
 En cas de doute, demandez conseil à votre vétérinaire, qui pourra vérifier si la croissance touche à sa fin.
 
-## Comment Scanabowl vous aide
+## Comment ScanABowl vous aide
 
-Créez le [profil de votre chiot](/fr/my-pet) en indiquant son âge, son poids actuel et son gabarit adulte estimé. Scanabowl calcule alors la ration journalière selon la formule de la FEDIAF pour les chiens en croissance et vous avertit, pour les chiots de grande race, si la teneur en calcium d'un aliment dépasse le plafond de la FEDIAF. Dans le [comparateur d'aliments](/fr/foods?species=dog&stage=young), vous pouvez filtrer les aliments pour chiots.
+Créez le [profil de votre chiot](/fr/my-pet) en indiquant son âge, son poids actuel et son gabarit adulte estimé. ScanABowl calcule alors la ration journalière selon la formule de la FEDIAF pour les chiens en croissance et vous avertit, pour les chiots de grande race, si la teneur en calcium d'un aliment dépasse le plafond de la FEDIAF. Dans le [comparateur d'aliments](/fr/foods?species=dog&stage=young), vous pouvez filtrer les aliments pour chiots.
 
 ## Sources
 

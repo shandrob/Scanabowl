@@ -37,7 +37,7 @@ Ein fertiges Rohfutter, das als **Alleinfuttermittel** verkauft wird, muss diese
 - Sei besonders vorsichtig – oder wähle ein erhitztes Futter –, wenn **Kleinkinder, ältere Menschen, Schwangere oder Menschen mit geschwächtem Immunsystem** im Haushalt leben.
 - Sammle Kot im Garten sofort auf.
 
-## Wie Scanabowl Rohfutter bewertet
+## Wie ScanABowl Rohfutter bewertet
 
 Fertiges Rohfutter ist in unserer Datenbank als **Tiefkühlfutter** gelistet. Handelt es sich um ein Alleinfuttermittel, erhält es eine Bewertung nach genau derselben Methode wie Trocken- und Nassfutter: anhand der Zutaten und Nährwerte. Wichtig zu wissen: **Dieser Score sagt nichts über die mikrobiologische Sicherheit** eines Produkts aus. Die lässt sich auf keinem Etikett ablesen.
 

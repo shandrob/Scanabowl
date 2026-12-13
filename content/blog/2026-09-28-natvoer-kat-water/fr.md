@@ -28,4 +28,4 @@ Une étude (Hewson-Hughes et al., 2011, *Journal of Experimental Biology*) a mon
 
 Votre chat a déjà eu des cristaux urinaires, des calculs vésicaux ou des problèmes rénaux ? Voyez avec votre vétérinaire quel aliment convient. Dans ce cas, un aliment thérapeutique est parfois nécessaire.
 
-Sur Scanabowl, nous comparons la pâtée avec la pâtée et les croquettes avec les croquettes : une croquette ne perd donc pas de points parce qu’elle est sèche. Vous pouvez lire comment cela fonctionne sur la page [Comment nous notons](/fr/how-we-score). Si vous indiquez dans le [profil de votre chat](/fr/my-pet) qu’il a des soucis urinaires, la pâtée reçoit en revanche un bonus pour votre chat.
+Sur ScanABowl, nous comparons la pâtée avec la pâtée et les croquettes avec les croquettes : une croquette ne perd donc pas de points parce qu’elle est sèche. Vous pouvez lire comment cela fonctionne sur la page [Comment nous notons](/fr/how-we-score). Si vous indiquez dans le [profil de votre chat](/fr/my-pet) qu’il a des soucis urinaires, la pâtée reçoit en revanche un bonus pour votre chat.

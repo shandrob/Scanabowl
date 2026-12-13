@@ -44,9 +44,9 @@ Für ältere Katzen gilt daher:
 - **Behalte das Gewicht im Blick** und passe die Futtermenge in kleinen Schritten an.
 - **Wasser**: Sorge dafür, dass immer frisches Wasser bereitsteht – bei Katzen am besten an mehreren Plätzen in der Wohnung.
 
-## Wie Scanabowl hilft
+## Wie ScanABowl hilft
 
-Trage im [Profil deines Haustiers](/de/my-pet) das Geburtsdatum oder Alter ein. Scanabowl ermittelt dann automatisch, ob dein Tier jung, erwachsen oder ein Senior ist, passt die Energieberechnung daran an und zeigt bei jedem Futter, ob es zu dieser Lebensphase passt. Im [Futterfinder](/de/foods?stage=senior) kannst du direkt nach Seniorenfutter filtern.
+Trage im [Profil deines Haustiers](/de/my-pet) das Geburtsdatum oder Alter ein. ScanABowl ermittelt dann automatisch, ob dein Tier jung, erwachsen oder ein Senior ist, passt die Energieberechnung daran an und zeigt bei jedem Futter, ob es zu dieser Lebensphase passt. Im [Futterfinder](/de/foods?stage=senior) kannst du direkt nach Seniorenfutter filtern.
 
 ## Quellen
 

@@ -18,6 +18,6 @@ export async function GET(_req: Request, { params }: { params: Promise<{ lang: s
       (p) => `<item><title>${x(p.title)}</title><link>${SITE.url}${localePath(lang, `/blog/${p.slug}`)}</link><guid>${SITE.url}${localePath(lang, `/blog/${p.slug}`)}</guid><pubDate>${p.date.toUTCString()}</pubDate><description>${x(p.description)}</description></item>`,
     )
     .join("");
-  const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Scanabowl - ${x(t("blog.title"))}</title><link>${SITE.url}${localePath(lang, "/blog")}</link><description>${x(t("blog.metaDescription"))}</description><language>${lang}</language>${items}</channel></rss>`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>ScanABowl - ${x(t("blog.title"))}</title><link>${SITE.url}${localePath(lang, "/blog")}</link><description>${x(t("blog.metaDescription"))}</description><language>${lang}</language>${items}</channel></rss>`;
   return new Response(xml, { headers: { "Content-Type": "application/rss+xml; charset=utf-8", "Cache-Control": "public, s-maxage=3600" } });
 }

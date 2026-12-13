@@ -40,7 +40,7 @@ Many tests promise a "food allergy profile". Research shows that blood tests, sk
 
 An elimination diet is not a matter of "just trying another brand". Many foods with lamb or salmon on the front also contain chicken, or vague terms such as "meat and animal derivatives" or "poultry". The protein your pet reacts to can hide behind those words.
 
-## How Scanabowl helps
+## How ScanABowl helps
 
 - In your [pet's profile](/en/my-pet) you tick the allergies. Foods with those ingredients then disappear from every list on the site.
 - With the option **"Also hide foods with vague ingredients"**, foods in which the allergen may hide behind a collective name disappear too.

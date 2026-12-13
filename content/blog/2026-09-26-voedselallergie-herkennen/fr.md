@@ -40,7 +40,7 @@ De nombreux tests vendus dans le commerce promettent un « bilan d’allergie al
 
 Un régime d’éviction ne consiste pas simplement à « essayer une autre marque ». Beaucoup d’aliments mettant en avant l’agneau ou le saumon sur le devant du paquet contiennent aussi du poulet, ou des termes flous comme « viandes et sous-produits animaux » ou « volaille ». La protéine à laquelle votre animal réagit peut s’y cacher.
 
-## Comment Scanabowl vous aide
+## Comment ScanABowl vous aide
 
 - Dans le [profil de votre animal](/fr/my-pet), cochez ses allergies. Les aliments contenant ces ingrédients disparaissent alors de toutes les listes du site.
 - Avec l’option **« Masquer aussi les aliments aux ingrédients flous »**, les aliments où l’allergène pourrait se cacher derrière un terme générique disparaissent également.

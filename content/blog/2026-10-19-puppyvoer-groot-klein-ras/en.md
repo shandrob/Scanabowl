@@ -43,9 +43,9 @@ A rough guide:
 
 If in doubt, ask your vet, who can see whether growth has slowed down.
 
-## How Scanabowl helps
+## How ScanABowl helps
 
-Create a [profile for your puppy](/en/my-pet) with age, current weight and expected size. Scanabowl then calculates the daily portion with the FEDIAF formula for growing dogs, and for large-breed puppies it warns you when a food's calcium content is above the FEDIAF maximum. In the [food finder](/en/foods?species=dog&stage=young) you can filter on foods for puppies.
+Create a [profile for your puppy](/en/my-pet) with age, current weight and expected size. ScanABowl then calculates the daily portion with the FEDIAF formula for growing dogs, and for large-breed puppies it warns you when a food's calcium content is above the FEDIAF maximum. In the [food finder](/en/foods?species=dog&stage=young) you can filter on foods for puppies.
 
 ## Sources
 

@@ -153,10 +153,10 @@ export function getAllergenEditorial(slug: AllergenSlug, lang: Locale, allergenN
   };
 
   const vagueByLang: Record<Locale, string> = {
-    nl: `In dit overzicht heeft Scanabowl niet alleen elk voer verwijderd waarin ${nameLower} expliciet wordt genoemd, maar óók elk voer met vage verzameltermen zoals “vlees en dierlijke bijproducten”, “gevogelte” of “granen” waarin ${nameLower} onzichtbaar verwerkt kan zijn.`,
-    en: `On this page, Scanabowl excludes not only every food that explicitly lists ${nameLower}, but also every food using vague group terms such as “meat and animal derivatives”, “poultry” or “cereals” that could hide ${nameLower}.`,
-    de: `Auf dieser Seite schließt Scanabowl nicht nur jedes Futter aus, das ${allergenName} ausdrücklich nennt, sondern auch jedes Futter mit vagen Sammelbegriffen wie „Fleisch und tierische Nebenerzeugnisse“, „Geflügel“ oder „Getreide“, hinter denen sich ${allergenName} verbergen kann.`,
-    fr: `Sur cette page, Scanabowl exclut non seulement tous les aliments mentionnant explicitement « ${nameLower} », mais aussi tous ceux utilisant des termes génériques vagues (« viandes et sous-produits animaux », « volaille », « céréales ») pouvant en cacher.`,
+    nl: `In dit overzicht heeft ScanABowl niet alleen elk voer verwijderd waarin ${nameLower} expliciet wordt genoemd, maar óók elk voer met vage verzameltermen zoals “vlees en dierlijke bijproducten”, “gevogelte” of “granen” waarin ${nameLower} onzichtbaar verwerkt kan zijn.`,
+    en: `On this page, ScanABowl excludes not only every food that explicitly lists ${nameLower}, but also every food using vague group terms such as “meat and animal derivatives”, “poultry” or “cereals” that could hide ${nameLower}.`,
+    de: `Auf dieser Seite schließt ScanABowl nicht nur jedes Futter aus, das ${allergenName} ausdrücklich nennt, sondern auch jedes Futter mit vagen Sammelbegriffen wie „Fleisch und tierische Nebenerzeugnisse“, „Geflügel“ oder „Getreide“, hinter denen sich ${allergenName} verbergen kann.`,
+    fr: `Sur cette page, ScanABowl exclut non seulement tous les aliments mentionnant explicitement « ${nameLower} », mais aussi tous ceux utilisant des termes génériques vagues (« viandes et sous-produits animaux », « volaille », « céréales ») pouvant en cacher.`,
   };
 
   return {

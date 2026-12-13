@@ -1,6 +1,6 @@
 ---
 title: "Royal Canin vs. Hill's: welk voer scoort beter op het etiket?"
-description: "Royal Canin en Hill's zijn twee van de bekendste voermerken ter wereld. We vergeleken 365 volledige voedingen in Scanabowl op eiwit, vlees, koolhydraten en transparantie."
+description: "Royal Canin en Hill's zijn twee van de bekendste voermerken ter wereld. We vergeleken 365 volledige voedingen in ScanABowl op eiwit, vlees, koolhydraten en transparantie."
 date: 2026-11-24
 tags: [vergelijking, royal canin, hills, hond, kat]
 draft: false
@@ -8,16 +8,16 @@ draft: false
 
 **Royal Canin** en **Hill's** zijn twee namen die bijna elk baasje kent — vaak via de dierenarts, fokker of dierenspeciaalzaak. Beide merken hebben een enorm assortiment voor honden en katten, van puppy- en kittenvoer tot rasspecifieke brokken en dieetvoeding.
 
-Maar hoe scoren Royal Canin en Hill's als je puur en onafhankelijk naar het etiket kijkt? We legden alle **365 volledige voedingen** van beide merken in Scanabowl naast elkaar.
+Maar hoe scoren Royal Canin en Hill's als je puur en onafhankelijk naar het etiket kijkt? We legden alle **365 volledige voedingen** van beide merken in ScanABowl naast elkaar.
 
-## De Scanabowl-scores naast elkaar
+## De ScanABowl-scores naast elkaar
 
 | Merk | Hondenvoer (gemiddeld) | Hondenbrokken | Hondennatvoer | Kattenvoer (gemiddeld) | Kattenbrokken | Kattennatvoer |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Royal Canin](/nl/foods/brand/royal-canin)** | **63 / 100** (130 producten) | 67 | 49 | **49 / 100** (88 producten) | 54 | 43 |
 | **[Hill's](/nl/foods/brand/hill-s)** | **65 / 100** (81 producten) | 64 | 70 | **60 / 100** (66 producten) | 59 | 60 |
 
-*Gemiddelde Scanabowl-scores over alle beoordeelde volledige voedingen in onze database.*
+*Gemiddelde ScanABowl-scores over alle beoordeelde volledige voedingen in onze database.*
 
 ## Hondenvoer: nek-aan-nek, behalve bij natvoer
 
@@ -42,7 +42,7 @@ Wil je een kat liever iets geven met een hoger vleesgehalte en minder vulmiddele
 
 Een eerlijke vergelijking stopt niet bij het cijfer. Zowel Royal Canin als Hill's investeren al tientallen jaren veel in **voedingsonderzoek, kwaliteitscontrole en gecontroleerde voederproeven** (inclusief klinische dieetvoeding voor nier-, blaas- of maag-darmproblemen).
 
-Scanabowl beoordeelt uitsluitend wat er openbaar op het etiket staat: voedingswaarden op droge stof, de herkomst en duidelijkheid van ingrediënten, en onnodige toevoegingen. **Eet jouw hond of kat een medisch dieetvoer van Royal Canin of Hill's op advies van de dierenarts?** Verander dat dan nooit zomaar op basis van een etiketscore, maar overleg altijd eerst met je dierenarts.
+ScanABowl beoordeelt uitsluitend wat er openbaar op het etiket staat: voedingswaarden op droge stof, de herkomst en duidelijkheid van ingrediënten, en onnodige toevoegingen. **Eet jouw hond of kat een medisch dieetvoer van Royal Canin of Hill's op advies van de dierenarts?** Verander dat dan nooit zomaar op basis van een etiketscore, maar overleg altijd eerst met je dierenarts.
 
 ## Conclusie: wanneer kies je welke?
 

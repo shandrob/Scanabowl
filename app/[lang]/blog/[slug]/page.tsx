@@ -62,8 +62,8 @@ export default async function BlogPost({ params }: Props) {
     datePublished: post.date.toISOString(),
     inLanguage: LOCALE_TAGS[post.lang],
     image: post.cover ? `${SITE.url}${post.cover}` : `${SITE.url}/og.png`,
-    author: { "@type": "Organization", name: "Scanabowl" },
-    publisher: { "@type": "Organization", name: "Scanabowl", logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` } },
+    author: { "@type": "Organization", name: "ScanABowl" },
+    publisher: { "@type": "Organization", name: "ScanABowl", logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` } },
     mainEntityOfPage: `${SITE.url}${localePath(lang, `/blog/${slug}`)}`,
   };
 

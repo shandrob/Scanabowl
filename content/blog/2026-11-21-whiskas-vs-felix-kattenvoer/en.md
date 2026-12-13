@@ -1,6 +1,6 @@
 ---
 title: "Whiskas vs. Felix: how does supermarket cat food really score?"
-description: "Millions of cats eat Whiskas or Felix every day. We reviewed 141 supermarket cat foods in Scanabowl to show the gap between dry and wet food, plus smarter upgrades."
+description: "Millions of cats eat Whiskas or Felix every day. We reviewed 141 supermarket cat foods in ScanABowl to show the gap between dry and wet food, plus smarter upgrades."
 date: 2026-11-21
 tags: [comparison, whiskas, felix, cat food, cat]
 draft: false
@@ -8,9 +8,9 @@ draft: false
 
 **Whiskas** and **Felix** sit on almost every supermarket shelf and feed millions of cats every day. Online, supermarket cat food often gets harsh criticism — so what does an objective look at the actual labels show?
 
-We compared **141 scored complete cat foods** from **Whiskas**, **Felix**, and **Purina One** in Scanabowl.
+We compared **141 scored complete cat foods** from **Whiskas**, **Felix**, and **Purina One** in ScanABowl.
 
-## Scanabowl scores side by side
+## ScanABowl scores side by side
 
 | Brand | Overall average | Cat dry food | Cat wet food |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ We compared **141 scored complete cat foods** from **Whiskas**, **Felix**, and *
 | **[Felix](/en/foods/brand/felix)** (53 foods) | **48 / 100** | **31** | **51** |
 | **[Purina One](/en/foods/brand/purina-one)** (25 foods) | **56 / 100** | **61** | **44** |
 
-*Average Scanabowl scores across all scored complete cat foods currently in our database.*
+*Average ScanABowl scores across all scored complete cat foods currently in our database.*
 
 ## The biggest takeaway: dry kibble vs. wet pouches
 
@@ -40,6 +40,6 @@ However, with cheap dry kibble you are paying mainly for carbohydrates and unspe
 - **Quickest win:** If your cat currently eats Whiskas or Felix kibble, moving to a moderately priced brand with named meat — like **[Purina One](/en/foods/brand/purina-one)** (dry avg 61), **[Smølke](/en/foods/brand/smolke)** (avg 74), or **[Edgard & Cooper](/en/foods/brand/edgard-en-cooper)** (avg 76) — makes an immediate jump in label quality.
 - **Top-scoring options:** Brands such as **[Almo Nature](/en/foods/brand/almo-nature)** (avg 82), **[Applaws](/en/foods/brand/applaws)** (avg 85), **[Acana](/en/foods/brand/acana)** (avg 87), and **[Orijen](/en/foods/brand/orijen)** (avg 93) sit near the top of our database. Just always check whether a tin is labeled **complete** vs. **complementary**.
 
-Look up the exact score of your cat's food in the [Scanabowl cat food finder](/en/foods?species=cat).
+Look up the exact score of your cat's food in the [ScanABowl cat food finder](/en/foods?species=cat).
 
 *General information based on public label data, not veterinary advice. See [How we score](/en/how-we-score).*

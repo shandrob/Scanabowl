@@ -8,9 +8,9 @@ draft: false
 
 If you are shopping for pet food with lots of fresh meat and recognizable ingredients, **Acana**, **Orijen**, and **Edgard & Cooper** are almost guaranteed to land on your shortlist. All three position themselves as premium alternatives to supermarket and vet-clinic staples — yet their labels reveal clear differences.
 
-We compared all **121 scored complete recipes** across these three brands in Scanabowl.
+We compared all **121 scored complete recipes** across these three brands in ScanABowl.
 
-## Scanabowl scores side by side
+## ScanABowl scores side by side
 
 | Brand | Dog food (avg) | Dog dry | Dog wet | Cat food (avg) | Cat dry | Cat wet |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ We compared all **121 scored complete recipes** across these three brands in Sca
 | **[Acana](/en/foods/brand/acana)** | **90 / 100** (26 foods) | 90 | — | **87 / 100** (7 foods) | 87 | — |
 | **[Edgard & Cooper](/en/foods/brand/edgard-en-cooper)** | **78 / 100** (46 foods) | 67 | **86** | **76 / 100** (26 foods) | 65 | **81** |
 
-*Average Scanabowl scores across all scored complete foods currently in our database.*
+*Average ScanABowl scores across all scored complete foods currently in our database.*
 
 ## Acana vs. Orijen: same maker, different protein level
 
@@ -43,4 +43,4 @@ Learn more about fresh vs. dehydrated meat on labels in [How to read a pet food 
 - **Feeding wet food or mixing wet and dry?** **[Edgard & Cooper](/en/foods/brand/edgard-en-cooper)** wet food (86 for dogs, 81 for cats) is an excellent, widely available option.
 - **Take transitions slowly:** Moving from a standard grain kibble to a protein-dense recipe like Orijen or Acana works best over 7–10 days. See [How to switch pet food safely](/en/blog/2026-10-01-overstappen-ander-voer).
 
-*Compare every individual recipe in the [Scanabowl food finder](/en/foods). General information based on public label data, not veterinary advice.*
+*Compare every individual recipe in the [ScanABowl food finder](/en/foods). General information based on public label data, not veterinary advice.*

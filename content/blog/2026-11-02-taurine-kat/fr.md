@@ -37,9 +37,9 @@ La taurine se trouve principalement dans les **tissus animaux** : viande, poisso
 
 Les chiens fabriquent généralement leur propre taurine à partir d'autres acides aminés. Malgré cela, de faibles taux de taurine ont été observés chez certains chiens atteints de maladies du muscle cardiaque, notamment dans le cadre des recherches sur les aliments sans céréales. Pour en savoir plus, lisez [les croquettes sans céréales sont-elles meilleures pour votre chien ou votre chat ?](/fr/blog/2026-10-12-graanvrij-voer-beter).
 
-## Comment Scanabowl vous aide
+## Comment ScanABowl vous aide
 
-Sur chaque fiche produit, vous trouverez sous *Ingrédients* le texte complet de l'étiquette, y compris les additifs. Pour les aliments pour chats, la taurine ajoutée y figure généralement. Scanabowl n'attribue une note qu'aux aliments **complets** pour chats, qui doivent répondre aux normes nutritionnelles – consultez aussi [aliment complet ou aliment complémentaire ?](/fr/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
+Sur chaque fiche produit, vous trouverez sous *Ingrédients* le texte complet de l'étiquette, y compris les additifs. Pour les aliments pour chats, la taurine ajoutée y figure généralement. ScanABowl n'attribue une note qu'aux aliments **complets** pour chats, qui doivent répondre aux normes nutritionnelles – consultez aussi [aliment complet ou aliment complémentaire ?](/fr/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
 
 ## Sources
 

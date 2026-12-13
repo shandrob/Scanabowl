@@ -44,9 +44,9 @@ That is why, for older cats:
 - **Keep track of weight** and adjust the portion in small steps.
 - **Water**: make sure fresh water is always available, and for cats preferably in several places.
 
-## How Scanabowl helps
+## How ScanABowl helps
 
-Enter your pet's date of birth or age in your [pet's profile](/en/my-pet). Scanabowl then works out whether your pet is young, adult or senior, adjusts the energy calculation and shows for every food whether it suits that life stage. In the [food finder](/en/foods?stage=senior) you can filter on senior food.
+Enter your pet's date of birth or age in your [pet's profile](/en/my-pet). ScanABowl then works out whether your pet is young, adult or senior, adjusts the energy calculation and shows for every food whether it suits that life stage. In the [food finder](/en/foods?stage=senior) you can filter on senior food.
 
 ## Sources
 

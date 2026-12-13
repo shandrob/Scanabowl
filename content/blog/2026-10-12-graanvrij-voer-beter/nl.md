@@ -12,7 +12,7 @@ tags: [graanvrij, hond, kat, uitleg]
 
 Brokken hebben zetmeel nodig om de brok bij elkaar te houden. Als de granen eruit gaan, komt er iets anders voor in de plaats: meestal **aardappel, zoete aardappel, erwten, linzen, kikkererwten of tapioca**. Een graanvrij voer kan daardoor evenveel – of zelfs meer – koolhydraten bevatten dan een voer mét rijst of haver.
 
-Kijk dus niet naar het woord op de voorkant, maar naar de ingrediëntenlijst. Staan er drie soorten peulvruchten of aardappel hoog in de lijst, dan is dat de basis van het voer. Scanabowl schat bij elk voer het koolhydraatgehalte op droge stof, zodat je dit kunt vergelijken.
+Kijk dus niet naar het woord op de voorkant, maar naar de ingrediëntenlijst. Staan er drie soorten peulvruchten of aardappel hoog in de lijst, dan is dat de basis van het voer. ScanABowl schat bij elk voer het koolhydraatgehalte op droge stof, zodat je dit kunt vergelijken.
 
 ## Zijn granen slecht voor honden?
 
@@ -40,7 +40,7 @@ Katten zijn echte vleeseters en hebben weinig koolhydraten nodig. Maar ook voor 
 - **Is het een volledig voer?** Alleen dan kan het de hele maaltijd zijn.
 - **Klopt de energie en de portie** voor jouw dier?
 
-Scanabowl geeft graanvrij voer daarom **geen extra punten**. We tonen het alleen als label, zodat je erop kunt filteren als je dier een graanallergie heeft. Hoe de score wél tot stand komt, lees je op [Zo scoren wij](/nl/how-we-score).
+ScanABowl geeft graanvrij voer daarom **geen extra punten**. We tonen het alleen als label, zodat je erop kunt filteren als je dier een graanallergie heeft. Hoe de score wél tot stand komt, lees je op [Zo scoren wij](/nl/how-we-score).
 
 ## Bronnen
 

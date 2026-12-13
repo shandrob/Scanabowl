@@ -81,7 +81,7 @@ export async function POST(req: Request) {
   const s = parsed.data;
   const fallbackInbox = "scanabowl@gmail.com";
   const to = process.env.MAIL_TO || fallbackInbox;
-  const from = process.env.MAIL_FROM || "Scanabowl <onboarding@resend.dev>";
+  const from = process.env.MAIL_FROM || "ScanABowl <onboarding@resend.dev>";
 
   const sendViaResend = async (recipient: string) =>
     fetch("https://api.resend.com/emails", {

@@ -28,17 +28,17 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const t = createT(await getDictionary(lang));
   return {
     metadataBase: new URL(SITE.url),
-    title: { default: t("meta.title"), template: `%s | Scanabowl` },
+    title: { default: t("meta.title"), template: `%s | ScanABowl` },
     description: t("meta.description"),
-    applicationName: "Scanabowl",
+    applicationName: "ScanABowl",
     alternates: { canonical: localePath(lang), languages: alternateLanguages() },
     openGraph: {
       type: "website",
-      siteName: "Scanabowl",
+      siteName: "ScanABowl",
       locale: LOCALE_TAGS[lang].replace("-", "_"),
       title: t("meta.title"),
       description: t("meta.description"),
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: "Scanabowl" }],
+      images: [{ url: "/og.png", width: 1200, height: 630, alt: "ScanABowl" }],
     },
     twitter: { card: "summary_large_image" },
     robots: { index: true, follow: true },

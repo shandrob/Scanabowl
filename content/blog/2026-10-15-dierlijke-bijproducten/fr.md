@@ -34,7 +34,7 @@ Là où le bât blesse, c'est dans le **nom**. La loi autorise les fabricants d'
 
 Pour la plupart des animaux, c'est surtout une question de transparence. En revanche, pour un animal souffrant d'une **allergie alimentaire**, c'est un véritable casse-tête : impossible d'exclure la présence du poulet ou du bœuf auquel votre compagnon réagit.
 
-## Comment Scanabowl l'évalue
+## Comment ScanABowl l'évalue
 
 - Un ingrédient portant un **nom précis** (« viande de poulet déshydratée », « foie de bœuf ») obtient plus de points qu'une dénomination générique. L'idée n'est donc pas de dire « les sous-produits sont mauvais », mais : savez-vous vraiment ce que vous donnez à manger ?
 - Dans le [profil de votre animal](/fr/my-pet), vous pouvez choisir de masquer également les aliments contenant des **ingrédients flous** si votre animal a des allergies.

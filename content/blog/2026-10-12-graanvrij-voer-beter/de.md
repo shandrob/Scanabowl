@@ -12,7 +12,7 @@ tags: [getreidefrei, Hund, Katze, Ratgeber]
 
 Trockenfutter braucht Stärke, damit die Krokette zusammenhält. Wenn das Getreide wegfällt, rückt etwas anderes nach: meistens **Kartoffeln, Süßkartoffeln, Erbsen, Linsen, Kichererbsen oder Tapioka**. Ein getreidefreies Futter kann deshalb genauso viele – oder sogar mehr – Kohlenhydrate enthalten wie ein Futter mit Reis oder Hafer.
 
-Schau also nicht auf das Schlagwort auf der Vorderseite, sondern auf die Zutatenliste. Stehen dort drei Sorten Hülsenfrüchte oder Kartoffeln weit oben, bilden sie die Basis des Futters. Scanabowl schätzt bei jedem Futter den Kohlenhydratgehalt in der Trockensubstanz, damit du direkt vergleichen kannst.
+Schau also nicht auf das Schlagwort auf der Vorderseite, sondern auf die Zutatenliste. Stehen dort drei Sorten Hülsenfrüchte oder Kartoffeln weit oben, bilden sie die Basis des Futters. ScanABowl schätzt bei jedem Futter den Kohlenhydratgehalt in der Trockensubstanz, damit du direkt vergleichen kannst.
 
 ## Ist Getreide schlecht für Hunde?
 
@@ -40,7 +40,7 @@ Katzen sind strikte Fleischfresser und brauchen nur wenig Kohlenhydrate. Aber au
 - **Ist es ein Alleinfuttermittel?** Nur dann deckt es als alleinige Mahlzeit den gesamten Bedarf ab.
 - **Passen Energiegehalt und Portion** zu deinem Tier?
 
-Scanabowl vergibt für getreidefreies Futter deshalb **keine Extrapunkte**. Wir zeigen es lediglich als Merkmal an, damit du danach filtern kannst, falls dein Tier eine Getreideallergie hat. Wie sich unsere Bewertung tatsächlich zusammensetzt, erfährst du unter [So bewerten wir](/de/how-we-score).
+ScanABowl vergibt für getreidefreies Futter deshalb **keine Extrapunkte**. Wir zeigen es lediglich als Merkmal an, damit du danach filtern kannst, falls dein Tier eine Getreideallergie hat. Wie sich unsere Bewertung tatsächlich zusammensetzt, erfährst du unter [So bewerten wir](/de/how-we-score).
 
 ## Quellen
 

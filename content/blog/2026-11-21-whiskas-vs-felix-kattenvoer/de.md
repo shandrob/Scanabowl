@@ -1,6 +1,6 @@
 ---
 title: "Whiskas vs. Felix: Wie gut ist Katzenfutter aus dem Supermarkt wirklich?"
-description: "Millionen Katzen fressen täglich Whiskas oder Felix. Wir haben 141 Supermarkt-Katzenfutter in Scanabowl verglichen — inklusive des großen Unterschieds zwischen Trocken- und Nassfutter."
+description: "Millionen Katzen fressen täglich Whiskas oder Felix. Wir haben 141 Supermarkt-Katzenfutter in ScanABowl verglichen — inklusive des großen Unterschieds zwischen Trocken- und Nassfutter."
 date: 2026-11-21
 tags: [vergleich, whiskas, felix, katzenfutter, katze]
 draft: false
@@ -8,9 +8,9 @@ draft: false
 
 **Whiskas** und **Felix** stehen in fast jedem Supermarkt und landen täglich in Millionen Katzennäpfen. Im Internet wird Supermarktfutter oft pauschal verurteilt — doch was zeigt ein nüchterner Blick auf die tatsächlichen Etiketten?
 
-Wir haben **141 bewertete Alleinfuttermittel für Katzen** von **Whiskas**, **Felix** und **Purina One** in Scanabowl verglichen.
+Wir haben **141 bewertete Alleinfuttermittel für Katzen** von **Whiskas**, **Felix** und **Purina One** in ScanABowl verglichen.
 
-## Die Scanabowl-Scores im Vergleich
+## Die ScanABowl-Scores im Vergleich
 
 | Marke | Durchschnitt | Trockenfutter Katze | Nassfutter Katze |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ Wir haben **141 bewertete Alleinfuttermittel für Katzen** von **Whiskas**, **Fe
 | **[Felix](/de/foods/brand/felix)** (53 Produkte) | **48 / 100** | **31** | **51** |
 | **[Purina One](/de/foods/brand/purina-one)** (25 Produkte) | **56 / 100** | **61** | **44** |
 
-*Durchschnittliche Scanabowl-Bewertung aller bewerteten Alleinfuttermittel für Katzen in unserer Datenbank.*
+*Durchschnittliche ScanABowl-Bewertung aller bewerteten Alleinfuttermittel für Katzen in unserer Datenbank.*
 
 ## Die wichtigste Erkenntnis: Trockenfutter vs. Nassfutter
 
@@ -40,6 +40,6 @@ Allerdings bezahlt man bei günstigem Trockenfutter vor allem für Kohlenhydrate
 - **Schnellster Schritt:** Wer bisher Whiskas- oder Felix-Trockenfutter füttert, macht schon mit **[Purina One](/de/foods/brand/purina-one)** (Trocken Ø 61), **[Smølke](/de/foods/brand/smolke)** (Ø 74) oder **[Edgard & Cooper](/de/foods/brand/edgard-en-cooper)** (Ø 76) einen klaren Sprung bei der Zutatenqualität.
 - **Top-bewertete Marken:** **[Almo Nature](/de/foods/brand/almo-nature)** (Ø 82), **[Applaws](/de/foods/brand/applaws)** (Ø 85), **[Acana](/de/foods/brand/acana)** (Ø 87) und **[Orijen](/de/foods/brand/orijen)** (Ø 93) führen unsere Datenbank an — achte bei Dosen immer darauf, ob **Alleinfuttermittel** oder **Ergänzungsfuttermittel** draufsteht.
 
-Prüfe das Futter deiner Katze direkt im [Scanabowl-Katzenfuttervergleich](/de/foods?species=cat).
+Prüfe das Futter deiner Katze direkt im [ScanABowl-Katzenfuttervergleich](/de/foods?species=cat).
 
 *Allgemeine Information auf Basis öffentlicher Etikettdaten, keine tierärztliche Beratung. Mehr unter [So bewerten wir](/de/how-we-score).*

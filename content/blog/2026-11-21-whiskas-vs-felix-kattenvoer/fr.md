@@ -1,6 +1,6 @@
 ---
 title: "Whiskas vs Felix : que valent vraiment les pâtées et croquettes de supermarché ?"
-description: "Des millions de chats mangent Whiskas ou Felix chaque jour. Nous avons analysé 141 aliments de supermarché dans Scanabowl : l'écart sec/humide et de meilleures alternatives."
+description: "Des millions de chats mangent Whiskas ou Felix chaque jour. Nous avons analysé 141 aliments de supermarché dans ScanABowl : l'écart sec/humide et de meilleures alternatives."
 date: 2026-11-21
 tags: [comparatif, whiskas, felix, alimentation chat, chat]
 draft: false
@@ -8,9 +8,9 @@ draft: false
 
 **Whiskas** et **Felix** sont présents dans presque tous les supermarchés et nourrissent des millions de chats. Sur internet, l'alimentation de supermarché est souvent très critiquée — mais que révèle réellement une lecture objective des étiquettes ?
 
-Nous avons comparé **141 aliments complets pour chats** de **Whiskas**, **Felix** et **Purina One** dans Scanabowl.
+Nous avons comparé **141 aliments complets pour chats** de **Whiskas**, **Felix** et **Purina One** dans ScanABowl.
 
-## Les scores Scanabowl côte à côte
+## Les scores ScanABowl côte à côte
 
 | Marque | Moyenne globale | Croquettes chat | Pâtée chat |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ Nous avons comparé **141 aliments complets pour chats** de **Whiskas**, **Felix
 | **[Felix](/fr/foods/brand/felix)** (53 produits) | **48 / 100** | **31** | **51** |
 | **[Purina One](/fr/foods/brand/purina-one)** (25 produits) | **56 / 100** | **61** | **44** |
 
-*Scores moyens Scanabowl sur tous les aliments complets pour chats évalués dans notre base.*
+*Scores moyens ScanABowl sur tous les aliments complets pour chats évalués dans notre base.*
 
 ## Le constat majeur : croquettes vs pâtées
 
@@ -40,6 +40,6 @@ En revanche, on paie surtout pour des glucides et des sous-produits non détaill
 - **Amélioration rapide :** remplacer des croquettes Whiskas ou Felix par **[Purina One](/fr/foods/brand/purina-one)** (croquettes moy. 61), **[Smølke](/fr/foods/brand/smolke)** (moy. 74) ou **[Edgard & Cooper](/fr/foods/brand/edgard-en-cooper)** (moy. 76) apporte déjà un vrai gain sur l'étiquette.
 - **Meilleures notes :** **[Almo Nature](/fr/foods/brand/almo-nature)** (moy. 82), **[Applaws](/fr/foods/brand/applaws)** (moy. 85), **[Acana](/fr/foods/brand/acana)** (moy. 87) et **[Orijen](/fr/foods/brand/orijen)** (moy. 93) figurent en tête — vérifiez toujours la mention **aliment complet** vs **complémentaire**.
 
-Vérifiez la note exacte de vos croquettes ou pâtées dans le [comparateur chat Scanabowl](/fr/foods?species=cat).
+Vérifiez la note exacte de vos croquettes ou pâtées dans le [comparateur chat ScanABowl](/fr/foods?species=cat).
 
 *Information générale basée sur les étiquettes publiques, ne remplace pas un avis vétérinaire. Voir [Notre méthode](/fr/how-we-score).*

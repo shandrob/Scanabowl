@@ -26,7 +26,7 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
           <div>
             <Link href={localePath(lang)} className="flex items-center gap-2.5">
               <Image src="/logo.png" alt="" width={32} height={32} className="rounded-lg border border-line" />
-              <span className="font-display text-lg font-semibold tracking-tight text-brand-deep">Scanabowl</span>
+              <span className="font-display text-lg font-semibold tracking-tight text-brand-deep">ScanABowl</span>
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-soft">{t("footer.blurb")}</p>
           </div>
@@ -62,7 +62,7 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
             {t("footer.photos").split("{source}")[1]}
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} Scanabowl ·{" "}
+            © {new Date().getFullYear()} ScanABowl ·{" "}
             <a href={`mailto:${SITE.email}`} className="underline underline-offset-2 hover:text-brand">{SITE.email}</a>
             {SITE.company.kvk ? ` · KvK ${SITE.company.kvk}` : ""}
             {SITE.company.vat ? ` · ${t("footer.vat")} ${SITE.company.vat}` : ""}

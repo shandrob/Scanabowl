@@ -1,7 +1,8 @@
 ---
 title: "Read a pet food label in 5 minutes: see what is really inside"
 description: "Why “fresh chicken” as the first ingredient says less than you think, how to convert the analysis to dry matter, and what to look for."
-date: 2026-09-21
+date: 2026-09-21
+
 cover: cover.png
 tags: [label, ingredients, guide]
 ---
@@ -46,6 +47,6 @@ Only **complete** food may be your pet’s only diet. “Complementary food” (
 
 An ingredient list says nothing about digestibility, quality control or whether the food has been tested in feeding trials. The World Small Animal Veterinary Association (WSAVA) points out that a list alone gives no assurance about the quality of the ingredients used. If in doubt, ask the manufacturer about its quality control and whether a qualified nutritionist was involved in the recipe.
 
-## Let Scanabowl do the maths
+## Let ScanABowl do the maths
 
-On Scanabowl we do steps 1 to 5 automatically: we estimate the ingredient proportions, convert to dry matter and energy, and compare with FEDIAF. The [How we score](/en/how-we-score) page explains exactly how.
+On ScanABowl we do steps 1 to 5 automatically: we estimate the ingredient proportions, convert to dry matter and energy, and compare with FEDIAF. The [How we score](/en/how-we-score) page explains exactly how.

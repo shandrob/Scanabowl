@@ -3,7 +3,7 @@
  * variables (see .env.example) - never in the page components.
  */
 export const SITE = {
-  name: "Scanabowl",
+  name: "ScanABowl",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.scanabowl.com").replace(/\/$/, ""),
   /** public contact address shown on the site */
   email:
@@ -12,7 +12,7 @@ export const SITE = {
       : "info@scanabowl.com",
   /** bol.com partner "site id" from the Partner Platform; empty = plain (non-affiliate) links */
   bolSiteId: process.env.NEXT_PUBLIC_BOL_SITE_ID ?? "",
-  /** Awin affiliate network: publisher id of Scanabowl and merchant ids */
+  /** Awin affiliate network: publisher id of ScanABowl and merchant ids */
   awin: {
     publisherId: process.env.NEXT_PUBLIC_AWIN_PUBLISHER_ID ?? "3106869",
     zooplusMerchantId: process.env.NEXT_PUBLIC_AWIN_ZOOPLUS_MID ?? "8139",

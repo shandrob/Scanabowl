@@ -25,7 +25,7 @@ Does your pet have a sensitive stomach, or are you moving from dry to wet food (
 
 ## Mind the portion
 
-A new food almost never contains exactly as many calories per 100 grams as the old one. Dry food is usually around 350–400 kcal per 100 grams, wet food often around 70–110. So weigh again. In your [pet's profile](/en/my-pet) Scanabowl works out, for every food, how many grams a day suit your pet's weight, age and activity.
+A new food almost never contains exactly as many calories per 100 grams as the old one. Dry food is usually around 350–400 kcal per 100 grams, wet food often around 70–110. So weigh again. In your [pet's profile](/en/my-pet) ScanABowl works out, for every food, how many grams a day suit your pet's weight, age and activity.
 
 ## Cats are a different story
 
@@ -52,6 +52,6 @@ If your vet prescribes a veterinary diet, for example for bladder crystals or ki
 
 ## Choosing the new food
 
-Still unsure? At the bottom of every food page on Scanabowl you will find **higher-scoring alternatives** of the same type and for the same life stage. If you have filled in a pet profile with allergies, you will only see foods without those ingredients. Or browse by brand via [all brands](/en/foods/brand).
+Still unsure? At the bottom of every food page on ScanABowl you will find **higher-scoring alternatives** of the same type and for the same life stage. If you have filled in a pet profile with allergies, you will only see foods without those ingredients. Or browse by brand via [all brands](/en/foods/brand).
 
 *This is general information, not veterinary advice. If you are unsure about your own pet, talk to your vet.*

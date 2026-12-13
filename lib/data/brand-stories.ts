@@ -427,7 +427,7 @@ function getSharedProducer(slug: string, lang: Locale): SharedProducer | null {
 }
 
 /**
- * Build a warm, transparent editorial summary for ANY brand on Scanabowl, combining a curated brand story
+ * Build a warm, transparent editorial summary for ANY brand on ScanABowl, combining a curated brand story
  * (when available) with live facts from our database.
  */
 export function getBrandStory(
@@ -447,7 +447,7 @@ export function getBrandStory(
   if (lang === "nl") {
     const target = hasDog && hasCat ? "zowel honden als katten" : hasDog ? "honden" : "katten";
     const parts = [
-      `In de Scanabowl-database staan **${b.count} producten** van ${b.name} voor ${target} (${b.scored} met een volledige score).`,
+      `In de ScanABowl-database staan **${b.count} producten** van ${b.name} voor ${target} (${b.scored} met een volledige score).`,
     ];
     if (b.avg !== null && b.best !== null) {
       parts.push(`Gemiddeld scoort het beoordeelde assortiment **${b.avg}/100**, met een hoogste score van **${b.best}/100**${b.lowest !== null && b.lowest !== b.best ? ` en een laagste score van **${b.lowest}/100**` : ""}.`);
@@ -461,7 +461,7 @@ export function getBrandStory(
   if (lang === "de") {
     const target = hasDog && hasCat ? "Hunde und Katzen" : hasDog ? "Hunde" : "Katzen";
     const parts = [
-      `In der Scanabowl-Datenbank befinden sich **${b.count} Produkte** von ${b.name} für ${target} (${b.scored} davon mit vollständiger Bewertung).`,
+      `In der ScanABowl-Datenbank befinden sich **${b.count} Produkte** von ${b.name} für ${target} (${b.scored} davon mit vollständiger Bewertung).`,
     ];
     if (b.avg !== null && b.best !== null) {
       parts.push(`Im Durchschnitt erreicht das bewertete Sortiment **${b.avg}/100** Punkte, mit einem Höchstwert von **${b.best}/100**${b.lowest !== null && b.lowest !== b.best ? ` und einem Tiefstwert von **${b.lowest}/100**` : ""}.`);
@@ -475,7 +475,7 @@ export function getBrandStory(
   if (lang === "fr") {
     const target = hasDog && hasCat ? "chiens et chats" : hasDog ? "chiens" : "chats";
     const parts = [
-      `La base de données Scanabowl compte **${b.count} produits** ${b.name} pour ${target} (dont ${b.scored} notés).`,
+      `La base de données ScanABowl compte **${b.count} produits** ${b.name} pour ${target} (dont ${b.scored} notés).`,
     ];
     if (b.avg !== null && b.best !== null) {
       parts.push(`La gamme notée obtient une moyenne de **${b.avg}/100**, avec une note maximale de **${b.best}/100**${b.lowest !== null && b.lowest !== b.best ? ` et une note minimale de **${b.lowest}/100**` : ""}.`);
@@ -489,7 +489,7 @@ export function getBrandStory(
   // English default
   const target = hasDog && hasCat ? "both dogs and cats" : hasDog ? "dogs" : "cats";
   const parts = [
-    `The Scanabowl database includes **${b.count} products** from ${b.name} for ${target} (${b.scored} with a full nutritional score).`,
+    `The ScanABowl database includes **${b.count} products** from ${b.name} for ${target} (${b.scored} with a full nutritional score).`,
   ];
   if (b.avg !== null && b.best !== null) {
     parts.push(`Across rated recipes, ${b.name} averages **${b.avg}/100**, ranging from **${b.lowest ?? b.best}/100** up to **${b.best}/100**.`);

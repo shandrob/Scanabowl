@@ -35,9 +35,9 @@ Dat is een startpunt. Of het klopt voor jouw kat, zie je aan het gewicht en de l
 
 Niet per se. “Sterilised” of “gesteriliseerd” is geen wettelijk begrip. Zulke voeders hebben meestal een wat lagere energiedichtheid, soms meer vezels of een samenstelling gericht op de urinewegen. Dat kan helpen, omdat je kat dan een iets grotere portie mag eten voor dezelfde calorieën. Maar elk volledig voer werkt, als je de juiste hoeveelheid geeft. Natvoer heeft daarbij het voordeel van veel vocht en minder calorieën per gram – lees ook [waarom natvoer voor katten meer is dan een lekkernij](/nl/blog/2026-09-28-natvoer-kat-water).
 
-## Hoe Scanabowl helpt
+## Hoe ScanABowl helpt
 
-Vink in het [profiel van je kat](/nl/my-pet) aan dat ze gesteriliseerd of gecastreerd is. Scanabowl rekent dan met de lagere energiebehoefte, en op elke voerpagina zie je hoeveel gram van dat voer per dag past.
+Vink in het [profiel van je kat](/nl/my-pet) aan dat ze gesteriliseerd of gecastreerd is. ScanABowl rekent dan met de lagere energiebehoefte, en op elke voerpagina zie je hoeveel gram van dat voer per dag past.
 
 ## Bronnen
 

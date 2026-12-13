@@ -12,7 +12,7 @@ tags: [grain-free, dog, cat, guide]
 
 Kibble needs starch to hold together. When the grains come out, something else goes in: usually **potato, sweet potato, peas, lentils, chickpeas or tapioca**. A grain-free food can therefore contain as much – or even more – carbohydrate than a food with rice or oats.
 
-So don't look at the word on the front; look at the ingredient list. If three kinds of legumes or potato are high on the list, they are the basis of the food. Scanabowl estimates the carbohydrate content on a dry-matter basis for every food, so you can compare.
+So don't look at the word on the front; look at the ingredient list. If three kinds of legumes or potato are high on the list, they are the basis of the food. ScanABowl estimates the carbohydrate content on a dry-matter basis for every food, so you can compare.
 
 ## Are grains bad for dogs?
 
@@ -40,7 +40,7 @@ Cats are true carnivores and need few carbohydrates. But for cats too, grain-fre
 - **Is it a complete food?** Only then can it be the whole meal.
 - **Are the energy and the portion right** for your pet?
 
-That is why Scanabowl gives grain-free food **no extra points**. We only show it as a label, so you can filter on it if your pet has a grain allergy. How the score is actually built, you can read under [How we score](/en/how-we-score).
+That is why ScanABowl gives grain-free food **no extra points**. We only show it as a label, so you can filter on it if your pet has a grain allergy. How the score is actually built, you can read under [How we score](/en/how-we-score).
 
 ## Sources
 

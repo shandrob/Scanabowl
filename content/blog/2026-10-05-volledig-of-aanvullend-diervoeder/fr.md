@@ -35,7 +35,7 @@ Beaucoup d’emballages sont multilingues. Cherchez ces termes :
 | Anglais | complete feed / complete pet food | complementary feed / complementary pet food |
 | Allemand | Alleinfuttermittel | Ergänzungsfuttermittel |
 
-## Pourquoi Scanabowl ne note que les aliments complets
+## Pourquoi ScanABowl ne note que les aliments complets
 
 Notre score compare les valeurs nutritionnelles d’un produit aux minimums fixés par la FEDIAF pour un aliment complet. Un aliment complémentaire n’ayant jamais été conçu pour atteindre ces seuils, une telle comparaison serait injuste. C’est pourquoi les friandises, toppers et autres aliments complémentaires affichent « Non noté ». Nous n’évaluons pas non plus les aliments vétérinaires diététiques : ils sont formulés pour une pathologie précise, et seul votre vétérinaire peut juger s’ils conviennent à votre animal. Pour savoir exactement comment fonctionne notre note, consultez [Comment nous notons](/fr/how-we-score).
 

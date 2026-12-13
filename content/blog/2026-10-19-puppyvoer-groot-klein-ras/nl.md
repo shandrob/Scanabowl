@@ -43,9 +43,9 @@ Een ruwe richtlijn:
 
 Overleg bij twijfel met je dierenarts; die kan zien of de groei al is afgeremd.
 
-## Hoe Scanabowl helpt
+## Hoe ScanABowl helpt
 
-Maak een [profiel van je pup](/nl/my-pet) aan met de leeftijd, het huidige gewicht en de verwachte grootte. Scanabowl rekent dan de dagelijkse portie uit volgens de FEDIAF-formule voor groeiende honden, en waarschuwt bij pups van grote rassen als het calciumgehalte van een voer boven het FEDIAF-maximum ligt. In de [voerzoeker](/nl/foods?species=dog&stage=young) filter je op voer voor pups.
+Maak een [profiel van je pup](/nl/my-pet) aan met de leeftijd, het huidige gewicht en de verwachte grootte. ScanABowl rekent dan de dagelijkse portie uit volgens de FEDIAF-formule voor groeiende honden, en waarschuwt bij pups van grote rassen als het calciumgehalte van een voer boven het FEDIAF-maximum ligt. In de [voerzoeker](/nl/foods?species=dog&stage=young) filter je op voer voor pups.
 
 ## Bronnen
 

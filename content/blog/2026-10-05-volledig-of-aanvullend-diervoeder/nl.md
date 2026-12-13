@@ -35,7 +35,7 @@ Veel verpakkingen zijn meertalig. Zoek naar:
 | Duits | Alleinfuttermittel | Ergänzungsfuttermittel |
 | Frans | aliment complet | aliment complémentaire |
 
-## Waarom Scanabowl alleen volledig voer een score geeft
+## Waarom ScanABowl alleen volledig voer een score geeft
 
 Onze score vergelijkt de voedingswaarden met de minimumwaarden uit de FEDIAF-richtlijnen voor een volledig voer. Aanvullend voer is daar nooit voor bedoeld, dus zo'n vergelijking zou oneerlijk zijn. Daarom zie je bij snacks, toppers en ander aanvullend voer “Geen score”. Dieetvoer van de dierenarts beoordelen we ook niet: dat is ontworpen voor een specifieke aandoening, en de vraag of het past, hoort bij je dierenarts. Hoe de score precies werkt, lees je op [Zo scoren wij](/nl/how-we-score).
 

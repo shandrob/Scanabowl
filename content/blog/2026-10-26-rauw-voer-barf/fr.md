@@ -37,7 +37,7 @@ Un aliment cru prêt à l'emploi vendu comme **aliment complet** doit respecter 
 - Redoublez de prudence – ou privilégiez un aliment cuit – si **de jeunes enfants, des personnes âgées, des femmes enceintes ou des personnes immunodéprimées** vivent sous le même toit.
 - Ramassez immédiatement les déjections dans le jardin.
 
-## Comment Scanabowl évalue les aliments crus
+## Comment ScanABowl évalue les aliments crus
 
 Les aliments crus prêts à l'emploi figurent dans notre base de données comme **aliments surgelés**. S'il s'agit d'un aliment complet, il reçoit une note selon la même méthode que les croquettes et la pâtée : sur la base des ingrédients et des valeurs nutritionnelles. Point important : **cette note ne dit rien sur la sécurité microbiologique** d'un produit. Cela ne se voit pas sur une étiquette.
 

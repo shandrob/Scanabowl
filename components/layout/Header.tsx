@@ -71,9 +71,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-cream/95">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:px-6">
-        <Link href={localePath(lang)} className="flex items-center gap-2.5" aria-label="Scanabowl">
+        <Link href={localePath(lang)} className="flex items-center gap-2.5" aria-label="ScanABowl">
           <Image src="/logo.png" alt="" width={36} height={36} className="rounded-lg border border-line" priority />
-          <span className="font-display text-xl font-semibold tracking-tight text-brand-deep">Scanabowl</span>
+          <span className="font-display text-xl font-semibold tracking-tight text-brand-deep">ScanABowl</span>
         </Link>
 
         <nav aria-label={t("nav.main")} className="ml-6 hidden items-center gap-1 lg:flex">

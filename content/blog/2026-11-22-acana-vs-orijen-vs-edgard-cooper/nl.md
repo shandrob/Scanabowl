@@ -8,9 +8,9 @@ draft: false
 
 Wie op zoek gaat naar voer met veel vers vlees en herkenbare ingrediënten, komt al snel uit bij **Acana**, **Orijen** en **Edgard & Cooper**. Alle drie positioneren zich als hoogwaardig alternatief voor klassieke supermarkt- en dierenartsmerken — maar op het etiket zitten er duidelijke verschillen.
 
-We vergeleken alle **121 volledige voedingen** van deze drie merken in de Scanabowl-database.
+We vergeleken alle **121 volledige voedingen** van deze drie merken in de ScanABowl-database.
 
-## De Scanabowl-scores naast elkaar
+## De ScanABowl-scores naast elkaar
 
 | Merk | Hondenvoer (gemiddeld) | Hondenbrokken | Hondennatvoer | Kattenvoer (gemiddeld) | Kattenbrokken | Kattennatvoer |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ We vergeleken alle **121 volledige voedingen** van deze drie merken in de Scanab
 | **[Acana](/nl/foods/brand/acana)** | **90 / 100** (26 producten) | 90 | — | **87 / 100** (7 producten) | 87 | — |
 | **[Edgard & Cooper](/nl/foods/brand/edgard-en-cooper)** | **78 / 100** (46 producten) | 67 | **86** | **76 / 100** (26 producten) | 65 | **81** |
 
-*Gemiddelde Scanabowl-scores over alle beoordeelde volledige voedingen in onze database.*
+*Gemiddelde ScanABowl-scores over alle beoordeelde volledige voedingen in onze database.*
 
 ## Acana vs. Orijen: zelfde fabrikant, ander eiwitniveau
 
@@ -43,4 +43,4 @@ Meer over hoe vers vlees versus gedroogd vlees werkt op het etiket, lees je in [
 - **Geef je graag natvoer of combineer je brok met blik?** Dan is het natvoer van **[Edgard & Cooper](/nl/foods/brand/edgard-en-cooper)** (86 voor hond, 81 voor kat) een heel sterke, breed verkrijgbare keuze.
 - **Let op bij overstappen:** overstappen van een standaard graanbrok naar een zeer eiwit- en vleesrijke brok zoals Orijen of Acana doe je het best rustig in 7 tot 10 dagen. Tips daarvoor staan in [Zo stap je rustig over op ander voer](/nl/blog/2026-10-01-overstappen-ander-voer).
 
-*Vergelijk alle varianten zelf in de [Scanabowl-voervergelijker](/nl/foods). Dit artikel is algemene informatie op basis van openbare etiketdata en geen diergeneeskundig advies.*
+*Vergelijk alle varianten zelf in de [ScanABowl-voervergelijker](/nl/foods). Dit artikel is algemene informatie op basis van openbare etiketdata en geen diergeneeskundig advies.*

@@ -44,9 +44,9 @@ C'est pourquoi, chez le chat âgé :
 - **Suivez son poids** et ajustez la ration par petits paliers.
 - **Eau** : veillez à laisser de l'eau fraîche à disposition en permanence, et à plusieurs endroits pour les chats.
 
-## Comment Scanabowl vous aide
+## Comment ScanABowl vous aide
 
-Renseignez la date de naissance ou l'âge dans le [profil de votre animal](/fr/my-pet). Scanabowl détermine alors automatiquement si votre compagnon est jeune, adulte ou senior, adapte le calcul de ses besoins énergétiques et indique pour chaque aliment s'il convient à cette étape de vie. Dans le [comparateur d'aliments](/fr/foods?stage=senior), vous pouvez filtrer les aliments pour seniors.
+Renseignez la date de naissance ou l'âge dans le [profil de votre animal](/fr/my-pet). ScanABowl détermine alors automatiquement si votre compagnon est jeune, adulte ou senior, adapte le calcul de ses besoins énergétiques et indique pour chaque aliment s'il convient à cette étape de vie. Dans le [comparateur d'aliments](/fr/foods?stage=senior), vous pouvez filtrer les aliments pour seniors.
 
 ## Sources
 

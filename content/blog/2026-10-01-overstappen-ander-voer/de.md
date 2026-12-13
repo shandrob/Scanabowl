@@ -25,7 +25,7 @@ Hat dein Tier einen empfindlichen Magen oder wechselst du von Trocken- auf Nassf
 
 ## Achte auf die Portionsgröße
 
-Ein neues Futter hat fast nie genau gleich viele Kalorien pro 100 Gramm wie das alte. Trockenfutter liegt meist bei 350–400 kcal pro 100 Gramm, Nassfutter oft bei 70–110 kcal. Wiege die Portion deshalb neu ab. Im [Profil deines Haustiers](/de/my-pet) berechnet Scanabowl bei jedem Futter automatisch, wie viele Gramm pro Tag zu Gewicht, Alter und Aktivität deines Tieres passen.
+Ein neues Futter hat fast nie genau gleich viele Kalorien pro 100 Gramm wie das alte. Trockenfutter liegt meist bei 350–400 kcal pro 100 Gramm, Nassfutter oft bei 70–110 kcal. Wiege die Portion deshalb neu ab. Im [Profil deines Haustiers](/de/my-pet) berechnet ScanABowl bei jedem Futter automatisch, wie viele Gramm pro Tag zu Gewicht, Alter und Aktivität deines Tieres passen.
 
 ## Katzen sind ein Fall für sich
 
@@ -52,6 +52,6 @@ Verschreibt deine Tierärztin oder dein Tierarzt ein Diätfutter, zum Beispiel b
 
 ## Das neue Futter auswählen
 
-Noch unsicher? Auf jeder Futterseite auf Scanabowl findest du ganz unten **besser bewertete Alternativen** derselben Futterart und für dieselbe Lebensphase. Hast du ein Haustierprofil mit Allergien angelegt, siehst du dort nur Futter ohne diese Zutaten. Oder stöbere nach Marken über [alle Marken](/de/foods/brand).
+Noch unsicher? Auf jeder Futterseite auf ScanABowl findest du ganz unten **besser bewertete Alternativen** derselben Futterart und für dieselbe Lebensphase. Hast du ein Haustierprofil mit Allergien angelegt, siehst du dort nur Futter ohne diese Zutaten. Oder stöbere nach Marken über [alle Marken](/de/foods/brand).
 
 *Dies sind allgemeine Informationen und kein tierärztlicher Rat. Bist du dir bei deinem Tier unsicher? Wende dich an deine Tierarztpraxis.*

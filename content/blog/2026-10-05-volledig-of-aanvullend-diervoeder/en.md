@@ -35,7 +35,7 @@ Many packs are multilingual. Look for:
 | German | Alleinfuttermittel | Ergänzungsfuttermittel |
 | French | aliment complet | aliment complémentaire |
 
-## Why Scanabowl only scores complete foods
+## Why ScanABowl only scores complete foods
 
 Our score compares a food's nutrient values with the FEDIAF minimums for a complete food. Complementary food is never meant to meet those, so such a comparison would be unfair. That is why treats, toppers and other complementary foods show "Not scored". We do not rate veterinary diets either: they are designed for a specific condition, and whether one suits your pet is a question for your vet. You can read exactly how the score works under [How we score](/en/how-we-score).
 

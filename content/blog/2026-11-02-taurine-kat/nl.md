@@ -37,9 +37,9 @@ Taurine zit vooral in **dierlijk weefsel**: vlees, vis en schaaldieren, en extra
 
 Honden maken taurine meestal zelf aan uit andere aminozuren. Toch is er bij sommige honden met een hartspierziekte een laag taurinegehalte gevonden, onder meer in het onderzoek naar graanvrij voer. Meer daarover lees je in [is graanvrij voer beter voor je hond of kat?](/nl/blog/2026-10-12-graanvrij-voer-beter).
 
-## Hoe Scanabowl helpt
+## Hoe ScanABowl helpt
 
-Op elke voerpagina zie je onder *Ingrediënten* de volledige tekst van het etiket, inclusief de toevoegingen. Bij kattenvoer vind je daar meestal de toegevoegde taurine. Scanabowl geeft alleen een score aan **volledig** kattenvoer, dat aan de voedingsnormen moet voldoen – lees ook [volledig of aanvullend diervoeder?](/nl/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
+Op elke voerpagina zie je onder *Ingrediënten* de volledige tekst van het etiket, inclusief de toevoegingen. Bij kattenvoer vind je daar meestal de toegevoegde taurine. ScanABowl geeft alleen een score aan **volledig** kattenvoer, dat aan de voedingsnormen moet voldoen – lees ook [volledig of aanvullend diervoeder?](/nl/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
 
 ## Bronnen
 

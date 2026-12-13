@@ -34,7 +34,7 @@ Where it goes wrong is the **name**. The law allows pet food manufacturers to us
 
 For most animals this is mainly a question of transparency. For an animal with a **food allergy** it is a real problem: you cannot rule out that it contains exactly the chicken or beef your pet reacts to.
 
-## How Scanabowl rates it
+## How ScanABowl rates it
 
 - An ingredient with a **clear name** ("dried chicken", "beef liver") counts for more than a collective name. So it is not about "by-products are bad", but about: do you know what you are feeding?
 - In your [pet's profile](/en/my-pet) you can choose to also hide foods with **vague ingredients** if your pet has allergies.

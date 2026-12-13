@@ -28,4 +28,4 @@ Eine Studie (Hewson-Hughes et al., 2011, *Journal of Experimental Biology*) zeig
 
 Hatte deine Katze schon einmal Harnkristalle, Blasensteine oder Nierenprobleme? Besprich dann mit deiner Tierärztin oder deinem Tierarzt, welches Futter geeignet ist. In solchen Fällen ist manchmal ein therapeutisches Diätfutter nötig.
 
-Auf Scanabowl vergleichen wir Nassfutter mit Nassfutter und Trockenfutter mit Trockenfutter, sodass Trockenfutter keine Punkte verliert, nur weil es trocken ist. Wie das funktioniert, liest du unter [So bewerten wir](/de/how-we-score). Gibst du im [Profil deiner Katze](/de/my-pet) an, dass deine Katze Harnwegsprobleme hat, erhält Nassfutter für deine Katze jedoch einen Pluspunkt.
+Auf ScanABowl vergleichen wir Nassfutter mit Nassfutter und Trockenfutter mit Trockenfutter, sodass Trockenfutter keine Punkte verliert, nur weil es trocken ist. Wie das funktioniert, liest du unter [So bewerten wir](/de/how-we-score). Gibst du im [Profil deiner Katze](/de/my-pet) an, dass deine Katze Harnwegsprobleme hat, erhält Nassfutter für deine Katze jedoch einen Pluspunkt.

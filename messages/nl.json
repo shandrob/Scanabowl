@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Scanabowl – Is het voer van jouw huisdier echt goed? Onafhankelijke scores voor hondenvoer en kattenvoer",
+    "title": "ScanABowl – Is het voer van jouw huisdier echt goed? Onafhankelijke scores voor hondenvoer en kattenvoer",
     "description": "Zoek elk hondenvoer of kattenvoer op en zie een onafhankelijke score op basis van ingrediënten en voedingswaarden. Persoonlijk voor jouw huisdier, met allergieën uitgefilterd."
   },
   "nav": {
@@ -125,7 +125,7 @@
     "allergenTitle": "Zoek per allergie of intolerantie",
     "allergenText": "Strikt gecontroleerde lijsten zonder het ingrediënt én zonder vage bijproducten waarin het verborgen kan zitten.",
     "decoderTitle": "Voer nog niet gevonden? Ontcijfer zelf het etiket",
-    "decoderText": "Plak een willekeurige ingrediëntenlijst en optioneel de analyse voor een directe Scanabowl-uitsplitsing, allergeencheck en scoreschatting.",
+    "decoderText": "Plak een willekeurige ingrediëntenlijst en optioneel de analyse voor een directe ScanABowl-uitsplitsing, allergeencheck en scoreschatting.",
     "decoderButton": "Open Etiket-ontcijferaar",
     "badge": "Onafhankelijk · Wetenschappelijk · Gratis",
     "title": "Is het voer van jouw huisdier echt zo goed als op de verpakking staat?",
@@ -140,7 +140,7 @@
     "ctaPet": "Maak het persoonlijk",
     "statFoods": "voeders beoordeeld",
     "statBrands": "merken",
-    "howTitle": "Zo werkt Scanabowl",
+    "howTitle": "Zo werkt ScanABowl",
     "step": "Stap {n}",
     "step1Title": "Zoek je voer",
     "step1Text": "Zoek op naam of merk, of scan de barcode met je telefoon. Honden en katten worden altijd apart beoordeeld.",
@@ -156,7 +156,7 @@
     "scienceBullet3Title": "Kwaliteit & transparantie van de ingrediëntendeclaratie",
     "scienceBullet3Text": "Duidelijk benoemd vlees of vis met percentages scoort hoog; vage “dierlijke bijproducten”, toegevoegde suikers en onnodige vulstoffen kosten punten.",
     "engineerBadge": "Onafhankelijk kwaliteitsplatform",
-    "engineerText": "Scanabowl is opgezet door een Product & Quality Engineer zonder enig commercieel belang bij specifieke voermerken. Elk merk – van supermarktblik tot dierenwinkelbrok – wordt met exact dezelfde objectieve formule doorgerekend.",
+    "engineerText": "ScanABowl is opgezet door een Product & Quality Engineer zonder enig commercieel belang bij specifieke voermerken. Elk merk – van supermarktblik tot dierenwinkelbrok – wordt met exact dezelfde objectieve formule doorgerekend.",
     "popularTitle": "Meest gezochte voedingen & merken",
     "popularSubtitle": "Bekijk direct de onafhankelijke analyse van veelgezochte honden- en kattenvoeders of blader per merk.",
     "popularFoodsHeading": "Populaire voeranalyses",
@@ -169,7 +169,7 @@
     "allDogs": "Al het hondenvoer",
     "allCats": "Al het kattenvoer",
     "persTitle": "Een voedergids die jouw huisdier kent",
-    "persText": "Vertel één keer over je hond of kat. Scanabowl toont daarna alleen voer dat past – en waarschuwt je als een voer dat niet doet.",
+    "persText": "Vertel één keer over je hond of kat. ScanABowl toont daarna alleen voer dat past – en waarschuwt je als een voer dat niet doet.",
     "persButton": "Maak een huisdierprofiel",
     "persA": "Allergieën en intoleranties uit elke lijst gefilterd",
     "persB": "Rekening met levensfase, grootte en gewichtsdoel",
@@ -266,10 +266,10 @@
     "splitTextFirst": "{forms} komen van dezelfde grondstof ({count} vormen), samen naar schatting {pct}% van het recept – mogelijk meer dan het eerste ingrediënt ({first}). Fabrikanten mogen een grondstof zo verdeeld vermelden; het is geen fout, maar het maakt de volgorde op het etiket minder zeggend.",
     "rankInType": "Nr. {rank} van {total} · {type} · {species}",
     "metaTitle": "{name} – score {score}/100",
-    "metaDescription": "{name} van {brand}: onafhankelijke Scanabowl-score {score}/100 voor {species}voer, met ingrediëntenanalyse, voedingswaarden en allergiecheck.",
+    "metaDescription": "{name} van {brand}: onafhankelijke ScanABowl-score {score}/100 voor {species}voer, met ingrediëntenanalyse, voedingswaarden en allergiecheck.",
     "metaDescriptionNoScore": "{name} van {brand}: ingrediënten en voedingswaarden van {species}voer.",
-    "jsonLdDescription": "{name} van {brand} – dierenvoer geanalyseerd door Scanabowl.",
-    "scoreTitle": "Scanabowl-score",
+    "jsonLdDescription": "{name} van {brand} – dierenvoer geanalyseerd door ScanABowl.",
+    "scoreTitle": "ScanABowl-score",
     "howCalculated": "Hoe wordt dit berekend?",
     "noScoreTitle": "Geen score voor dit voer",
     "notScored": {
@@ -301,8 +301,8 @@
     "compareAlt": "Vergelijk",
     "packSizesTitle": "Andere verpakkingen",
     "shareWhatsapp": "Deel via WhatsApp",
-    "shareMessage": "Bekijk {name} op Scanabowl ({score}/100): {url}",
-    "shareMessageNoScore": "Bekijk {name} op Scanabowl: {url}",
+    "shareMessage": "Bekijk {name} op ScanABowl ({score}/100): {url}",
+    "shareMessageNoScore": "Bekijk {name} op ScanABowl: {url}",
     "copyLink": "Kopieer link",
     "copied": "Gekopieerd!",
     "mobileJumpOrder": "Portie & winkelprijzen",
@@ -322,10 +322,10 @@
       "other": "Functioneel ingrediënt, mineraal, gist of voedingskundige toevoeging ter ondersteuning van een volledig dagmenu."
     },
     "dataTitle": "Over deze gegevens",
-    "dataPack": "Ingrediënten en analyse zoals gedrukt op de verpakking, gecontroleerd door Scanabowl.",
+    "dataPack": "Ingrediënten en analyse zoals gedrukt op de verpakking, gecontroleerd door ScanABowl.",
     "dataScraped": "Ingrediënten en analyse zijn verzameld uit openbare productinformatie en automatisch verwerkt; ze zijn niet altijd handmatig gecontroleerd. Vergelijk ze met de verpakking en meld het ons als er iets niet klopt.",
     "photoCredit": "Foto: {source}, {license}",
-    "dataBrand": "Aangeleverd door de fabrikant en gecontroleerd door Scanabowl. Het wordt met precies dezelfde methode beoordeeld als elk ander voer.",
+    "dataBrand": "Aangeleverd door de fabrikant en gecontroleerd door ScanABowl. Het wordt met precies dezelfde methode beoordeeld als elk ander voer.",
     "reportError": "Klopt er iets niet? Meld een correctie",
     "disclaimer": "De score beschrijft het etiket en is geen diergeneeskundig advies. Bouw nieuw voer altijd geleidelijk op en vraag je dierenarts om advies als je dier een gezondheidsprobleem heeft."
   },
@@ -517,7 +517,7 @@
     "mixedWetHint": "Als je elke dag natvoer geeft, trekken we die calorieën automatisch af bij de dagportie droogvoer.",
     "shareButton": "Kopieer deelbare profiellink",
     "shareCopied": "Profiellink gekopieerd!",
-    "sharedBanner": "Gedeeld profiel voor {name} geladen. Sla het op dit apparaat op om het overal op Scanabowl te gebruiken.",
+    "sharedBanner": "Gedeeld profiel voor {name} geladen. Sla het op dit apparaat op om het overal op ScanABowl te gebruiken.",
     "sharedSave": "Sla {name} op dit apparaat op",
     "sharedDismiss": "Negeren",
     "dislikes": "Wat lust {name} niet?",
@@ -533,7 +533,7 @@
     "betterText": "Hetzelfde soort voer, zonder ingrediënten die je dier niet mag of niet lust, met een hogere match. Eén voer per merk.",
     "compareCurrent": "Vergelijk met het huidige voer",
     "metaTitle": "Mijn huisdier – persoonlijke voedergids",
-    "metaDescription": "Maak een profiel voor je hond of kat met leeftijd, gewicht en allergieën. Scanabowl verbergt voer dat je dier niet mag eten en berekent de dagelijkse portie.",
+    "metaDescription": "Maak een profiel voor je hond of kat met leeftijd, gewicht en allergieën. ScanABowl verbergt voer dat je dier niet mag eten en berekent de dagelijkse portie.",
     "title": "Het profiel van je huisdier",
     "subtitle": "Vertel ons over je hond of kat. Alles blijft op dit apparaat – er is geen account en er wordt niets naar ons gestuurd.",
     "yourPets": "Jouw huisdieren",
@@ -615,7 +615,7 @@
   },
   "method": {
     "metaTitle": "Zo beoordelen wij dierenvoer",
-    "metaDescription": "Precies hoe de Scanabowl-score wordt berekend: voedingsprofiel, kwaliteit van ingrediënten en schone receptuur – met de wetenschappelijke bronnen erachter.",
+    "metaDescription": "Precies hoe de ScanABowl-score wordt berekend: voedingsprofiel, kwaliteit van ingrediënten en schone receptuur – met de wetenschappelijke bronnen erachter.",
     "title": "Zo beoordelen wij dierenvoer",
     "intro": "Elk voer krijgt een score van 0 tot 100. Die wordt met een vaste formule berekend uit de ingrediëntenlijst en de analytische bestanddelen op de verpakking, met gepubliceerde richtlijnen uit de diervoeding. Deze pagina legt elke stap uit, zodat je het zelf kunt beoordelen.",
     "glance": "De score in een oogopslag",
@@ -629,7 +629,7 @@
       {
         "h": "Wat de score wel en niet is",
         "p": [
-          "De Scanabowl-score beoordeelt het **etiket**: de ingrediëntenlijst en de analytische bestanddelen die op de verpakking staan. Hij kan niet zien hoe goed verteerbaar een voer werkelijk is, hoe goed het gemaakt wordt of of het in voedingsproeven is aangetoond.",
+          "De ScanABowl-score beoordeelt het **etiket**: de ingrediëntenlijst en de analytische bestanddelen die op de verpakking staan. Hij kan niet zien hoe goed verteerbaar een voer werkelijk is, hoe goed het gemaakt wordt of of het in voedingsproeven is aangetoond.",
           "De World Small Animal Veterinary Association (WSAVA) wijst erop dat een ingrediëntenlijst op zichzelf weinig zegt over de kwaliteit van een voer, en adviseert ook te kijken naar kwaliteitscontrole en onderzoek van de fabrikant. Gebruik onze score om recepturen te vergelijken en zwakke punten te ontdekken – en overleg met je dierenarts, zeker als je dier een medische aandoening heeft."
         ]
       },
@@ -744,14 +744,14 @@
     "authorised": "Ik bevestig dat ik bevoegd ben deze informatie namens het bedrijf in te dienen en dat zij overeenkomt met de verpakking.",
     "submit": "Indienen ter controle",
     "csvTitle": "Veel producten? Stuur een CSV",
-    "csvText": "Heb je een groter assortiment? Download ons CSV-sjabloon (Excel-compatibel) en mail je ingevulde bestand naar [info@scanabowl.com](mailto:info@scanabowl.com). Bestaande producten op Scanabowl worden automatisch verrijkt en nieuwe producten toegevoegd.",
+    "csvText": "Heb je een groter assortiment? Download ons CSV-sjabloon (Excel-compatibel) en mail je ingevulde bestand naar [info@scanabowl.com](mailto:info@scanabowl.com). Bestaande producten op ScanABowl worden automatisch verrijkt en nieuwe producten toegevoegd.",
     "csvButton": "Download CSV-sjabloon",
     "b2bTitle": "Keurmerklicentie & merkpartnerschap",
     "b2bIntro": "Scoort jouw voer uit zichzelf hoog? Merken kunnen nooit een hogere score kopen, maar wel transparant samenwerken.",
-    "badgeLicenseTitle": "Scanabowl Score-keurmerk (75+/100)",
-    "badgeLicenseText": "Voeders die onafhankelijk score A of B behalen, kunnen het officiële Scanabowl-scorebadge licentiëren voor verpakking en webshop.",
+    "badgeLicenseTitle": "ScanABowl Score-keurmerk (75+/100)",
+    "badgeLicenseText": "Voeders die onafhankelijk score A of B behalen, kunnen het officiële ScanABowl-scorebadge licentiëren voor verpakking en webshop.",
     "verifiedPageTitle": "Geverifieerde merkpagina",
-    "verifiedPageText": "Beheer officiële productfoto's, directe webshoplinks of een bezoekerskorting op jullie eigen Scanabowl-merkpagina.",
+    "verifiedPageText": "Beheer officiële productfoto's, directe webshoplinks of een bezoekerskorting op jullie eigen ScanABowl-merkpagina.",
     "b2bCta": "Vraag partnerschap aan"
   },
   "forms": {
@@ -773,7 +773,7 @@
     "emailNotify": "Je e-mailadres (optioneel)",
     "emailOptional": "Je e-mailadres (optioneel)",
     "emailPrivacy": "Wordt alleen gebruikt om je over dit bericht te antwoorden.",
-    "consent": "Ik ga ermee akkoord dat Scanabowl mijn e-mailadres en bericht bewaart om dit verzoek af te handelen, zoals beschreven in het privacybeleid.",
+    "consent": "Ik ga ermee akkoord dat ScanABowl mijn e-mailadres en bericht bewaart om dit verzoek af te handelen, zoals beschreven in het privacybeleid.",
     "sendSuggestion": "Voorstel versturen",
     "sendReport": "Correctie versturen",
     "sending": "Versturen…",
@@ -787,7 +787,7 @@
     "photosRemove": "Foto verwijderen",
     "photosLimit": "Je kunt maximaal {max} foto's meesturen.",
     "photosError": "Deze foto kon niet worden gelezen. Probeer een andere foto.",
-    "photoPermission": "Scanabowl mag mijn foto van de voorkant gebruiken als productfoto op de site.",
+    "photoPermission": "ScanABowl mag mijn foto van de voorkant gebruiken als productfoto op de site.",
     "thanksTitle": "Bedankt!",
     "thanksText": "We hebben je bericht ontvangen en bekijken het zo snel mogelijk.",
     "errorTitle": "We konden je bericht niet versturen",
@@ -797,17 +797,17 @@
   },
   "contact": {
     "metaTitle": "Contact",
-    "metaDescription": "Vragen, feedback of een voer dat we moeten toevoegen? Neem contact op met Scanabowl.",
+    "metaDescription": "Vragen, feedback of een voer dat we moeten toevoegen? Neem contact op met ScanABowl.",
     "title": "Contact",
     "intro": "Vragen, ideeën of feedback? Stuur ons een bericht of mail naar",
     "message": "Je bericht",
     "send": "Bericht versturen"
   },
   "about": {
-    "metaTitle": "Over Scanabowl",
-    "metaDescription": "Scanabowl maakt etiketten van dierenvoer begrijpelijk met onafhankelijke, wetenschappelijk onderbouwde scores.",
-    "title": "Over Scanabowl",
-    "intro": "Scanabowl helpt dierenbezitters te begrijpen wat er echt in de voerbak van hun hond of kat zit.",
+    "metaTitle": "Over ScanABowl",
+    "metaDescription": "ScanABowl maakt etiketten van dierenvoer begrijpelijk met onafhankelijke, wetenschappelijk onderbouwde scores.",
+    "title": "Over ScanABowl",
+    "intro": "ScanABowl helpt dierenbezitters te begrijpen wat er echt in de voerbak van hun hond of kat zit.",
     "sections": [
       {
         "h": "Wat ons anders maakt",
@@ -820,7 +820,7 @@
       },
       {
         "h": "Hoe we gefinancierd worden",
-        "p": ["Scanabowl is een onafhankelijk project en is volledig gratis te gebruiken. Merken kunnen niet betalen voor een hogere score of plaatsing."]
+        "p": ["ScanABowl is een onafhankelijk project en is volledig gratis te gebruiken. Merken kunnen niet betalen voor een hogere score of plaatsing."]
       },
       {
         "h": "Doe mee",
@@ -835,9 +835,9 @@
   },
   "privacy": {
     "metaTitle": "Privacybeleid",
-    "metaDescription": "Hoe Scanabowl met je gegevens omgaat: het profiel van je huisdier blijft op je apparaat, en we gebruiken je e-mailadres alleen om je te antwoorden.",
+    "metaDescription": "Hoe ScanABowl met je gegevens omgaat: het profiel van je huisdier blijft op je apparaat, en we gebruiken je e-mailadres alleen om je te antwoorden.",
     "title": "Privacybeleid",
-    "intro": "We verzamelen zo min mogelijk gegevens. Je kunt Scanabowl gebruiken zonder account en zonder ons persoonsgegevens te geven.",
+    "intro": "We verzamelen zo min mogelijk gegevens. Je kunt ScanABowl gebruiken zonder account en zonder ons persoonsgegevens te geven.",
     "sections": [
       {
         "h": "Het profiel van je huisdier",
@@ -872,13 +872,13 @@
   },
   "terms": {
     "metaTitle": "Gebruiksvoorwaarden",
-    "metaDescription": "De voorwaarden voor het gebruik van Scanabowl.",
+    "metaDescription": "De voorwaarden voor het gebruik van ScanABowl.",
     "title": "Gebruiksvoorwaarden",
-    "intro": "Door Scanabowl te gebruiken ga je akkoord met deze voorwaarden.",
+    "intro": "Door ScanABowl te gebruiken ga je akkoord met deze voorwaarden.",
     "sections": [
       {
         "h": "Informatie, geen advies",
-        "p": ["Scanabowl geeft algemene informatie over dierenvoer. De scores en toelichtingen zijn geen diergeneeskundig advies en vervangen geen bezoek aan je dierenarts. Raadpleeg altijd een dierenarts voordat je het voer van een dier met een medische aandoening wijzigt."]
+        "p": ["ScanABowl geeft algemene informatie over dierenvoer. De scores en toelichtingen zijn geen diergeneeskundig advies en vervangen geen bezoek aan je dierenarts. Raadpleeg altijd een dierenarts voordat je het voer van een dier met een medische aandoening wijzigt."]
       },
       {
         "h": "Juistheid",
@@ -886,40 +886,40 @@
       },
       {
         "h": "Links naar derden en winkels",
-        "p": ["Links naar zooplus, bol.com en andere sites staan er voor het gemak. Prijzen, voorraad en levering worden door de winkel bepaald. Elke aankoop is een overeenkomst tussen jou en de winkel; Scanabowl is daarbij geen partij."]
+        "p": ["Links naar zooplus, bol.com en andere sites staan er voor het gemak. Prijzen, voorraad en levering worden door de winkel bepaald. Elke aankoop is een overeenkomst tussen jou en de winkel; ScanABowl is daarbij geen partij."]
       },
       {
         "h": "Ingezonden informatie",
-        "p": ["Als je als bedrijf productinformatie indient, bevestig je dat je daartoe bevoegd bent en dat zij juist is. Je geeft Scanabowl het recht deze informatie te publiceren en te beoordelen. Indienen geeft geen garantie op publicatie of een bepaalde score."]
+        "p": ["Als je als bedrijf productinformatie indient, bevestig je dat je daartoe bevoegd bent en dat zij juist is. Je geeft ScanABowl het recht deze informatie te publiceren en te beoordelen. Indienen geeft geen garantie op publicatie of een bepaalde score."]
       },
       {
         "h": "Intellectueel eigendom",
-        "p": ["Het ontwerp, de teksten, de scoremethode en de software van Scanabowl zijn beschermd. Je mag links en korte citaten delen met bronvermelding. Massaal kopiëren van de database is niet toegestaan zonder toestemming."]
+        "p": ["Het ontwerp, de teksten, de scoremethode en de software van ScanABowl zijn beschermd. Je mag links en korte citaten delen met bronvermelding. Massaal kopiëren van de database is niet toegestaan zonder toestemming."]
       },
       {
         "h": "Aansprakelijkheid en toepasselijk recht",
-        "p": ["Voor zover de wet dat toestaat, is Scanabowl niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site of het vertrouwen op de inhoud. Nederlands recht is van toepassing en geschillen worden voorgelegd aan de bevoegde Nederlandse rechter."]
+        "p": ["Voor zover de wet dat toestaat, is ScanABowl niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site of het vertrouwen op de inhoud. Nederlands recht is van toepassing en geschillen worden voorgelegd aan de bevoegde Nederlandse rechter."]
       }
     ]
   },
   "affiliate": {
     "metaTitle": "Affiliate-vermelding",
-    "metaDescription": "Hoe Scanabowl geld verdient met affiliate-links naar zooplus en bol.com – en waarom dat de scores nooit beïnvloedt.",
+    "metaDescription": "Hoe ScanABowl geld verdient met affiliate-links naar zooplus en bol.com – en waarom dat de scores nooit beïnvloedt.",
     "title": "Affiliate-vermelding",
-    "intro": "Scanabowl is gratis te gebruiken. Op deze pagina leggen we uit hoe we geld verdienen.",
+    "intro": "ScanABowl is gratis te gebruiken. Op deze pagina leggen we uit hoe we geld verdienen.",
     "sections": [
       {
         "h": "zooplus-partnerprogramma (via Awin)",
         "p": [
-          "Scanabowl doet mee aan het partnerprogramma van zooplus, via het affiliatenetwerk Awin. Als je op ‘Zoek bij zooplus’ klikt en iets koopt, ontvangen wij mogelijk een commissie van zooplus. Het kost jou niets extra.",
-          "Scanabowl is een onafhankelijke website en is niet eigendom van of verbonden aan zooplus. zooplus heeft geen invloed op onze inhoud, scores of aanbevelingen. Bestellingen plaats je rechtstreeks bij zooplus; zooplus is verantwoordelijk voor prijs, levering en klantenservice."
+          "ScanABowl doet mee aan het partnerprogramma van zooplus, via het affiliatenetwerk Awin. Als je op ‘Zoek bij zooplus’ klikt en iets koopt, ontvangen wij mogelijk een commissie van zooplus. Het kost jou niets extra.",
+          "ScanABowl is een onafhankelijke website en is niet eigendom van of verbonden aan zooplus. zooplus heeft geen invloed op onze inhoud, scores of aanbevelingen. Bestellingen plaats je rechtstreeks bij zooplus; zooplus is verantwoordelijk voor prijs, levering en klantenservice."
         ]
       },
       {
         "h": "bol.com",
         "p": [
           "Links naar bol.com kunnen ook affiliate-links zijn, via het bol.com Partnerprogramma. Ook dan kost het jou niets extra.",
-          "Scanabowl is niet eigendom van of verbonden aan bol.com. bol.com heeft geen invloed op onze inhoud, scores of aanbevelingen. Bestellingen plaats je rechtstreeks bij bol.com; bol.com is verantwoordelijk voor prijs, levering en klantenservice."
+          "ScanABowl is niet eigendom van of verbonden aan bol.com. bol.com heeft geen invloed op onze inhoud, scores of aanbevelingen. Bestellingen plaats je rechtstreeks bij bol.com; bol.com is verantwoordelijk voor prijs, levering en klantenservice."
         ]
       },
       {
@@ -940,7 +940,7 @@
       {
         "h": "Wat we met de inkomsten doen",
         "p": [
-          "De inkomsten investeren we in Scanabowl: hosting, het actueel houden van de database en het bouwen van nieuwe functies."
+          "De inkomsten investeren we in ScanABowl: hosting, het actueel houden van de database en het bouwen van nieuwe functies."
         ]
       }
     ]
@@ -949,7 +949,7 @@
     "indexMetaTitle": "Beste hondenvoer en kattenvoer {year}: onafhankelijke toplijsten",
     "indexMetaDescription": "Het beste kittenvoer, puppyvoer, natvoer, seniorvoer en meer: toplijsten die automatisch gerangschikt zijn op een onafhankelijke score. Geen betaalde plekken.",
     "indexTitle": "Het beste voer voor jouw hond of kat",
-    "indexIntro": "Toplijsten per situatie, van kitten tot senior en van natvoer tot voer met één eiwitbron. Elke lijst wordt automatisch samengesteld uit de voeders in onze database, op volgorde van hun Scanabowl-score.",
+    "indexIntro": "Toplijsten per situatie, van kitten tot senior en van natvoer tot voer met één eiwitbron. Elke lijst wordt automatisch samengesteld uit de voeders in onze database, op volgorde van hun ScanABowl-score.",
     "indexNote": "De lijsten worden bij elke update van de database opnieuw berekend. Geen enkel merk kan een plek kopen. We verdienen mogelijk een commissie als je via een link bestelt, maar dat heeft nooit invloed op de volgorde.",
     "forCats": "Voor katten",
     "forDogs": "Voor honden",
@@ -969,7 +969,7 @@
     "view": "Bekijk score en ingrediënten",
     "lookFor": "Waar let je op?",
     "howRanked": "Zo is deze lijst gemaakt",
-    "howRankedText": "Automatisch, zonder handwerk: alle volledige voeders die bij dit onderwerp passen, op volgorde van hun Scanabowl-score. Per recept tonen we één verpakkingsgrootte en per merk hooguit {perBrand} voeders, zodat je echt iets te kiezen hebt. Dieetvoer van de dierenarts, snacks, aanvullend voer en voeders met te weinig etiketgegevens staan er niet in. Geen enkel merk kan een plek kopen. De score beschrijft het etiket en is geen diergeneeskundig advies. [Zo berekenen we de score](/{lang}/how-we-score).",
+    "howRankedText": "Automatisch, zonder handwerk: alle volledige voeders die bij dit onderwerp passen, op volgorde van hun ScanABowl-score. Per recept tonen we één verpakkingsgrootte en per merk hooguit {perBrand} voeders, zodat je echt iets te kiezen hebt. Dieetvoer van de dierenarts, snacks, aanvullend voer en voeders met te weinig etiketgegevens staan er niet in. Geen enkel merk kan een plek kopen. De score beschrijft het etiket en is geen diergeneeskundig advies. [Zo berekenen we de score](/{lang}/how-we-score).",
     "seeAll": "Alle voeders in de voerzoeker",
     "compareTop": "Vergelijk de top 3",
     "readMore": "Lees meer op de blog",
@@ -1032,12 +1032,12 @@
     "contribute": "Doe mee",
     "legal": "Juridisch",
     "vat": "BTW",
-    "disclaimer": "Scanabowl geeft algemene informatie en geen diergeneeskundig advies. Scores beschrijven productetiketten en worden automatisch berekend.",
+    "disclaimer": "ScanABowl geeft algemene informatie en geen diergeneeskundig advies. Scores beschrijven productetiketten en worden automatisch berekend.",
     "photos": "Een deel van de productfoto's komt van {source} (licentie CC BY-SA 3.0)."
   },
   "brandPages": {
     "indexMetaTitle": "Alle merken hondenvoer en kattenvoer vergeleken",
-    "indexMetaDescription": "Vergelijk {count} merken hondenvoer en kattenvoer op hun gemiddelde Scanabowl-score, berekend uit ingrediënten en voedingswaarden.",
+    "indexMetaDescription": "Vergelijk {count} merken hondenvoer en kattenvoer op hun gemiddelde ScanABowl-score, berekend uit ingrediënten en voedingswaarden.",
     "indexTitle": "Alle merken",
     "indexIntro": "Hoe doen de merken het gemiddeld? Hier staat elk merk met minstens {min} voeders in onze database, met de gemiddelde score van de voeders die we kunnen beoordelen. Klik op een merk om alle voeders te zien.",
     "topTitle": "Hoogst scorende merken",
@@ -1047,8 +1047,8 @@
     "avg": "gemiddeld {score}",
     "noAvg": "nog geen score",
     "metaTitle": "Is {brand} goed voer? Onafhankelijke score & test",
-    "metaDescription": "Is {brand} goed honden- of kattenvoer? Bekijk de onafhankelijke Scanabowl-score van {count} voeders van {brand}, inclusief ingrediënten, eiwit- en koolhydraatgehalte.",
-    "intro": "Scanabowl heeft {count} voeders van {brand} in de database. Elk voer is beoordeeld op het etiket – ingrediënten en voedingswaarden – met precies dezelfde methode als elk ander merk.",
+    "metaDescription": "Is {brand} goed honden- of kattenvoer? Bekijk de onafhankelijke ScanABowl-score van {count} voeders van {brand}, inclusief ingrediënten, eiwit- en koolhydraatgehalte.",
+    "intro": "ScanABowl heeft {count} voeders van {brand} in de database. Elk voer is beoordeeld op het etiket – ingrediënten en voedingswaarden – met precies dezelfde methode als elk ander merk.",
     "statFoods": "Voeders in de database",
     "statAvg": "Gemiddelde score",
     "statBest": "Hoogste score",
@@ -1058,7 +1058,7 @@
     "catsTitle": "Kattenvoer van {brand}",
     "showAll": "Alle {count} voeders in de voerzoeker",
     "notScoredNote": "{count} voeders van {brand} hebben geen score: dieetvoer van de dierenarts, snacks, aanvullend voer, of voer waarvan we de ingrediëntenlijst nog niet hebben.",
-    "independent": "Scanabowl is niet verbonden aan {brand} en ontvangt niets van merken. Scores beschrijven het etiket; ze zeggen niets over de productie en zijn geen advies voor jouw dier.",
+    "independent": "ScanABowl is niet verbonden aan {brand} en ontvangt niets van merken. Scores beschrijven het etiket; ze zeggen niets over de productie en zijn geen advies voor jouw dier.",
     "moreFromBrand": "Alle voeders van {brand}",
     "scoredCount": "beoordeeld",
     "statLowest": "Laagste score",
@@ -1078,7 +1078,7 @@
   },
   "allergenPages": {
     "metaTitle": "Honden- & kattenvoer zonder {allergen} – strikt gecontroleerd",
-    "metaDescription": "Alle {count} volledige honden- en kattenvoeders gegarandeerd zonder {allergen} en zonder vage dierlijke of plantaardige bijproducten, gerangschikt op Scanabowl-score.",
+    "metaDescription": "Alle {count} volledige honden- en kattenvoeders gegarandeerd zonder {allergen} en zonder vage dierlijke of plantaardige bijproducten, gerangschikt op ScanABowl-score.",
     "strictBadge": "Strikt gecontroleerd · ook vrij van vage bijproducten",
     "h1": "Dierenvoer zonder {allergen}",
     "intro": "Zoek je hondenvoer of kattenvoer zonder {allergen}? Hieronder staan alle {count} volledige voeders uit onze database waarin geen {allergen} zit én waarin geen vage groepsnamen staan waar {allergen} achter kan schuilen.",
@@ -1096,11 +1096,11 @@
   },
   "support": {
     "badge": "100% gratis voor iedere huisdiereigenaar",
-    "title": "Help Scanabowl onafhankelijk en vrij van betaalmuren te houden",
+    "title": "Help ScanABowl onafhankelijk en vrij van betaalmuren te houden",
     "text": "Wij zetten bewust geen enkele tool achter een betaalmuur: elke eigenaar moet het beste voor zijn hond of kat kunnen kiezen. Heeft de portiecalculator of allergiecheck jou geld of zorgen bespaard? Steun dan vrijwillig onze hosting en database-updates.",
-    "cta": "Steun Scanabowl vrijwillig",
+    "cta": "Steun ScanABowl vrijwillig",
     "note": "Geen abonnement · volledig vrijblijvend",
-    "footerLink": "Steun Scanabowl (gratis houden)"
+    "footerLink": "Steun ScanABowl (gratis houden)"
   },
   "insurance": {
     "navTitle": "Dierenverzekering & zorgkosten",
@@ -1142,7 +1142,7 @@
   },
   "decoder": {
     "metaTitle": "Interactieve Etiket-ontcijferaar voor dierenvoer",
-    "metaDescription": "Plak elke ingrediëntenlijst van honden- of kattenvoer en zie direct de verhouding dierlijk vs. plantaardig, verborgen allergenen en een geschatte Scanabowl-score.",
+    "metaDescription": "Plak elke ingrediëntenlijst van honden- of kattenvoer en zie direct de verhouding dierlijk vs. plantaardig, verborgen allergenen en een geschatte ScanABowl-score.",
     "badge": "Direct in je browser · niets wordt opgeslagen",
     "title": "Etiket-ontcijferaar voor dierenvoer",
     "intro": "Heb je een zak in handen die nog niet in onze database staat? Plak de ingrediëntenlijst en optioneel de analysewaarden hieronder om te zien wat er écht in zit.",
@@ -1162,11 +1162,11 @@
     "ash": "Ruwe as (%)",
     "moisture": "Vocht (%)",
     "emptyTitle": "Plak links een ingrediëntenlijst",
-    "emptyText": "Zodra je ingrediënten invult (of een voorbeeld kiest), verschijnen hier direct de Scanabowl-score, ingrediëntanalyse en gevonden allergenen.",
+    "emptyText": "Zodra je ingrediënten invult (of een voorbeeld kiest), verschijnen hier direct de ScanABowl-score, ingrediëntanalyse en gevonden allergenen.",
     "allergensTitle": "Gevonden allergenen",
     "allergensDefinite": "Bevat zeker",
     "allergensPossible": "Kan verborgen zitten (vaag etiket)",
     "allergensNone": "Geen veelvoorkomende voedselallergenen herkend in deze tekst.",
-    "disclaimer": "Live berekend in je browser met de echte Scanabowl-formule. Zonder volledige analytische bestanddelen gebruikt het voedingsdeel (35 pt) een voorzichtige schatting."
+    "disclaimer": "Live berekend in je browser met de echte ScanABowl-formule. Zonder volledige analytische bestanddelen gebruikt het voedingsdeel (35 pt) een voorzichtige schatting."
   }
 }

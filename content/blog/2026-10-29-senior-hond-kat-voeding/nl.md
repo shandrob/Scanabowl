@@ -44,9 +44,9 @@ Daarom geldt voor oudere katten:
 - **Houd het gewicht bij** en stel de portie bij met kleine stappen.
 - **Water**: zorg dat er altijd vers water staat, en bij katten liefst op meerdere plekken.
 
-## Hoe Scanabowl helpt
+## Hoe ScanABowl helpt
 
-Vul in het [profiel van je huisdier](/nl/my-pet) de geboortedatum of leeftijd in. Scanabowl bepaalt dan zelf of je dier jong, volwassen of senior is, past de energieberekening daarop aan en laat bij elk voer zien of het bij die levensfase past. In de [voerzoeker](/nl/foods?stage=senior) filter je op seniorvoer.
+Vul in het [profiel van je huisdier](/nl/my-pet) de geboortedatum of leeftijd in. ScanABowl bepaalt dan zelf of je dier jong, volwassen of senior is, past de energieberekening daarop aan en laat bij elk voer zien of het bij die levensfase past. In de [voerzoeker](/nl/foods?stage=senior) filter je op seniorvoer.
 
 ## Bronnen
 

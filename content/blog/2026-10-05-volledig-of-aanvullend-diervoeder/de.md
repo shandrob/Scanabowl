@@ -35,7 +35,7 @@ Viele Verpackungen sind mehrsprachig. Achte auf diese Begriffe:
 | Englisch | complete feed / complete pet food | complementary feed / complementary pet food |
 | Französisch | aliment complet | aliment complémentaire |
 
-## Warum Scanabowl nur Alleinfuttermittel bewertet
+## Warum ScanABowl nur Alleinfuttermittel bewertet
 
 Unser Score vergleicht die Nährwerte mit den Mindestwerten der FEDIAF-Richtlinien für ein Alleinfuttermittel. Ergänzungsfutter ist dafür gar nicht gedacht, ein solcher Vergleich wäre also unfair. Deshalb siehst du bei Snacks, Toppern und anderem Ergänzungsfutter „Keine Bewertung“. Tierärztliche Diätfutter bewerten wir ebenfalls nicht: Sie sind für eine bestimmte Erkrankung entwickelt, und ob sie passen, entscheidet deine Tierarztpraxis. Wie unsere Bewertung genau funktioniert, liest du unter [So bewerten wir](/de/how-we-score).
 

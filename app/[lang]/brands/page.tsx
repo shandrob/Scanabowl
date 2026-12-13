@@ -81,7 +81,7 @@ export default async function BrandsPage({ params }: { params: Promise<{ lang: s
               </li>
             </ul>
             <a
-              href={`mailto:${SITE.email}?subject=${encodeURIComponent("Scanabowl Brand Partnership / Score Badge")}`}
+              href={`mailto:${SITE.email}?subject=${encodeURIComponent("ScanABowl Brand Partnership / Score Badge")}`}
               className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-brand px-4 py-2.5 font-sans text-sm font-semibold text-white transition hover:bg-brand-deep"
             >
               {t("brands.b2bCta")}

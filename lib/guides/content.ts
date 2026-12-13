@@ -30,7 +30,7 @@ const nl: Texts = {
     title: "Beste kittenvoer {year}: de top 10 op onafhankelijke score",
     description: "Welk kittenvoer scoort het best? De top 10 uit {count} kittenvoeders, automatisch gerangschikt op ingrediënten en voedingswaarden. Geen betaalde plekken.",
     card: "Voer voor groeiende katten tot ongeveer een jaar.",
-    intro: "Een kitten groeit in een jaar uit tot een volwassen kat en heeft per kilo lichaamsgewicht veel meer energie en eiwit nodig dan een volwassen kat. Dit zijn de kittenvoeders met de hoogste Scanabowl-score.",
+    intro: "Een kitten groeit in een jaar uit tot een volwassen kat en heeft per kilo lichaamsgewicht veel meer energie en eiwit nodig dan een volwassen kat. Dit zijn de kittenvoeders met de hoogste ScanABowl-score.",
     tips: [
       "**Kies voer voor groei.** Op de verpakking staat “kitten”, “junior” of “alle levensfasen”. Voer voor volwassen katten is niet gemaakt voor groei: de FEDIAF-richtlijnen hebben aparte, hogere normen voor groeiende dieren.",
       "**Geef kleine porties, vaak.** Een kitten heeft een kleine maag maar een hoge energiebehoefte: in de eerste maanden ongeveer twee tot tweeënhalf keer zoveel per kilo als een volwassen kat (FEDIAF).",
@@ -82,7 +82,7 @@ const nl: Texts = {
     title: "Beste voer voor gesteriliseerde katten {year}: top 10",
     description: "Welk voer voor gesteriliseerde of gecastreerde katten scoort het best? De top 10 uit {count} voeders, onafhankelijk gerangschikt op ingrediënten en voedingswaarden.",
     card: "Voer met “sterilised” of “castrated” op de verpakking.",
-    intro: "Na sterilisatie of castratie heeft een kat minder energie nodig, terwijl de trek vaak toeneemt. Dit zijn de voeders voor gesteriliseerde katten met de hoogste Scanabowl-score.",
+    intro: "Na sterilisatie of castratie heeft een kat minder energie nodig, terwijl de trek vaak toeneemt. Dit zijn de voeders voor gesteriliseerde katten met de hoogste ScanABowl-score.",
     tips: [
       "**De portie is belangrijker dan het label.** De FEDIAF-richtlijnen rekenen voor een gesteriliseerde of binnenkat met ongeveer een kwart minder energie dan voor een actieve kat. Vink in je [huisdierprofiel](/{lang}/my-pet) aan dat je kat gesteriliseerd is, dan rekenen we daarmee.",
       "**“Sterilised” is geen wettelijk begrip.** Zulke voeders zijn meestal wat minder energierijk, maar elk volledig voer werkt als je de juiste hoeveelheid geeft.",
@@ -130,7 +130,7 @@ const nl: Texts = {
     title: "Beste light & indoor kattenbrokken {year}: top 10 op score",
     description: "Kattenbrokken met maximaal 15% vet op droge stof voor binnenkatten en katten die op gewicht moeten blijven: de top 10 uit {count} voeders.",
     card: "Brokken met een gematigd vetgehalte (tot 15% op droge stof) voor binnenkatten.",
-    intro: "Binnenkatten en katten met aanleg voor overgewicht verbruiken minder energie. In deze lijst staan alleen droogvoeders voor volwassen katten met hoogstens 15% vet op droge stof, gerangschikt op hun Scanabowl-score.",
+    intro: "Binnenkatten en katten met aanleg voor overgewicht verbruiken minder energie. In deze lijst staan alleen droogvoeders voor volwassen katten met hoogstens 15% vet op droge stof, gerangschikt op hun ScanABowl-score.",
     tips: [
       "**Hoog eiwit, gematigd vet.** Bij afvallen of op gewicht blijven wil je dat je kat vet verliest en geen spiermassa. Kies daarom een voer met veel dierlijk eiwit en minder vet.",
       "**Kijk naar het echte vetgehalte, niet alleen naar het woord “Light”.** Wij filteren deze lijst streng op maximaal 15% vet op droge stof.",
@@ -142,7 +142,7 @@ const nl: Texts = {
     title: "Beste puppyvoer {year}: de top 10 op onafhankelijke score",
     description: "Welk puppyvoer scoort het best? De top 10 uit {count} voeders voor pups, automatisch gerangschikt op ingrediënten en voedingswaarden. Geen betaalde plekken.",
     card: "Voer voor groeiende honden van elk formaat.",
-    intro: "Een pup heeft meer eiwit, energie en mineralen nodig dan een volwassen hond, maar ook weer niet te veel. Dit zijn de puppyvoeders met de hoogste Scanabowl-score. Heb je een pup van een groot ras? Kijk dan bij [puppyvoer voor grote rassen](/{lang}/best/large-breed-puppy-food).",
+    intro: "Een pup heeft meer eiwit, energie en mineralen nodig dan een volwassen hond, maar ook weer niet te veel. Dit zijn de puppyvoeders met de hoogste ScanABowl-score. Heb je een pup van een groot ras? Kijk dan bij [puppyvoer voor grote rassen](/{lang}/best/large-breed-puppy-food).",
     tips: [
       "**Kies voer voor groei.** Op de verpakking staat “puppy”, “junior” of “alle levensfasen”. De FEDIAF-richtlijnen hebben voor groei hogere normen voor onder meer eiwit, vet en calcium.",
       "**Past het bij de grootte van je hond?** Kleine en grote rassen groeien heel anders. Veel merken hebben aparte varianten voor kleine, middelgrote en grote rassen.",
@@ -192,7 +192,7 @@ const nl: Texts = {
     title: "Beste hondenvoer voor kleine rassen {year}: top 10",
     description: "Hondenvoer voor kleine rassen met de hoogste onafhankelijke score: de top 10 uit {count} voeders voor kleine en mini-honden.",
     card: "Voer voor kleine en mini-rassen.",
-    intro: "Kleine honden hebben per kilo lichaamsgewicht meer energie nodig dan grote honden, en vaak kleinere brokken. Dit zijn de voeders voor kleine rassen met de hoogste Scanabowl-score.",
+    intro: "Kleine honden hebben per kilo lichaamsgewicht meer energie nodig dan grote honden, en vaak kleinere brokken. Dit zijn de voeders voor kleine rassen met de hoogste ScanABowl-score.",
     tips: [
       "**Kleine porties, grote verschillen.** Een hond van 5 kilo eet ongeveer 100 gram brokken per dag. Tien gram te veel is dan al 10% extra. Weeg de portie af.",
       "**Stem de portie af op je hond.** Een actieve kleine hond heeft meer nodig dan een rustige schoothond. Het [huisdierprofiel](/{lang}/my-pet) rekent dat voor je uit.",
@@ -204,7 +204,7 @@ const nl: Texts = {
     title: "Beste hondenvoer voor grote rassen {year}: top 10",
     description: "Hondenvoer voor grote rassen met de hoogste onafhankelijke score: de top 10 uit {count} voeders voor volwassen honden van grote rassen.",
     card: "Voer voor volwassen honden van grote rassen.",
-    intro: "Bij grote honden telt elke kilo extra voor de gewrichten. Dit zijn de voeders voor volwassen honden van grote rassen met de hoogste Scanabowl-score.",
+    intro: "Bij grote honden telt elke kilo extra voor de gewrichten. Dit zijn de voeders voor volwassen honden van grote rassen met de hoogste ScanABowl-score.",
     tips: [
       "**Een slanke hond leeft langer.** In een langlopend onderzoek bij labradors leefden honden die 25% minder voer kregen dan hun nestgenoten gemiddeld bijna twee jaar langer, en kregen ze later last van artrose (Kealy et al., 2002).",
       "**Het label is minder belangrijk dan de portie.** Voer voor grote rassen heeft vaak grotere brokken en iets minder energie per gram, maar de juiste hoeveelheid maakt het verschil.",
@@ -279,7 +279,7 @@ const en: Texts = {
     title: "Best kitten food {year}: the top 10 by independent score",
     description: "Which kitten food scores best? The top 10 of {count} kitten foods, ranked automatically on ingredients and nutrients. No paid placements.",
     card: "Food for growing cats up to about one year.",
-    intro: "A kitten grows into an adult cat within a year and needs far more energy and protein per kilo of body weight than an adult cat. These are the kitten foods with the highest Scanabowl score.",
+    intro: "A kitten grows into an adult cat within a year and needs far more energy and protein per kilo of body weight than an adult cat. These are the kitten foods with the highest ScanABowl score.",
     tips: [
       "**Choose a food made for growth.** The pack says “kitten”, “junior” or “all life stages”. Adult cat food is not made for growth: the FEDIAF guidelines have separate, higher standards for growing animals.",
       "**Feed small meals, often.** A kitten has a small stomach but a high energy need: in the first months about two to two and a half times as much per kilo as an adult cat (FEDIAF).",
@@ -331,7 +331,7 @@ const en: Texts = {
     title: "Best food for neutered cats {year}: top 10",
     description: "Which food for spayed or neutered cats scores best? The top 10 of {count} foods, ranked independently on ingredients and nutrients.",
     card: "Food labelled “sterilised” or “neutered”.",
-    intro: "After spaying or neutering, a cat needs less energy while its appetite often increases. These are the foods for neutered cats with the highest Scanabowl score.",
+    intro: "After spaying or neutering, a cat needs less energy while its appetite often increases. These are the foods for neutered cats with the highest ScanABowl score.",
     tips: [
       "**The portion matters more than the label.** The FEDIAF guidelines assume about a quarter less energy for a neutered or indoor cat than for an active cat. Tick “neutered” in your [pet profile](/{lang}/my-pet) and we take it into account.",
       "**“Sterilised” is not a legal term.** Such foods are usually a little less energy-dense, but any complete food works if you feed the right amount.",
@@ -379,7 +379,7 @@ const en: Texts = {
     title: "Best light & indoor dry cat food {year}: top 10 by score",
     description: "Dry cat food with at most 15% fat on dry matter for indoor cats and weight control: the top 10 of {count} foods.",
     card: "Kibble with moderate fat (up to 15% on dry matter) for indoor cats.",
-    intro: "Indoor cats and cats prone to weight gain burn less energy. This list only includes complete dry foods for adult cats with at most 15% fat on a dry-matter basis, ranked by their Scanabowl score.",
+    intro: "Indoor cats and cats prone to weight gain burn less energy. This list only includes complete dry foods for adult cats with at most 15% fat on a dry-matter basis, ranked by their ScanABowl score.",
     tips: [
       "**High protein, moderate fat.** When managing weight, you want your cat to lose fat rather than muscle mass. Look for plenty of animal protein alongside lower fat.",
       "**Check the actual fat figure, not just the word “Light”.** We strictly filter this list to a maximum of 15% fat on dry matter.",
@@ -391,7 +391,7 @@ const en: Texts = {
     title: "Best puppy food {year}: the top 10 by independent score",
     description: "Which puppy food scores best? The top 10 of {count} foods for puppies, ranked automatically on ingredients and nutrients. No paid placements.",
     card: "Food for growing dogs of every size.",
-    intro: "A puppy needs more protein, energy and minerals than an adult dog, but not too much either. These are the puppy foods with the highest Scanabowl score. Got a large-breed puppy? See [puppy food for large breeds](/{lang}/best/large-breed-puppy-food).",
+    intro: "A puppy needs more protein, energy and minerals than an adult dog, but not too much either. These are the puppy foods with the highest ScanABowl score. Got a large-breed puppy? See [puppy food for large breeds](/{lang}/best/large-breed-puppy-food).",
     tips: [
       "**Choose a food made for growth.** The pack says “puppy”, “junior” or “all life stages”. The FEDIAF guidelines have higher standards for growth, including for protein, fat and calcium.",
       "**Does it suit your dog's size?** Small and large breeds grow very differently. Many brands have separate versions for small, medium and large breeds.",
@@ -441,7 +441,7 @@ const en: Texts = {
     title: "Best small-breed dog food {year}: top 10",
     description: "Small-breed dog food with the highest independent score: the top 10 of {count} foods for small and toy dogs.",
     card: "Food for small and toy breeds.",
-    intro: "Small dogs need more energy per kilo of body weight than large dogs, and often smaller kibble. These are the small-breed foods with the highest Scanabowl score.",
+    intro: "Small dogs need more energy per kilo of body weight than large dogs, and often smaller kibble. These are the small-breed foods with the highest ScanABowl score.",
     tips: [
       "**Small portions, big differences.** A 5-kilo dog eats about 100 grams of kibble a day. Ten grams too many is already 10% extra. Weigh the portion.",
       "**Match the portion to your dog.** An active small dog needs more than a calm lap dog. The [pet profile](/{lang}/my-pet) works it out for you.",
@@ -453,7 +453,7 @@ const en: Texts = {
     title: "Best large-breed dog food {year}: top 10",
     description: "Large-breed dog food with the highest independent score: the top 10 of {count} foods for adult dogs of large breeds.",
     card: "Food for adult dogs of large breeds.",
-    intro: "In large dogs every extra kilo counts for the joints. These are the foods for adult large-breed dogs with the highest Scanabowl score.",
+    intro: "In large dogs every extra kilo counts for the joints. These are the foods for adult large-breed dogs with the highest ScanABowl score.",
     tips: [
       "**A lean dog lives longer.** In a lifelong study of Labradors, dogs fed 25% less than their littermates lived almost two years longer on average and developed osteoarthritis later (Kealy et al., 2002).",
       "**The portion matters more than the label.** Large-breed food often has bigger kibble and slightly less energy per gram, but the right amount makes the difference.",
@@ -528,7 +528,7 @@ const de: Texts = {
     title: "Bestes Kittenfutter {year}: die Top 10 nach unabhängiger Bewertung",
     description: "Welches Kittenfutter schneidet am besten ab? Die Top 10 aus {count} Kittenfuttern, automatisch nach Zutaten und Nährwerten gereiht. Keine bezahlten Plätze.",
     card: "Futter für wachsende Katzen bis etwa ein Jahr.",
-    intro: "Ein Kitten wächst innerhalb eines Jahres zur erwachsenen Katze heran und braucht pro Kilo Körpergewicht viel mehr Energie und Eiweiß als eine erwachsene Katze. Das sind die Kittenfutter mit der höchsten Scanabowl-Bewertung.",
+    intro: "Ein Kitten wächst innerhalb eines Jahres zur erwachsenen Katze heran und braucht pro Kilo Körpergewicht viel mehr Energie und Eiweiß als eine erwachsene Katze. Das sind die Kittenfutter mit der höchsten ScanABowl-Bewertung.",
     tips: [
       "**Wählen Sie Futter für das Wachstum.** Auf der Packung steht „Kitten“, „Junior“ oder „alle Lebensphasen“. Futter für erwachsene Katzen ist nicht für das Wachstum gemacht: Die FEDIAF-Richtlinien haben eigene, höhere Werte für wachsende Tiere.",
       "**Kleine Portionen, oft.** Ein Kitten hat einen kleinen Magen, aber einen hohen Energiebedarf: in den ersten Monaten etwa zwei- bis zweieinhalbmal so viel pro Kilo wie eine erwachsene Katze (FEDIAF).",
@@ -580,7 +580,7 @@ const de: Texts = {
     title: "Bestes Futter für kastrierte Katzen {year}: Top 10",
     description: "Welches Futter für kastrierte Katzen schneidet am besten ab? Die Top 10 aus {count} Futtern, unabhängig nach Zutaten und Nährwerten gereiht.",
     card: "Futter mit „sterilised“ oder „kastriert“ auf der Packung.",
-    intro: "Nach der Kastration braucht eine Katze weniger Energie, während der Appetit oft zunimmt. Das sind die Futter für kastrierte Katzen mit der höchsten Scanabowl-Bewertung.",
+    intro: "Nach der Kastration braucht eine Katze weniger Energie, während der Appetit oft zunimmt. Das sind die Futter für kastrierte Katzen mit der höchsten ScanABowl-Bewertung.",
     tips: [
       "**Die Portion ist wichtiger als das Etikett.** Die FEDIAF-Richtlinien rechnen für eine kastrierte oder Wohnungskatze mit etwa einem Viertel weniger Energie als für eine aktive Katze. Kreuzen Sie im [Tierprofil](/{lang}/my-pet) „kastriert“ an, dann rechnen wir damit.",
       "**„Sterilised“ ist kein rechtlicher Begriff.** Solche Futter sind meist etwas weniger energiereich, aber jedes Alleinfutter funktioniert in der richtigen Menge.",
@@ -640,7 +640,7 @@ const de: Texts = {
     title: "Bestes Welpenfutter {year}: die Top 10 nach unabhängiger Bewertung",
     description: "Welches Welpenfutter schneidet am besten ab? Die Top 10 aus {count} Futtern für Welpen, automatisch nach Zutaten und Nährwerten gereiht. Keine bezahlten Plätze.",
     card: "Futter für wachsende Hunde jeder Größe.",
-    intro: "Ein Welpe braucht mehr Eiweiß, Energie und Mineralstoffe als ein erwachsener Hund, aber auch nicht zu viel. Das sind die Welpenfutter mit der höchsten Scanabowl-Bewertung. Haben Sie einen Welpen einer großen Rasse? Dann sehen Sie sich [Welpenfutter für große Rassen](/{lang}/best/large-breed-puppy-food) an.",
+    intro: "Ein Welpe braucht mehr Eiweiß, Energie und Mineralstoffe als ein erwachsener Hund, aber auch nicht zu viel. Das sind die Welpenfutter mit der höchsten ScanABowl-Bewertung. Haben Sie einen Welpen einer großen Rasse? Dann sehen Sie sich [Welpenfutter für große Rassen](/{lang}/best/large-breed-puppy-food) an.",
     tips: [
       "**Wählen Sie Futter für das Wachstum.** Auf der Packung steht „Puppy“, „Junior“ oder „alle Lebensphasen“. Die FEDIAF-Richtlinien haben für das Wachstum höhere Werte, unter anderem für Eiweiß, Fett und Kalzium.",
       "**Passt es zur Größe Ihres Hundes?** Kleine und große Rassen wachsen sehr unterschiedlich. Viele Marken haben eigene Varianten für kleine, mittlere und große Rassen.",
@@ -690,7 +690,7 @@ const de: Texts = {
     title: "Bestes Hundefutter für kleine Rassen {year}: Top 10",
     description: "Hundefutter für kleine Rassen mit der höchsten unabhängigen Bewertung: die Top 10 aus {count} Futtern für kleine Hunde und Zwergrassen.",
     card: "Futter für kleine Rassen und Zwergrassen.",
-    intro: "Kleine Hunde brauchen pro Kilo Körpergewicht mehr Energie als große, und oft kleinere Brocken. Das sind die Futter für kleine Rassen mit der höchsten Scanabowl-Bewertung.",
+    intro: "Kleine Hunde brauchen pro Kilo Körpergewicht mehr Energie als große, und oft kleinere Brocken. Das sind die Futter für kleine Rassen mit der höchsten ScanABowl-Bewertung.",
     tips: [
       "**Kleine Portionen, große Unterschiede.** Ein 5-Kilo-Hund frisst etwa 100 Gramm Trockenfutter am Tag. Zehn Gramm zu viel sind schon 10 % extra. Wiegen Sie die Portion ab.",
       "**Passen Sie die Portion an Ihren Hund an.** Ein aktiver kleiner Hund braucht mehr als ein ruhiger Schoßhund. Das [Tierprofil](/{lang}/my-pet) rechnet es für Sie aus.",
@@ -702,7 +702,7 @@ const de: Texts = {
     title: "Bestes Hundefutter für große Rassen {year}: Top 10",
     description: "Hundefutter für große Rassen mit der höchsten unabhängigen Bewertung: die Top 10 aus {count} Futtern für erwachsene Hunde großer Rassen.",
     card: "Futter für erwachsene Hunde großer Rassen.",
-    intro: "Bei großen Hunden zählt jedes zusätzliche Kilo für die Gelenke. Das sind die Futter für erwachsene Hunde großer Rassen mit der höchsten Scanabowl-Bewertung.",
+    intro: "Bei großen Hunden zählt jedes zusätzliche Kilo für die Gelenke. Das sind die Futter für erwachsene Hunde großer Rassen mit der höchsten ScanABowl-Bewertung.",
     tips: [
       "**Ein schlanker Hund lebt länger.** In einer lebenslangen Studie an Labradoren lebten Hunde, die 25 % weniger Futter bekamen als ihre Wurfgeschwister, im Mittel fast zwei Jahre länger und bekamen später Arthrose (Kealy et al., 2002).",
       "**Die Portion ist wichtiger als das Etikett.** Futter für große Rassen hat oft größere Brocken und etwas weniger Energie pro Gramm, aber die richtige Menge macht den Unterschied.",
@@ -777,7 +777,7 @@ const fr: Texts = {
     title: "Meilleure nourriture pour chaton {year} : le top 10 selon un score indépendant",
     description: "Quelle nourriture pour chaton obtient le meilleur score ? Le top 10 parmi {count} aliments pour chatons, classés automatiquement selon les ingrédients et les valeurs nutritionnelles. Aucune place payante.",
     card: "Nourriture pour chats en croissance jusqu'à environ un an.",
-    intro: "Un chaton devient un chat adulte en un an et a besoin, par kilo de poids, de beaucoup plus d'énergie et de protéines qu'un chat adulte. Voici les aliments pour chatons ayant le meilleur score Scanabowl.",
+    intro: "Un chaton devient un chat adulte en un an et a besoin, par kilo de poids, de beaucoup plus d'énergie et de protéines qu'un chat adulte. Voici les aliments pour chatons ayant le meilleur score ScanABowl.",
     tips: [
       "**Choisissez un aliment pour la croissance.** L'emballage indique « kitten », « junior » ou « tous âges ». La nourriture pour chats adultes n'est pas faite pour la croissance : les recommandations FEDIAF prévoient des normes distinctes et plus élevées pour les animaux en croissance.",
       "**Donnez de petites portions, souvent.** Un chaton a un petit estomac mais un grand besoin d'énergie : les premiers mois, environ deux à deux fois et demie plus par kilo qu'un chat adulte (FEDIAF).",
@@ -829,7 +829,7 @@ const fr: Texts = {
     title: "Meilleure nourriture pour chat stérilisé {year} : top 10",
     description: "Quelle nourriture pour chats stérilisés ou castrés obtient le meilleur score ? Le top 10 parmi {count} aliments, classés de façon indépendante.",
     card: "Nourriture portant la mention « sterilised » ou « stérilisé ».",
-    intro: "Après la stérilisation ou la castration, un chat a besoin de moins d'énergie alors que son appétit augmente souvent. Voici les aliments pour chats stérilisés ayant le meilleur score Scanabowl.",
+    intro: "Après la stérilisation ou la castration, un chat a besoin de moins d'énergie alors que son appétit augmente souvent. Voici les aliments pour chats stérilisés ayant le meilleur score ScanABowl.",
     tips: [
       "**La portion compte plus que l'étiquette.** Les recommandations FEDIAF prévoient environ un quart d'énergie en moins pour un chat stérilisé ou d'intérieur que pour un chat actif. Cochez « stérilisé » dans votre [profil d'animal](/{lang}/my-pet) et nous en tenons compte.",
       "**« Sterilised » n'est pas une notion légale.** Ces aliments sont en général un peu moins énergétiques, mais tout aliment complet convient si vous donnez la bonne quantité.",
@@ -889,7 +889,7 @@ const fr: Texts = {
     title: "Meilleure nourriture pour chiot {year} : le top 10 selon un score indépendant",
     description: "Quelle nourriture pour chiot obtient le meilleur score ? Le top 10 parmi {count} aliments pour chiots, classés automatiquement selon les ingrédients et les valeurs nutritionnelles. Aucune place payante.",
     card: "Nourriture pour chiens en croissance de toutes tailles.",
-    intro: "Un chiot a besoin de plus de protéines, d'énergie et de minéraux qu'un chien adulte, mais pas trop non plus. Voici les aliments pour chiots ayant le meilleur score Scanabowl. Vous avez un chiot de grande race ? Consultez [la nourriture pour chiots de grandes races](/{lang}/best/large-breed-puppy-food).",
+    intro: "Un chiot a besoin de plus de protéines, d'énergie et de minéraux qu'un chien adulte, mais pas trop non plus. Voici les aliments pour chiots ayant le meilleur score ScanABowl. Vous avez un chiot de grande race ? Consultez [la nourriture pour chiots de grandes races](/{lang}/best/large-breed-puppy-food).",
     tips: [
       "**Choisissez un aliment pour la croissance.** L'emballage indique « puppy », « junior » ou « tous âges ». Les recommandations FEDIAF prévoient des normes plus élevées pour la croissance, notamment pour les protéines, les graisses et le calcium.",
       "**Est-il adapté à la taille de votre chien ?** Les petites et les grandes races grandissent très différemment. Beaucoup de marques ont des versions pour petites, moyennes et grandes races.",
@@ -939,7 +939,7 @@ const fr: Texts = {
     title: "Meilleure nourriture pour chien de petite race {year} : top 10",
     description: "Nourriture pour chiens de petites races au meilleur score indépendant : le top 10 parmi {count} aliments pour petits chiens et races miniatures.",
     card: "Nourriture pour petites races et races miniatures.",
-    intro: "Les petits chiens ont besoin de plus d'énergie par kilo de poids que les grands, et souvent de plus petites croquettes. Voici les aliments pour petites races ayant le meilleur score Scanabowl.",
+    intro: "Les petits chiens ont besoin de plus d'énergie par kilo de poids que les grands, et souvent de plus petites croquettes. Voici les aliments pour petites races ayant le meilleur score ScanABowl.",
     tips: [
       "**Petites portions, grandes différences.** Un chien de 5 kilos mange environ 100 grammes de croquettes par jour. Dix grammes de trop, c'est déjà 10 % en plus. Pesez la portion.",
       "**Adaptez la portion à votre chien.** Un petit chien actif a besoin de plus qu'un chien de salon calme. Le [profil d'animal](/{lang}/my-pet) fait le calcul pour vous.",
@@ -951,7 +951,7 @@ const fr: Texts = {
     title: "Meilleure nourriture pour chien de grande race {year} : top 10",
     description: "Nourriture pour chiens de grandes races au meilleur score indépendant : le top 10 parmi {count} aliments pour chiens adultes de grandes races.",
     card: "Nourriture pour chiens adultes de grandes races.",
-    intro: "Chez les grands chiens, chaque kilo en trop compte pour les articulations. Voici les aliments pour chiens adultes de grandes races ayant le meilleur score Scanabowl.",
+    intro: "Chez les grands chiens, chaque kilo en trop compte pour les articulations. Voici les aliments pour chiens adultes de grandes races ayant le meilleur score ScanABowl.",
     tips: [
       "**Un chien mince vit plus longtemps.** Dans une étude sur toute la vie de labradors, les chiens nourris avec 25 % de moins que leurs frères et sœurs ont vécu en moyenne près de deux ans de plus et ont développé l'arthrose plus tard (Kealy et al., 2002).",
       "**La portion compte plus que l'étiquette.** La nourriture pour grandes races a souvent de plus grosses croquettes et un peu moins d'énergie par gramme, mais c'est la bonne quantité qui fait la différence.",

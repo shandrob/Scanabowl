@@ -35,9 +35,9 @@ That is a starting point. Whether it is right for your cat, you can tell from he
 
 Not necessarily. "Sterilised" is not a legal term. Such foods usually have a somewhat lower energy density, sometimes more fibre or a formula aimed at the urinary tract. That can help, because your cat can then eat a slightly bigger portion for the same calories. But any complete food works if you feed the right amount. Wet food has the added advantage of lots of water and fewer calories per gram – see also [why wet food is more than a treat for cats](/en/blog/2026-09-28-natvoer-kat-water).
 
-## How Scanabowl helps
+## How ScanABowl helps
 
-In your [cat's profile](/en/my-pet), tick that she is spayed or neutered. Scanabowl then uses the lower energy need, and every food page shows how many grams of that food a day are right.
+In your [cat's profile](/en/my-pet), tick that she is spayed or neutered. ScanABowl then uses the lower energy need, and every food page shows how many grams of that food a day are right.
 
 ## Sources
 

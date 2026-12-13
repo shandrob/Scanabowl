@@ -46,6 +46,6 @@ Nur ein **Alleinfuttermittel** darf die einzige Nahrung deines Tieres sein. Ein 
 
 Eine Zutatenliste sagt nichts über die Verdaulichkeit, die Qualitätskontrolle oder darüber aus, ob das Futter in Fütterungsstudien getestet wurde. Die World Small Animal Veterinary Association (WSAVA) betont, dass eine Liste allein keine Garantie für die Qualität der verwendeten Rohstoffe bietet. Frag im Zweifel beim Hersteller nach seiner Qualitätskontrolle und ob ein qualifizierter Ernährungsexperte an der Rezeptur beteiligt war.
 
-## Lass Scanabowl für dich rechnen
+## Lass ScanABowl für dich rechnen
 
-Auf Scanabowl übernehmen wir die Schritte 1 bis 5 automatisch für dich: Wir schätzen die Zutatenanteile, rechnen auf Trockensubstanz und Energie um und vergleichen mit den FEDIAF-Werten. Auf der Seite [So bewerten wir](/de/how-we-score) steht genau, wie das funktioniert.
+Auf ScanABowl übernehmen wir die Schritte 1 bis 5 automatisch für dich: Wir schätzen die Zutatenanteile, rechnen auf Trockensubstanz und Energie um und vergleichen mit den FEDIAF-Werten. Auf der Seite [So bewerten wir](/de/how-we-score) steht genau, wie das funktioniert.

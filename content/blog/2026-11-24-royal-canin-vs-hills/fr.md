@@ -1,6 +1,6 @@
 ---
 title: "Royal Canin vs Hill's : quelle marque obtient le meilleur score sur l'étiquette ?"
-description: "Royal Canin et Hill's comptent parmi les marques d'alimentation animale les plus connues au monde. Nous avons comparé 365 aliments complets dans Scanabowl."
+description: "Royal Canin et Hill's comptent parmi les marques d'alimentation animale les plus connues au monde. Nous avons comparé 365 aliments complets dans ScanABowl."
 date: 2026-11-24
 tags: [comparatif, royal canin, hills, chien, chat]
 draft: false
@@ -8,16 +8,16 @@ draft: false
 
 **Royal Canin** et **Hill's** sont deux marques que presque tous les propriétaires connaissent, souvent via le vétérinaire, l'éleveur ou l'animalerie. Les deux proposent une gamme immense pour chiens et chats, des formules chiot/chaton jusqu'aux aliments diététiques.
 
-Mais que donnent Royal Canin et Hill's lorsqu'on analyse de façon indépendante l'étiquette et les constituants analytiques ? Nous avons comparé les **365 aliments complets notés** des deux marques dans Scanabowl.
+Mais que donnent Royal Canin et Hill's lorsqu'on analyse de façon indépendante l'étiquette et les constituants analytiques ? Nous avons comparé les **365 aliments complets notés** des deux marques dans ScanABowl.
 
-## Les scores Scanabowl face à face
+## Les scores ScanABowl face à face
 
 | Marque | Chien (moy.) | Croquettes chien | Pâtée chien | Chat (moy.) | Croquettes chat | Pâtée chat |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Royal Canin](/fr/foods/brand/royal-canin)** | **63 / 100** (130 produits) | 67 | 49 | **49 / 100** (88 produits) | 54 | 43 |
 | **[Hill's](/fr/foods/brand/hill-s)** | **65 / 100** (81 produits) | 64 | 70 | **60 / 100** (66 produits) | 59 | 60 |
 
-*Scores moyens Scanabowl sur l'ensemble des aliments complets notés dans notre base.*
+*Scores moyens ScanABowl sur l'ensemble des aliments complets notés dans notre base.*
 
 ## Alimentation chien : au coude-à-coude en croquettes, écart net en pâtée
 
@@ -42,12 +42,12 @@ Pour un chat en bonne santé, vous pouvez aussi comparer avec des marques riches
 
 Une comparaison honnête ne s'arrête pas à une note. Royal Canin et Hill's investissent massivement dans la **recherche nutritionnelle, le contrôle qualité et les essais cliniques**, en particulier pour les aliments vétérinaires (reins, système urinaire, digestion).
 
-Scanabowl évalue uniquement les informations publiques de l'étiquette : nutriments sur matière sèche, transparence des ingrédients et additifs superflus. **Si votre animal suit un régime vétérinaire Royal Canin ou Hill's**, ne changez jamais son alimentation sans l'accord de votre vétérinaire.
+ScanABowl évalue uniquement les informations publiques de l'étiquette : nutriments sur matière sèche, transparence des ingrédients et additifs superflus. **Si votre animal suit un régime vétérinaire Royal Canin ou Hill's**, ne changez jamais son alimentation sans l'accord de votre vétérinaire.
 
 ## En résumé
 
 - **Chien en bonne santé (croquettes) :** Royal Canin (67) et Hill's (64) sont très proches ; vérifiez toujours la recette exacte (scores de 36 à 82).
 - **Pâtée ou alimentation chat :** **Hill's** devance clairement **Royal Canin** sur la transparence et la qualité de l'étiquette.
-- **Envie de plus de protéines animales ?** Utilisez le [comparateur Scanabowl](/fr/foods) pour filtrer par score, espèce et type d'aliment.
+- **Envie de plus de protéines animales ?** Utilisez le [comparateur ScanABowl](/fr/foods) pour filtrer par score, espèce et type d'aliment.
 
 *Information générale basée sur les étiquettes publiques, ne remplace pas un avis vétérinaire. Voir [Notre méthode](/fr/how-we-score).*

@@ -37,7 +37,7 @@ Een kant-en-klaar rauw voer dat als **volledig diervoeder** wordt verkocht, moet
 - Wees extra voorzichtig – of kies voor een verhit voer – als er in huis **jonge kinderen, ouderen, zwangeren of mensen met een verminderde weerstand** wonen.
 - Ruim ontlasting in de tuin direct op.
 
-## Hoe Scanabowl rauw voer beoordeelt
+## Hoe ScanABowl rauw voer beoordeelt
 
 Kant-en-klaar rauw voer staat in onze database als **diepvriesvoer**. Is het een volledig voer, dan krijgt het een score met precies dezelfde methode als brokken en natvoer: op basis van ingrediënten en voedingswaarden. Belangrijk om te weten: **die score zegt niets over de microbiologische veiligheid** van een product. Dat kun je op een etiket niet zien.
 

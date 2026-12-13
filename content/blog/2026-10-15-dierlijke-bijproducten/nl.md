@@ -34,7 +34,7 @@ Waar het wringt, is de **naam**. De wet staat fabrikanten van huisdiervoeding to
 
 Voor de meeste dieren is dat vooral een kwestie van transparantie. Voor een dier met een **voedselallergie** is het een echt probleem: je kunt niet uitsluiten dat er juist die kip of dat rundvlees in zit waar je dier op reageert.
 
-## Zo beoordeelt Scanabowl het
+## Zo beoordeelt ScanABowl het
 
 - Een ingrediënt met een **duidelijke naam** (“gedroogd kippenvlees”, “runderlever”) telt zwaarder mee dan een verzamelnaam. Het gaat dus niet om “bijproduct is slecht”, maar om: weet je wat je voert?
 - In het [profiel van je huisdier](/nl/my-pet) kun je aanzetten dat voer met **vage ingrediënten** ook verborgen wordt als je dier allergieën heeft.

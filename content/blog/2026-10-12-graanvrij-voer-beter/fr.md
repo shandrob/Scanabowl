@@ -12,7 +12,7 @@ La mention « sans céréales » s'affiche sur de plus en plus de sacs, souvent 
 
 Pour que les croquettes se tiennent, il faut de l'amidon. Quand on retire les céréales, on les remplace par autre chose : généralement **de la pomme de terre, de la patate douce, des pois, des lentilles, des pois chiches ou du tapioca**. Un aliment sans céréales peut donc contenir autant – voire plus – de glucides qu'un aliment avec du riz ou de l'avoine.
 
-Ne vous fiez donc pas au slogan sur le devant du paquet, mais lisez la liste des ingrédients. Si trois sortes de légumineuses ou de la pomme de terre figurent en haut de la liste, elles constituent la base de l'aliment. Scanabowl estime la teneur en glucides sur matière sèche pour chaque produit afin de vous permettre de comparer.
+Ne vous fiez donc pas au slogan sur le devant du paquet, mais lisez la liste des ingrédients. Si trois sortes de légumineuses ou de la pomme de terre figurent en haut de la liste, elles constituent la base de l'aliment. ScanABowl estime la teneur en glucides sur matière sèche pour chaque produit afin de vous permettre de comparer.
 
 ## Les céréales sont-elles mauvaises pour les chiens ?
 
@@ -40,7 +40,7 @@ Les chats sont des carnivores stricts et ont besoin de peu de glucides. Mais pou
 - **S'agit-il d'un aliment complet ?** Ce n'est qu'à cette condition qu'il peut constituer tout le repas.
 - **L'apport énergétique et la portion** sont-ils adaptés à votre animal ?
 
-C'est pourquoi Scanabowl n'accorde **aucun point bonus** aux aliments sans céréales. Nous l'affichons uniquement comme étiquette pour que vous puissiez filtrer si votre animal est allergique aux céréales. Pour comprendre comment notre note est calculée, rendez-vous sur [Comment nous notons](/fr/how-we-score).
+C'est pourquoi ScanABowl n'accorde **aucun point bonus** aux aliments sans céréales. Nous l'affichons uniquement comme étiquette pour que vous puissiez filtrer si votre animal est allergique aux céréales. Pour comprendre comment notre note est calculée, rendez-vous sur [Comment nous notons](/fr/how-we-score).
 
 ## Sources
 

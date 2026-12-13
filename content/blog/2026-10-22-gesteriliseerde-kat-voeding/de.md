@@ -35,9 +35,9 @@ Das ist ein Richtwert für den Start. Ob die Menge für deine Katze passt, erken
 
 Nicht zwingend. „Sterilised" ist kein gesetzlich geschützter Begriff. Solche Futtersorten haben meist eine etwas geringere Energiedichte, manchmal mehr Ballaststoffe oder eine auf die Harnwege abgestimmte Rezeptur. Das kann helfen, weil deine Katze für dieselbe Kalorienmenge eine etwas größere Portion fressen darf. Grundsätzlich funktioniert aber jedes Alleinfuttermittel, solange du die Menge anpasst. Nassfutter hat dabei den Vorteil, dass es viel Feuchtigkeit und weniger Kalorien pro Gramm liefert – lies dazu auch [Warum Nassfutter für Katzen mehr als nur ein Leckerbissen ist](/de/blog/2026-09-28-natvoer-kat-water).
 
-## Wie Scanabowl hilft
+## Wie ScanABowl hilft
 
-Setze im [Profil deiner Katze](/de/my-pet) das Häkchen bei kastriert/sterilisiert. Scanabowl rechnet dann automatisch mit dem niedrigeren Energiebedarf und zeigt dir auf jeder Futterseite, wie viel Gramm pro Tag von diesem Futter passen.
+Setze im [Profil deiner Katze](/de/my-pet) das Häkchen bei kastriert/sterilisiert. ScanABowl rechnet dann automatisch mit dem niedrigeren Energiebedarf und zeigt dir auf jeder Futterseite, wie viel Gramm pro Tag von diesem Futter passen.
 
 ## Quellen
 

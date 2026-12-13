@@ -82,10 +82,10 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const faqLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", name: "Scanabowl", url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email },
+      { "@type": "Organization", name: "ScanABowl", url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email },
       {
         "@type": "WebSite",
-        name: "Scanabowl",
+        name: "ScanABowl",
         url: `${SITE.url}${localePath(lang)}`,
         inLanguage: LOCALE_TAGS[lang],
         potentialAction: {
@@ -227,7 +227,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         </div>
       </section>
 
-      {/* How Scanabowl Works + Science-Based Score (Vertical stack on mobile, 3 columns on md+) */}
+      {/* How ScanABowl Works + Science-Based Score (Vertical stack on mobile, 3 columns on md+) */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16" aria-labelledby="how-h">
         <h2 id="how-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
           {t("home.howTitle")}

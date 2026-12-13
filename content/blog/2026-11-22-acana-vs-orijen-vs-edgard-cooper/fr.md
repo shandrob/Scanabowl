@@ -8,9 +8,9 @@ draft: false
 
 Lorsqu'on recherche des croquettes ou pâtées riches en viande fraîche avec des ingrédients reconnaissables, **Acana**, **Orijen** et **Edgard & Cooper** reviennent presque toujours en tête de liste. Mais sur l'étiquette, ces trois marques ne jouent pas exactement dans la même catégorie.
 
-Nous avons comparé les **121 aliments complets notés** de ces trois marques dans Scanabowl.
+Nous avons comparé les **121 aliments complets notés** de ces trois marques dans ScanABowl.
 
-## Les scores Scanabowl côte à côte
+## Les scores ScanABowl côte à côte
 
 | Marque | Chien (moy.) | Croquettes chien | Pâtée chien | Chat (moy.) | Croquettes chat | Pâtée chat |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ Nous avons comparé les **121 aliments complets notés** de ces trois marques da
 | **[Acana](/fr/foods/brand/acana)** | **90 / 100** (26 produits) | 90 | — | **87 / 100** (7 produits) | 87 | — |
 | **[Edgard & Cooper](/fr/foods/brand/edgard-en-cooper)** | **78 / 100** (46 produits) | 67 | **86** | **76 / 100** (26 produits) | 65 | **81** |
 
-*Scores moyens Scanabowl sur tous les aliments complets évalués dans notre base.*
+*Scores moyens ScanABowl sur tous les aliments complets évalués dans notre base.*
 
 ## Acana vs Orijen : même fabricant, niveau de protéines différent
 
@@ -43,4 +43,4 @@ Pour mieux comprendre la viande fraîche sur les étiquettes, lisez [Comment lir
 - **Pour la pâtée ou la bi-nutrition :** l'alimentation humide **[Edgard & Cooper](/fr/foods/brand/edgard-en-cooper)** (86 chien, 81 chat) est un excellent choix facilement trouvable.
 - **Pensez à la transition :** passez progressivement sur 7 à 10 jours vers des croquettes riches en protéines ([réussir la transition alimentaire](/fr/blog/2026-10-01-overstappen-ander-voer)).
 
-*Comparez chaque recette dans le [comparateur Scanabowl](/fr/foods). Information générale basée sur les étiquettes publiques, ne remplace pas un avis vétérinaire.*
+*Comparez chaque recette dans le [comparateur ScanABowl](/fr/foods). Information générale basée sur les étiquettes publiques, ne remplace pas un avis vétérinaire.*

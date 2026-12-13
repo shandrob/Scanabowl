@@ -34,7 +34,7 @@ Der Haken liegt in der **Bezeichnung**. Das Gesetz erlaubt es Herstellern von He
 
 Für die meisten Tiere ist das vor allem eine Frage der Transparenz. Für ein Tier mit einer **Futtermittelallergie** ist es jedoch ein echtes Problem: Man kann nicht ausschließen, dass genau das Huhn oder Rind enthalten ist, auf das das Tier reagiert.
 
-## So bewertet Scanabowl das
+## So bewertet ScanABowl das
 
 - Eine Zutat mit **klarem Namen** („getrocknetes Hühnerfleisch", „Rinderleber") wird besser bewertet als ein Sammelbegriff. Es geht also nicht darum, dass Nebenerzeugnisse schlecht wären, sondern um die Frage: Weißt du, was im Napf landet?
 - Im [Profil deines Haustiers](/de/my-pet) kannst du einstellen, dass bei Allergien auch Futter mit **vagen Zutaten** ausgeblendet wird.

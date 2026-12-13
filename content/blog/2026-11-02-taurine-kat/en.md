@@ -37,9 +37,9 @@ Taurine is found mainly in **animal tissue**: meat, fish and shellfish, and espe
 
 Dogs usually make taurine themselves from other amino acids. Even so, low taurine levels have been found in some dogs with heart muscle disease, including in the research on grain-free food. Read more in [is grain-free food better for your dog or cat?](/en/blog/2026-10-12-graanvrij-voer-beter).
 
-## How Scanabowl helps
+## How ScanABowl helps
 
-Every food page shows the full label text under *Ingredients*, including the additives. For cat food you will usually find the added taurine there. Scanabowl only scores **complete** cat foods, which have to meet the nutritional standards – see also [complete or complementary pet food?](/en/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
+Every food page shows the full label text under *Ingredients*, including the additives. For cat food you will usually find the added taurine there. ScanABowl only scores **complete** cat foods, which have to meet the nutritional standards – see also [complete or complementary pet food?](/en/blog/2026-10-05-volledig-of-aanvullend-diervoeder).
 
 ## Sources
 

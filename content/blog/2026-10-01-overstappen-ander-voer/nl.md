@@ -25,7 +25,7 @@ Heeft je dier een gevoelige maag, of stap je over van droogvoer op natvoer (of a
 
 ## Let op de portie
 
-Een nieuw voer bevat bijna nooit precies evenveel calorieën per 100 gram als het oude. Droogvoer zit meestal rond 350–400 kcal per 100 gram, natvoer vaak rond 70–110. Weeg daarom opnieuw af. In het [profiel van je huisdier](/nl/my-pet) rekent Scanabowl bij elk voer uit hoeveel gram per dag past bij het gewicht, de leeftijd en de activiteit van jouw dier.
+Een nieuw voer bevat bijna nooit precies evenveel calorieën per 100 gram als het oude. Droogvoer zit meestal rond 350–400 kcal per 100 gram, natvoer vaak rond 70–110. Weeg daarom opnieuw af. In het [profiel van je huisdier](/nl/my-pet) rekent ScanABowl bij elk voer uit hoeveel gram per dag past bij het gewicht, de leeftijd en de activiteit van jouw dier.
 
 ## Katten zijn een verhaal apart
 
@@ -52,6 +52,6 @@ Schrijft je dierenarts een dieetvoer voor, bijvoorbeeld bij blaasgruis of nierpr
 
 ## Het nieuwe voer kiezen
 
-Twijfel je nog? Op elke voerpagina op Scanabowl zie je onderaan **alternatieven met een hogere score** van hetzelfde type en voor dezelfde levensfase. Heb je een huisdierprofiel met allergieën ingevuld, dan zie je daar alleen voer zonder die ingrediënten. Of zoek per merk via [alle merken](/nl/foods/brand).
+Twijfel je nog? Op elke voerpagina op ScanABowl zie je onderaan **alternatieven met een hogere score** van hetzelfde type en voor dezelfde levensfase. Heb je een huisdierprofiel met allergieën ingevuld, dan zie je daar alleen voer zonder die ingrediënten. Of zoek per merk via [alle merken](/nl/foods/brand).
 
 *Dit is algemene informatie en geen diergeneeskundig advies. Twijfel je over jouw huisdier? Neem contact op met je dierenarts.*

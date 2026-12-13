@@ -32,7 +32,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
     "@type": "AboutPage",
     name: t("about.title"),
     url: `${SITE.url}${localePath(lang, "/about")}`,
-    mainEntity: { "@type": "Organization", name: "Scanabowl", url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email },
+    mainEntity: { "@type": "Organization", name: "ScanABowl", url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email },
   };
 
   return (

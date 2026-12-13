@@ -40,7 +40,7 @@ Er zijn veel testen te koop die een “voedselallergie-profiel” beloven. Onder
 
 Een eliminatiedieet is geen kwestie van even “een ander merk proberen”. Veel voeders met een lam- of zalmnaam op de voorkant bevatten óók kip, of vage termen als “vlees en dierlijke bijproducten” of “gevogelte”. Daarin kan het eiwit verstopt zitten waar je dier op reageert.
 
-## Hoe Scanabowl helpt
+## Hoe ScanABowl helpt
 
 - In het [profiel van je huisdier](/nl/my-pet) vink je de allergieën aan. Voer met die ingrediënten verdwijnt dan uit elke lijst op de site.
 - Met de optie **“Verberg ook voer met vage ingrediënten”** verdwijnen ook voeders waarin het allergeen achter een verzamelnaam kan zitten.

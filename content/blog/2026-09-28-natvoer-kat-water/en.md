@@ -1,7 +1,8 @@
 ---
 title: "Why wet food is more than a treat for cats"
 description: "Cats drink very little. What research says about moisture in food, urine and bladder health – and three easy ways to get more water into your cat."
-date: 2026-09-28
+date: 2026-09-28
+
 cover: cover.png
 tags: [cat, moisture, wet food]
 ---
@@ -28,4 +29,4 @@ Research (Hewson-Hughes et al., 2011, *Journal of Experimental Biology*) showed 
 
 Has your cat ever had urinary crystals, bladder stones or kidney problems? Then discuss with your vet which food is right. In that case a therapeutic diet is sometimes needed.
 
-On Scanabowl we compare wet food with wet food and dry food with dry food, so a kibble does not lose points for being dry. You can read how under [How we score](/en/how-we-score). If you indicate in your [cat's profile](/en/my-pet) that your cat has urinary problems, wet food does get a bonus for your cat.
+On ScanABowl we compare wet food with wet food and dry food with dry food, so a kibble does not lose points for being dry. You can read how under [How we score](/en/how-we-score). If you indicate in your [cat's profile](/en/my-pet) that your cat has urinary problems, wet food does get a bonus for your cat.

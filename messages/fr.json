@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Scanabowl – La nourriture de votre animal est-elle vraiment bonne ? Notes indépendantes pour croquettes et pâtées",
+    "title": "ScanABowl – La nourriture de votre animal est-elle vraiment bonne ? Notes indépendantes pour croquettes et pâtées",
     "description": "Recherchez n’importe quel aliment pour chien ou chat et obtenez une note indépendante basée sur ses ingrédients et ses valeurs nutritionnelles. Personnalisé pour votre animal, allergènes exclus."
   },
   "nav": {
@@ -125,7 +125,7 @@
     "allergenTitle": "Parcourir par allergie ou intolérance",
     "allergenText": "Listes strictement vérifiées excluant l’ingrédient et tout sous-produit vague pouvant le cacher.",
     "decoderTitle": "Aliment absent de notre base ? Décodez l’étiquette vous-même",
-    "decoderText": "Collez n’importe quelle liste d’ingrédients et les valeurs analytiques pour obtenir une analyse Scanabowl, une détection des allergènes et une estimation du score.",
+    "decoderText": "Collez n’importe quelle liste d’ingrédients et les valeurs analytiques pour obtenir une analyse ScanABowl, une détection des allergènes et une estimation du score.",
     "decoderButton": "Ouvrir le décodeur d’étiquettes",
     "badge": "Indépendant · Scientifique · Gratuit",
     "title": "La nourriture de votre animal est-elle vraiment aussi bonne que l’emballage le prétend ?",
@@ -140,7 +140,7 @@
     "ctaPet": "Personnaliser pour mon animal",
     "statFoods": "aliments notés",
     "statBrands": "marques",
-    "howTitle": "Comment fonctionne Scanabowl",
+    "howTitle": "Comment fonctionne ScanABowl",
     "step": "Étape {n}",
     "step1Title": "Trouvez votre aliment",
     "step1Text": "Recherchez par nom ou marque, ou scannez le code-barres avec votre téléphone. Chiens et chats sont toujours évalués séparément.",
@@ -156,7 +156,7 @@
     "scienceBullet3Title": "Qualité et transparence de la déclaration des ingrédients",
     "scienceBullet3Text": "La viande ou le poisson clairement nommés avec pourcentages obtiennent un score élevé ; les « sous-produits animaux » vagues et les sucres ajoutés font perdre des points.",
     "engineerBadge": "Plateforme qualité indépendante",
-    "engineerText": "Scanabowl a été conçu par un Product & Quality Engineer sans aucun intérêt commercial dans des marques spécifiques. Chaque marque – de la boîte de supermarché aux croquettes spécialisées – est évaluée avec la même formule objective.",
+    "engineerText": "ScanABowl a été conçu par un Product & Quality Engineer sans aucun intérêt commercial dans des marques spécifiques. Chaque marque – de la boîte de supermarché aux croquettes spécialisées – est évaluée avec la même formule objective.",
     "popularTitle": "Aliments et marques les plus recherchés",
     "popularSubtitle": "Accédez directement à l’analyse indépendante des aliments pour chiens et chats les plus populaires ou parcourez par marque.",
     "popularFoodsHeading": "Analyses d’aliments populaires",
@@ -169,7 +169,7 @@
     "allDogs": "Tous les aliments pour chiens",
     "allCats": "Tous les aliments pour chats",
     "persTitle": "Un guide alimentaire qui connaît votre animal",
-    "persText": "Parlez-nous une fois de votre chien ou chat. Scanabowl n’affiche ensuite que les aliments adaptés – et vous avertit quand ce n’est pas le cas.",
+    "persText": "Parlez-nous une fois de votre chien ou chat. ScanABowl n’affiche ensuite que les aliments adaptés – et vous avertit quand ce n’est pas le cas.",
     "persButton": "Créer un profil d’animal",
     "persA": "Allergies et intolérances exclues de chaque liste",
     "persB": "Âge, taille et objectif de poids pris en compte",
@@ -266,10 +266,10 @@
     "splitTextFirst": "{forms} proviennent de la même matière première ({count} formes), ensemble environ {pct} % de la recette – peut-être plus que le premier ingrédient ({first}). Les fabricants peuvent la déclarer ainsi répartie ; ce n'est pas une erreur, mais l'ordre de l'étiquette devient moins parlant.",
     "rankInType": "N° {rank} sur {total} · {type} · {species}",
     "metaTitle": "{name} – note {score}/100",
-    "metaDescription": "{name} de {brand} : note indépendante Scanabowl {score}/100 pour aliment {species}, avec analyse des ingrédients, valeurs nutritionnelles et contrôle des allergies.",
+    "metaDescription": "{name} de {brand} : note indépendante ScanABowl {score}/100 pour aliment {species}, avec analyse des ingrédients, valeurs nutritionnelles et contrôle des allergies.",
     "metaDescriptionNoScore": "{name} de {brand} : ingrédients et valeurs nutritionnelles d’un aliment {species}.",
-    "jsonLdDescription": "{name} de {brand} – aliment pour animaux analysé par Scanabowl.",
-    "scoreTitle": "Note Scanabowl",
+    "jsonLdDescription": "{name} de {brand} – aliment pour animaux analysé par ScanABowl.",
+    "scoreTitle": "Note ScanABowl",
     "howCalculated": "Comment est-elle calculée ?",
     "noScoreTitle": "Pas de note pour cet aliment",
     "notScored": {
@@ -301,8 +301,8 @@
     "compareAlt": "Comparer",
     "packSizesTitle": "Autres formats",
     "shareWhatsapp": "Partager sur WhatsApp",
-    "shareMessage": "Découvre {name} sur Scanabowl ({score}/100) : {url}",
-    "shareMessageNoScore": "Découvre {name} sur Scanabowl : {url}",
+    "shareMessage": "Découvre {name} sur ScanABowl ({score}/100) : {url}",
+    "shareMessageNoScore": "Découvre {name} sur ScanABowl : {url}",
     "copyLink": "Copier le lien",
     "copied": "Copié !",
     "mobileJumpOrder": "Ration & prix boutiques",
@@ -322,10 +322,10 @@
       "other": "Ingrédient fonctionnel, minéral, levure ou additif nutritionnel contribuant à une ration quotidienne complète."
     },
     "dataTitle": "À propos de ces données",
-    "dataPack": "Ingrédients et analyse tels qu’imprimés sur l’emballage, vérifiés par Scanabowl.",
+    "dataPack": "Ingrédients et analyse tels qu’imprimés sur l’emballage, vérifiés par ScanABowl.",
     "dataScraped": "Les ingrédients et l’analyse proviennent d’informations produit publiques et ont été traités automatiquement ; ils n’ont pas toujours été vérifiés à la main. Comparez-les avec l’emballage et signalez-nous toute erreur.",
     "photoCredit": "Photo : {source}, {license}",
-    "dataBrand": "Fournis par le fabricant et vérifiés par Scanabowl. Il est noté avec exactement la même méthode que tout autre aliment.",
+    "dataBrand": "Fournis par le fabricant et vérifiés par ScanABowl. Il est noté avec exactement la même méthode que tout autre aliment.",
     "reportError": "Une erreur ? Signalez une correction",
     "disclaimer": "La note décrit l’étiquette et n’est pas un avis vétérinaire. Introduisez toujours un nouvel aliment progressivement et demandez conseil à votre vétérinaire si votre animal a un problème de santé."
   },
@@ -517,7 +517,7 @@
     "mixedWetHint": "Si vous donnez de la pâtée chaque jour, nous déduisons ses calories de la ration de croquettes.",
     "shareButton": "Copier le lien du profil",
     "shareCopied": "Lien du profil copié !",
-    "sharedBanner": "Profil partagé pour {name} chargé. Enregistrez-le sur cet appareil pour l’utiliser partout sur Scanabowl.",
+    "sharedBanner": "Profil partagé pour {name} chargé. Enregistrez-le sur cet appareil pour l’utiliser partout sur ScanABowl.",
     "sharedSave": "Enregistrer {name} sur cet appareil",
     "sharedDismiss": "Ignorer",
     "dislikes": "Qu'est-ce que {name} n'aime pas ?",
@@ -533,7 +533,7 @@
     "betterText": "Le même type d'aliment, sans les ingrédients que votre animal ne tolère pas ou n'aime pas, avec une meilleure compatibilité. Un aliment par marque.",
     "compareCurrent": "Comparer avec l'aliment actuel",
     "metaTitle": "Mon animal – guide alimentaire personnel",
-    "metaDescription": "Créez un profil pour votre chien ou chat avec âge, poids et allergies. Scanabowl masque les aliments que votre animal ne peut pas manger et calcule la ration quotidienne.",
+    "metaDescription": "Créez un profil pour votre chien ou chat avec âge, poids et allergies. ScanABowl masque les aliments que votre animal ne peut pas manger et calcule la ration quotidienne.",
     "title": "Le profil de votre animal",
     "subtitle": "Parlez-nous de votre chien ou chat. Tout reste sur cet appareil – il n’y a pas de compte et rien ne nous est envoyé.",
     "yourPets": "Vos animaux",
@@ -615,7 +615,7 @@
   },
   "method": {
     "metaTitle": "Comment nous notons les aliments pour animaux",
-    "metaDescription": "Exactement comment la note Scanabowl est calculée : profil nutritionnel, qualité des ingrédients et formule propre – avec les sources scientifiques.",
+    "metaDescription": "Exactement comment la note ScanABowl est calculée : profil nutritionnel, qualité des ingrédients et formule propre – avec les sources scientifiques.",
     "title": "Comment nous notons les aliments pour animaux",
     "intro": "Chaque aliment reçoit une note de 0 à 100. Elle est calculée par une formule fixe à partir de la liste d’ingrédients et des constituants analytiques de l’emballage, selon des recommandations de nutrition vétérinaire publiées. Cette page explique chaque étape pour que vous puissiez en juger vous-même.",
     "glance": "La note en un coup d’œil",
@@ -629,7 +629,7 @@
       {
         "h": "Ce que la note est – et n’est pas",
         "p": [
-          "La note Scanabowl évalue l’**étiquette** : la liste d’ingrédients et les constituants analytiques imprimés sur l’emballage. Elle ne peut pas voir la digestibilité réelle d’un aliment, la qualité de sa fabrication, ni s’il a été validé par des essais d’alimentation.",
+          "La note ScanABowl évalue l’**étiquette** : la liste d’ingrédients et les constituants analytiques imprimés sur l’emballage. Elle ne peut pas voir la digestibilité réelle d’un aliment, la qualité de sa fabrication, ni s’il a été validé par des essais d’alimentation.",
           "La World Small Animal Veterinary Association (WSAVA) souligne qu’une liste d’ingrédients seule dit peu de chose sur la qualité d’un aliment, et recommande de regarder aussi le contrôle qualité et la recherche du fabricant. Utilisez notre note pour comparer des recettes et repérer des points faibles – et parlez-en à votre vétérinaire, surtout si votre animal a une maladie."
         ]
       },
@@ -744,14 +744,14 @@
     "authorised": "Je confirme être autorisé(e) à soumettre ces informations au nom de l’entreprise et qu’elles correspondent à l’emballage.",
     "submit": "Soumettre pour vérification",
     "csvTitle": "Beaucoup de produits ? Envoyez un CSV",
-    "csvText": "Vous avez une gamme plus large ? Téléchargez notre modèle CSV (compatible Excel) et envoyez votre fichier complété à [info@scanabowl.com](mailto:info@scanabowl.com). Les produits existants sur Scanabowl sont automatiquement enrichis et les nouveaux ajoutés.",
+    "csvText": "Vous avez une gamme plus large ? Téléchargez notre modèle CSV (compatible Excel) et envoyez votre fichier complété à [info@scanabowl.com](mailto:info@scanabowl.com). Les produits existants sur ScanABowl sont automatiquement enrichis et les nouveaux ajoutés.",
     "csvButton": "Télécharger le modèle CSV",
     "b2bTitle": "Licence du badge & partenariats marques",
     "b2bIntro": "Votre aliment obtient naturellement une note élevée ? Les marques ne peuvent jamais acheter une meilleure note, mais peuvent collaborer en toute transparence.",
-    "badgeLicenseTitle": "Badge de score Scanabowl (75+/100)",
-    "badgeLicenseText": "Les aliments obtenant de manière indépendante la note A ou B peuvent licencier le badge officiel Scanabowl pour leurs emballages et boutique en ligne.",
+    "badgeLicenseTitle": "Badge de score ScanABowl (75+/100)",
+    "badgeLicenseText": "Les aliments obtenant de manière indépendante la note A ou B peuvent licencier le badge officiel ScanABowl pour leurs emballages et boutique en ligne.",
     "verifiedPageTitle": "Page marque vérifiée",
-    "verifiedPageText": "Gérez les photos officielles, liens directs vers votre boutique ou une réduction visiteurs sur votre page marque Scanabowl.",
+    "verifiedPageText": "Gérez les photos officielles, liens directs vers votre boutique ou une réduction visiteurs sur votre page marque ScanABowl.",
     "b2bCta": "Demander un partenariat"
   },
   "forms": {
@@ -773,7 +773,7 @@
     "emailNotify": "Votre e-mail (facultatif)",
     "emailOptional": "Votre e-mail (facultatif)",
     "emailPrivacy": "Utilisé uniquement pour vous répondre à propos de ce message.",
-    "consent": "J’accepte que Scanabowl conserve mon adresse e-mail et mon message pour traiter cette demande, comme décrit dans la politique de confidentialité.",
+    "consent": "J’accepte que ScanABowl conserve mon adresse e-mail et mon message pour traiter cette demande, comme décrit dans la politique de confidentialité.",
     "sendSuggestion": "Envoyer la proposition",
     "sendReport": "Envoyer la correction",
     "sending": "Envoi…",
@@ -787,7 +787,7 @@
     "photosRemove": "Supprimer la photo",
     "photosLimit": "Vous pouvez envoyer {max} photos au maximum.",
     "photosError": "Cette photo n’a pas pu être lue. Essayez-en une autre.",
-    "photoPermission": "Scanabowl peut utiliser ma photo du recto comme photo du produit sur le site.",
+    "photoPermission": "ScanABowl peut utiliser ma photo du recto comme photo du produit sur le site.",
     "thanksTitle": "Merci !",
     "thanksText": "Nous avons bien reçu votre message et l’examinerons dès que possible.",
     "errorTitle": "Nous n’avons pas pu envoyer votre message",
@@ -797,17 +797,17 @@
   },
   "contact": {
     "metaTitle": "Contact",
-    "metaDescription": "Des questions, des retours ou un aliment à ajouter ? Contactez Scanabowl.",
+    "metaDescription": "Des questions, des retours ou un aliment à ajouter ? Contactez ScanABowl.",
     "title": "Contact",
     "intro": "Des questions, des idées ou des retours ? Envoyez-nous un message ou écrivez à",
     "message": "Votre message",
     "send": "Envoyer le message"
   },
   "about": {
-    "metaTitle": "À propos de Scanabowl",
-    "metaDescription": "Scanabowl rend compréhensibles les étiquettes d’aliments pour animaux grâce à des notes indépendantes et scientifiques.",
-    "title": "À propos de Scanabowl",
-    "intro": "Scanabowl aide les propriétaires à comprendre ce qu’il y a vraiment dans la gamelle de leur chien ou chat.",
+    "metaTitle": "À propos de ScanABowl",
+    "metaDescription": "ScanABowl rend compréhensibles les étiquettes d’aliments pour animaux grâce à des notes indépendantes et scientifiques.",
+    "title": "À propos de ScanABowl",
+    "intro": "ScanABowl aide les propriétaires à comprendre ce qu’il y a vraiment dans la gamelle de leur chien ou chat.",
     "sections": [
       {
         "h": "Ce qui nous distingue",
@@ -820,7 +820,7 @@
       },
       {
         "h": "Comment nous sommes financés",
-        "p": ["Scanabowl est un projet indépendant et entièrement gratuit. Les marques ne peuvent pas payer pour obtenir une meilleure note ou un meilleur classement."]
+        "p": ["ScanABowl est un projet indépendant et entièrement gratuit. Les marques ne peuvent pas payer pour obtenir une meilleure note ou un meilleur classement."]
       },
       {
         "h": "Participez",
@@ -835,9 +835,9 @@
   },
   "privacy": {
     "metaTitle": "Politique de confidentialité",
-    "metaDescription": "Comment Scanabowl traite vos données : le profil de votre animal reste sur votre appareil, et nous n’utilisons votre adresse e-mail que pour vous répondre.",
+    "metaDescription": "Comment ScanABowl traite vos données : le profil de votre animal reste sur votre appareil, et nous n’utilisons votre adresse e-mail que pour vous répondre.",
     "title": "Politique de confidentialité",
-    "intro": "Nous collectons le moins de données possible. Vous pouvez utiliser Scanabowl sans compte et sans nous donner de données personnelles.",
+    "intro": "Nous collectons le moins de données possible. Vous pouvez utiliser ScanABowl sans compte et sans nous donner de données personnelles.",
     "sections": [
       {
         "h": "Le profil de votre animal",
@@ -872,13 +872,13 @@
   },
   "terms": {
     "metaTitle": "Conditions d’utilisation",
-    "metaDescription": "Les conditions d’utilisation de Scanabowl.",
+    "metaDescription": "Les conditions d’utilisation de ScanABowl.",
     "title": "Conditions d’utilisation",
-    "intro": "En utilisant Scanabowl, vous acceptez ces conditions.",
+    "intro": "En utilisant ScanABowl, vous acceptez ces conditions.",
     "sections": [
       {
         "h": "Information, pas un conseil",
-        "p": ["Scanabowl fournit des informations générales sur les aliments pour animaux. Les notes et commentaires ne constituent pas un avis vétérinaire et ne remplacent pas une consultation chez votre vétérinaire. Consultez toujours un vétérinaire avant de modifier l’alimentation d’un animal atteint d’une maladie."]
+        "p": ["ScanABowl fournit des informations générales sur les aliments pour animaux. Les notes et commentaires ne constituent pas un avis vétérinaire et ne remplacent pas une consultation chez votre vétérinaire. Consultez toujours un vétérinaire avant de modifier l’alimentation d’un animal atteint d’une maladie."]
       },
       {
         "h": "Exactitude",
@@ -886,40 +886,40 @@
       },
       {
         "h": "Liens vers des tiers et boutiques",
-        "p": ["Les liens vers zooplus, bol.com et d’autres sites sont fournis par commodité. Les prix, le stock et la livraison sont déterminés par la boutique. Tout achat est un contrat entre vous et la boutique ; Scanabowl n’y est pas partie."]
+        "p": ["Les liens vers zooplus, bol.com et d’autres sites sont fournis par commodité. Les prix, le stock et la livraison sont déterminés par la boutique. Tout achat est un contrat entre vous et la boutique ; ScanABowl n’y est pas partie."]
       },
       {
         "h": "Informations soumises",
-        "p": ["Si vous soumettez des informations produit en tant qu’entreprise, vous confirmez y être autorisé(e) et qu’elles sont exactes. Vous accordez à Scanabowl le droit de publier et de noter ces informations. Une soumission ne garantit ni la publication ni une note particulière."]
+        "p": ["Si vous soumettez des informations produit en tant qu’entreprise, vous confirmez y être autorisé(e) et qu’elles sont exactes. Vous accordez à ScanABowl le droit de publier et de noter ces informations. Une soumission ne garantit ni la publication ni une note particulière."]
       },
       {
         "h": "Propriété intellectuelle",
-        "p": ["Le design, les textes, la méthode de notation et le logiciel de Scanabowl sont protégés. Vous pouvez partager des liens et de courtes citations avec mention de la source. La copie massive de la base de données n’est pas autorisée sans permission."]
+        "p": ["Le design, les textes, la méthode de notation et le logiciel de ScanABowl sont protégés. Vous pouvez partager des liens et de courtes citations avec mention de la source. La copie massive de la base de données n’est pas autorisée sans permission."]
       },
       {
         "h": "Responsabilité et droit applicable",
-        "p": ["Dans la mesure permise par la loi, Scanabowl n’est pas responsable des dommages résultant de l’utilisation de ce site ou de la confiance accordée à son contenu. Le droit néerlandais s’applique et les litiges sont portés devant le tribunal néerlandais compétent."]
+        "p": ["Dans la mesure permise par la loi, ScanABowl n’est pas responsable des dommages résultant de l’utilisation de ce site ou de la confiance accordée à son contenu. Le droit néerlandais s’applique et les litiges sont portés devant le tribunal néerlandais compétent."]
       }
     ]
   },
   "affiliate": {
     "metaTitle": "Mention d’affiliation",
-    "metaDescription": "Comment Scanabowl gagne de l’argent avec des liens d’affiliation vers zooplus et bol.com – et pourquoi cela n’influence jamais les notes.",
+    "metaDescription": "Comment ScanABowl gagne de l’argent avec des liens d’affiliation vers zooplus et bol.com – et pourquoi cela n’influence jamais les notes.",
     "title": "Mention d’affiliation",
-    "intro": "Scanabowl est gratuit. Cette page explique comment nous gagnons de l’argent.",
+    "intro": "ScanABowl est gratuit. Cette page explique comment nous gagnons de l’argent.",
     "sections": [
       {
         "h": "Programme d’affiliation zooplus (via Awin)",
         "p": [
-          "Scanabowl participe au programme d’affiliation de zooplus, via le réseau d’affiliation Awin. Lorsque vous cliquez sur « Rechercher sur zooplus » et achetez quelque chose, nous pouvons recevoir une commission de zooplus. Cela ne vous coûte rien de plus.",
-          "Scanabowl est un site indépendant. Il n’appartient pas à zooplus et n’y est pas affilié, et zooplus n’a aucune influence sur nos contenus, nos notes ou nos recommandations. Vous passez votre commande directement chez zooplus, qui est responsable du prix, de la livraison et du service client."
+          "ScanABowl participe au programme d’affiliation de zooplus, via le réseau d’affiliation Awin. Lorsque vous cliquez sur « Rechercher sur zooplus » et achetez quelque chose, nous pouvons recevoir une commission de zooplus. Cela ne vous coûte rien de plus.",
+          "ScanABowl est un site indépendant. Il n’appartient pas à zooplus et n’y est pas affilié, et zooplus n’a aucune influence sur nos contenus, nos notes ou nos recommandations. Vous passez votre commande directement chez zooplus, qui est responsable du prix, de la livraison et du service client."
         ]
       },
       {
         "h": "bol.com",
         "p": [
           "Les liens vers bol.com peuvent aussi être des liens d’affiliation, via le programme partenaire de bol.com. Là aussi, cela ne vous coûte rien de plus.",
-          "Scanabowl n’appartient pas à bol.com et n’y est pas affilié, et bol.com n’a aucune influence sur nos contenus, nos notes ou nos recommandations. Vous passez votre commande directement chez bol.com, qui est responsable du prix, de la livraison et du service client."
+          "ScanABowl n’appartient pas à bol.com et n’y est pas affilié, et bol.com n’a aucune influence sur nos contenus, nos notes ou nos recommandations. Vous passez votre commande directement chez bol.com, qui est responsable du prix, de la livraison et du service client."
         ]
       },
       {
@@ -940,7 +940,7 @@
       {
         "h": "Ce que nous faisons des revenus",
         "p": [
-          "Les revenus sont réinvestis dans Scanabowl : hébergement, mise à jour de la base de données et création de nouvelles fonctionnalités."
+          "Les revenus sont réinvestis dans ScanABowl : hébergement, mise à jour de la base de données et création de nouvelles fonctionnalités."
         ]
       }
     ]
@@ -949,7 +949,7 @@
     "indexMetaTitle": "Meilleure nourriture pour chien et chat {year} : classements indépendants",
     "indexMetaDescription": "La meilleure nourriture pour chaton, pour chiot, la meilleure pâtée, la nourriture senior et plus : des classements établis automatiquement selon un score indépendant. Aucune place payante.",
     "indexTitle": "La meilleure nourriture pour votre chien ou votre chat",
-    "indexIntro": "Des classements pour chaque situation, du chaton au senior et de la pâtée à la nourriture à une seule protéine. Chaque liste est établie automatiquement à partir des aliments de notre base, dans l'ordre de leur score Scanabowl.",
+    "indexIntro": "Des classements pour chaque situation, du chaton au senior et de la pâtée à la nourriture à une seule protéine. Chaque liste est établie automatiquement à partir des aliments de notre base, dans l'ordre de leur score ScanABowl.",
     "indexNote": "Les listes sont recalculées à chaque mise à jour de la base. Aucune marque ne peut acheter une place. Nous pouvons toucher une commission si vous commandez via un lien, mais cela n'influence jamais l'ordre.",
     "forCats": "Pour chats",
     "forDogs": "Pour chiens",
@@ -969,7 +969,7 @@
     "view": "Voir le score et les ingrédients",
     "lookFor": "À quoi faire attention ?",
     "howRanked": "Comment cette liste est établie",
-    "howRankedText": "Automatiquement, sans sélection manuelle : tous les aliments complets correspondant à ce thème, dans l'ordre de leur score Scanabowl. Nous montrons un seul format par recette et au maximum {perBrand} aliments par marque, pour vous laisser un vrai choix. Les aliments diététiques vétérinaires, les friandises, les aliments complémentaires et les aliments aux données d'étiquette insuffisantes sont exclus. Aucune marque ne peut acheter une place. Le score décrit l'étiquette et ne constitue pas un avis vétérinaire. [Comment nous calculons le score](/{lang}/how-we-score).",
+    "howRankedText": "Automatiquement, sans sélection manuelle : tous les aliments complets correspondant à ce thème, dans l'ordre de leur score ScanABowl. Nous montrons un seul format par recette et au maximum {perBrand} aliments par marque, pour vous laisser un vrai choix. Les aliments diététiques vétérinaires, les friandises, les aliments complémentaires et les aliments aux données d'étiquette insuffisantes sont exclus. Aucune marque ne peut acheter une place. Le score décrit l'étiquette et ne constitue pas un avis vétérinaire. [Comment nous calculons le score](/{lang}/how-we-score).",
     "seeAll": "Tous les aliments dans le moteur de recherche",
     "compareTop": "Comparer le top 3",
     "readMore": "En savoir plus sur le blog",
@@ -1032,12 +1032,12 @@
     "contribute": "Participer",
     "legal": "Mentions légales",
     "vat": "TVA",
-    "disclaimer": "Scanabowl fournit des informations générales et non un avis vétérinaire. Les notes décrivent les étiquettes des produits et sont calculées automatiquement.",
+    "disclaimer": "ScanABowl fournit des informations générales et non un avis vétérinaire. Les notes décrivent les étiquettes des produits et sont calculées automatiquement.",
     "photos": "Une partie des photos de produits provient de {source} (licence CC BY-SA 3.0)."
   },
   "brandPages": {
     "indexMetaTitle": "Toutes les marques d’aliments pour chiens et chats comparées",
-    "indexMetaDescription": "Comparez {count} marques d’aliments pour chiens et chats selon leur note Scanabowl moyenne, calculée à partir des ingrédients et des valeurs nutritionnelles.",
+    "indexMetaDescription": "Comparez {count} marques d’aliments pour chiens et chats selon leur note ScanABowl moyenne, calculée à partir des ingrédients et des valeurs nutritionnelles.",
     "indexTitle": "Toutes les marques",
     "indexIntro": "Comment les marques s’en sortent-elles en moyenne ? Voici chaque marque ayant au moins {min} aliments dans notre base, avec la note moyenne des aliments que nous pouvons évaluer. Cliquez sur une marque pour voir tous ses aliments.",
     "topTitle": "Marques les mieux notées",
@@ -1047,8 +1047,8 @@
     "avg": "moyenne {score}",
     "noAvg": "pas encore noté",
     "metaTitle": "{brand} est-il un bon aliment ? Note indépendante & avis",
-    "metaDescription": "{brand} est-il bon pour votre chien ou chat ? Découvrez la note Scanabowl indépendante de {count} aliments {brand}, basée sur les ingrédients et valeurs nutritionnelles.",
-    "intro": "Scanabowl compte {count} aliments {brand} dans sa base. Chaque aliment est évalué d’après son étiquette – ingrédients et valeurs nutritionnelles – avec exactement la même méthode que toutes les autres marques.",
+    "metaDescription": "{brand} est-il bon pour votre chien ou chat ? Découvrez la note ScanABowl indépendante de {count} aliments {brand}, basée sur les ingrédients et valeurs nutritionnelles.",
+    "intro": "ScanABowl compte {count} aliments {brand} dans sa base. Chaque aliment est évalué d’après son étiquette – ingrédients et valeurs nutritionnelles – avec exactement la même méthode que toutes les autres marques.",
     "statFoods": "Aliments dans la base",
     "statAvg": "Note moyenne",
     "statBest": "Meilleure note",
@@ -1058,7 +1058,7 @@
     "catsTitle": "Aliments pour chats {brand}",
     "showAll": "Les {count} aliments dans le moteur de recherche",
     "notScoredNote": "{count} aliments {brand} n’ont pas de note : régimes vétérinaires, friandises, aliments complémentaires ou aliments dont nous n’avons pas encore la liste d’ingrédients.",
-    "independent": "Scanabowl n’est pas lié à {brand} et ne reçoit rien des marques. Les notes décrivent l’étiquette ; elles ne disent rien de la fabrication et ne sont pas un conseil pour votre animal.",
+    "independent": "ScanABowl n’est pas lié à {brand} et ne reçoit rien des marques. Les notes décrivent l’étiquette ; elles ne disent rien de la fabrication et ne sont pas un conseil pour votre animal.",
     "moreFromBrand": "Tous les aliments {brand}",
     "scoredCount": "notés",
     "statLowest": "Note la plus basse",
@@ -1078,7 +1078,7 @@
   },
   "allergenPages": {
     "metaTitle": "Aliment chien & chat sans {allergen} – contrôle strict",
-    "metaDescription": "Les {count} aliments complets pour chiens et chats garantis sans {allergen} et sans sous-produits animaux ou végétaux vagues, classés selon la note Scanabowl.",
+    "metaDescription": "Les {count} aliments complets pour chiens et chats garantis sans {allergen} et sans sous-produits animaux ou végétaux vagues, classés selon la note ScanABowl.",
     "strictBadge": "Contrôle strict · également sans sous-produits vagues",
     "h1": "Aliment pour animaux sans {allergen}",
     "intro": "Vous cherchez un aliment pour chien ou chat sans {allergen} ? Voici les {count} aliments complets de notre base qui ne contiennent pas de {allergen} et n’utilisent aucun terme générique vague pouvant cacher du {allergen}.",
@@ -1096,11 +1096,11 @@
   },
   "support": {
     "badge": "100 % gratuit pour tous les propriétaires",
-    "title": "Aidez à garder Scanabowl indépendant et sans mur payant",
+    "title": "Aidez à garder ScanABowl indépendant et sans mur payant",
     "text": "Nous choisissons volontairement de tout laisser gratuit : chaque propriétaire doit pouvoir offrir le meilleur à son chien ou chat. Nos outils vous ont aidé à économiser ou à choisir sereinement ? Vous pouvez soutenir nos serveurs et mises à jour.",
-    "cta": "Soutenir Scanabowl",
+    "cta": "Soutenir ScanABowl",
     "note": "Sans abonnement · entièrement libre",
-    "footerLink": "Soutenir Scanabowl (garder le site gratuit)"
+    "footerLink": "Soutenir ScanABowl (garder le site gratuit)"
   },
   "insurance": {
     "navTitle": "Assurance animaux & frais vétérinaires",
@@ -1142,7 +1142,7 @@
   },
   "decoder": {
     "metaTitle": "Décodeur interactif d’étiquettes alimentaires",
-    "metaDescription": "Collez n’importe quelle liste d’ingrédients pour chien ou chat afin de décoder la part animale vs végétale, les allergènes cachés et une estimation du score Scanabowl.",
+    "metaDescription": "Collez n’importe quelle liste d’ingrédients pour chien ou chat afin de décoder la part animale vs végétale, les allergènes cachés et une estimation du score ScanABowl.",
     "badge": "En direct dans le navigateur · rien n’est envoyé",
     "title": "Décodeur d’étiquettes alimentaires",
     "intro": "Vous avez un sac en main qui n’est pas encore dans notre base ? Collez ci-dessous la liste d’ingrédients et éventuellement les constituants analytiques.",
@@ -1162,11 +1162,11 @@
     "ash": "Cendres brutes (%)",
     "moisture": "Humidité (%)",
     "emptyTitle": "Collez une liste d’ingrédients à gauche",
-    "emptyText": "Dès que vous saisissez des ingrédients (ou choisissez un exemple), le score Scanabowl, l’analyse des ingrédients et les allergènes détectés s’affichent ici.",
+    "emptyText": "Dès que vous saisissez des ingrédients (ou choisissez un exemple), le score ScanABowl, l’analyse des ingrédients et les allergènes détectés s’affichent ici.",
     "allergensTitle": "Allergènes détectés",
     "allergensDefinite": "Contient à coup sûr",
     "allergensPossible": "Pourrait contenir (termes vagues)",
     "allergensNone": "Aucun allergène alimentaire courant détecté dans ce texte.",
-    "disclaimer": "Calculé en direct dans votre navigateur avec le moteur Scanabowl. Sans constituants analytiques complets, le pilier nutritionnel (35 pts) utilise une estimation prudente."
+    "disclaimer": "Calculé en direct dans votre navigateur avec le moteur ScanABowl. Sans constituants analytiques complets, le pilier nutritionnel (35 pts) utilise une estimation prudente."
   }
 }

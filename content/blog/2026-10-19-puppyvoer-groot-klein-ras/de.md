@@ -43,9 +43,9 @@ Ein grober Richtwert:
 
 Frag im Zweifel deine Tierärztin oder deinen Tierarzt; dort lässt sich gut beurteilen, ob das Größenwachstum bereits weitgehend abgeschlossen ist.
 
-## Wie Scanabowl hilft
+## Wie ScanABowl hilft
 
-Lege ein [Profil für deinen Welpen](/de/my-pet) mit Alter, aktuellem Gewicht und erwartetem Endgewicht an. Scanabowl berechnet dann die tägliche Portion nach der FEDIAF-Formel für wachsende Hunde und warnt bei Welpen großer Rassen, wenn der Kalziumgehalt eines Futters über dem FEDIAF-Höchstwert liegt. Im [Futterfinder](/de/foods?species=dog&stage=young) kannst du gezielt nach Welpenfutter filtern.
+Lege ein [Profil für deinen Welpen](/de/my-pet) mit Alter, aktuellem Gewicht und erwartetem Endgewicht an. ScanABowl berechnet dann die tägliche Portion nach der FEDIAF-Formel für wachsende Hunde und warnt bei Welpen großer Rassen, wenn der Kalziumgehalt eines Futters über dem FEDIAF-Höchstwert liegt. Im [Futterfinder](/de/foods?species=dog&stage=young) kannst du gezielt nach Welpenfutter filtern.
 
 ## Quellen
 

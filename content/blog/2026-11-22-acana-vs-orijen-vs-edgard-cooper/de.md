@@ -8,9 +8,9 @@ draft: false
 
 Wer nach Tierfutter mit viel frischem Fleisch und klar erkennbaren Zutaten sucht, landet schnell bei **Acana**, **Orijen** und **Edgard & Cooper**. Alle drei positionieren sich als hochwertige Alternative zu klassischen Supermarkt- und Tierarztmarken — doch beim Blick aufs Etikett zeigen sich deutliche Unterschiede.
 
-Wir haben alle **121 bewerteten Alleinfuttermittel** dieser drei Marken in Scanabowl verglichen.
+Wir haben alle **121 bewerteten Alleinfuttermittel** dieser drei Marken in ScanABowl verglichen.
 
-## Die Scanabowl-Scores im Vergleich
+## Die ScanABowl-Scores im Vergleich
 
 | Marke | Hundefutter (Ø) | Trockenfutter Hund | Nassfutter Hund | Katzenfutter (Ø) | Trockenfutter Katze | Nassfutter Katze |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ Wir haben alle **121 bewerteten Alleinfuttermittel** dieser drei Marken in Scana
 | **[Acana](/de/foods/brand/acana)** | **90 / 100** (26 Produkte) | 90 | — | **87 / 100** (7 Produkte) | 87 | — |
 | **[Edgard & Cooper](/de/foods/brand/edgard-en-cooper)** | **78 / 100** (46 Produkte) | 67 | **86** | **76 / 100** (26 Produkte) | 65 | **81** |
 
-*Durchschnittliche Scanabowl-Bewertung aller bewerteten Alleinfuttermittel in unserer Datenbank.*
+*Durchschnittliche ScanABowl-Bewertung aller bewerteten Alleinfuttermittel in unserer Datenbank.*
 
 ## Acana vs. Orijen: Gleicher Hersteller, anderer Proteingehalt
 
@@ -43,4 +43,4 @@ Mehr dazu liest du in [So liest du ein Tierfutter-Etikett](/de/blog/2026-09-21-e
 - **Nassfutter oder Mischfütterung?** Das Nassfutter von **[Edgard & Cooper](/de/foods/brand/edgard-en-cooper)** (86 Hund, 81 Katze) ist eine sehr starke, leicht erhältliche Wahl.
 - **Langsam umstellen:** Beim Wechsel auf sehr fleisch- und proteinreiche Kroketten lohnt sich eine Umstellung über 7–10 Tage. Tipps dazu in [Futterumstellung leicht gemacht](/de/blog/2026-10-01-overstappen-ander-voer).
 
-*Vergleiche alle Sorten im [Scanabowl-Futtervergleich](/de/foods). Allgemeine Information auf Basis öffentlicher Etikettdaten, keine tierärztliche Beratung.*
+*Vergleiche alle Sorten im [ScanABowl-Futtervergleich](/de/foods). Allgemeine Information auf Basis öffentlicher Etikettdaten, keine tierärztliche Beratung.*

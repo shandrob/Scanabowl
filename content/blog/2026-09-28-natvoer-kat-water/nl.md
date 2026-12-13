@@ -1,7 +1,8 @@
 ---
 title: "Waarom natvoer voor katten meer is dan een lekkernij"
 description: "Katten drinken weinig. Wat onderzoek zegt over vocht in het voer, urine en blaasgezondheid – en drie makkelijke manieren om je kat meer water te laten binnenkrijgen."
-date: 2026-09-28
+date: 2026-09-28
+
 cover: cover.png
 tags: [kat, vocht, natvoer]
 ---
@@ -28,4 +29,4 @@ Onderzoek (Hewson-Hughes et al., 2011, *Journal of Experimental Biology*) liet z
 
 Heeft je kat ooit blaasgruis, blaasstenen of nierproblemen gehad? Bespreek dan met je dierenarts welk voer past. In dat geval is een therapeutisch dieet soms nodig.
 
-Op Scanabowl vergelijken we natvoer met natvoer en droogvoer met droogvoer, dus een brok verliest geen punten omdat hij droog is. Hoe dat werkt, lees je onder [Zo scoren wij](/nl/how-we-score). Geef je in het [profiel van je kat](/nl/my-pet) aan dat je kat urineproblemen heeft, dan krijgt natvoer voor jouw kat wel een pluspunt.
+Op ScanABowl vergelijken we natvoer met natvoer en droogvoer met droogvoer, dus een brok verliest geen punten omdat hij droog is. Hoe dat werkt, lees je onder [Zo scoren wij](/nl/how-we-score). Geef je in het [profiel van je kat](/nl/my-pet) aan dat je kat urineproblemen heeft, dan krijgt natvoer voor jouw kat wel een pluspunt.

@@ -46,6 +46,6 @@ Seul un aliment **complet** peut constituer l’unique nourriture de votre anima
 
 Une liste d’ingrédients ne dit rien sur la digestibilité, le contrôle qualité ou le fait que l’aliment ait été testé lors d’essais d’alimentation. La World Small Animal Veterinary Association (WSAVA) rappelle qu’une liste seule ne garantit pas la qualité des matières premières utilisées. En cas de doute, demandez au fabricant comment il contrôle la qualité et si un nutritionniste qualifié a participé à la formulation.
 
-## Laissez Scanabowl faire les calculs
+## Laissez ScanABowl faire les calculs
 
-Sur Scanabowl, nous réalisons automatiquement les étapes 1 à 5 : nous estimons les proportions d’ingrédients, convertissons en matière sèche et en énergie, puis comparons aux normes FEDIAF. La page [Comment nous notons](/fr/how-we-score) vous explique tout en détail.
+Sur ScanABowl, nous réalisons automatiquement les étapes 1 à 5 : nous estimons les proportions d’ingrédients, convertissons en matière sèche et en énergie, puis comparons aux normes FEDIAF. La page [Comment nous notons](/fr/how-we-score) vous explique tout en détail.

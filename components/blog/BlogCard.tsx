@@ -16,7 +16,7 @@ export function BlogCard({ post, lang, t }: { post: PostMeta; lang: Locale; t: T
           {post.cover ? (
             <Image src={post.cover} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" unoptimized className="object-cover" />
           ) : (
-            <div className="flex h-full items-center justify-center font-display text-3xl text-brand/30" aria-hidden>Scanabowl</div>
+            <div className="flex h-full items-center justify-center font-display text-3xl text-brand/30" aria-hidden>ScanABowl</div>
           )}
         </div>
         <div className="flex flex-1 flex-col p-5">

@@ -1,6 +1,6 @@
 ---
 title: "Whiskas vs. Felix: is supermarkt-kattenvoer slecht of valt het mee?"
-description: "Veel katten eten dagelijks Whiskas of Felix. We bekeken 141 supermarkt-kattenvoedingen in Scanabowl: het grote verschil tussen brokken en natvoer, en betere alternatieven."
+description: "Veel katten eten dagelijks Whiskas of Felix. We bekeken 141 supermarkt-kattenvoedingen in ScanABowl: het grote verschil tussen brokken en natvoer, en betere alternatieven."
 date: 2026-11-21
 tags: [vergelijking, whiskas, felix, kattenvoer, kat]
 draft: false
@@ -8,9 +8,9 @@ draft: false
 
 **Whiskas** en **Felix** staan in vrijwel elke supermarkt en zijn voor miljoenen katten de dagelijkse maaltijd. Tegelijkertijd lees je online vaak harde oordelen over supermarkt-kattenvoer. Wat klopt daar nu eigenlijk van als je rustig en objectief naar het etiket kijkt?
 
-We legden **141 volledige kattenvoedingen** van **Whiskas**, **Felix** en **Purina One** naast elkaar in Scanabowl.
+We legden **141 volledige kattenvoedingen** van **Whiskas**, **Felix** en **Purina One** naast elkaar in ScanABowl.
 
-## De Scanabowl-scores naast elkaar
+## De ScanABowl-scores naast elkaar
 
 | Merk | Gemiddelde score | Kattenbrokken | Kattennatvoer |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ We legden **141 volledige kattenvoedingen** van **Whiskas**, **Felix** en **Puri
 | **[Felix](/nl/foods/brand/felix)** (53 producten) | **48 / 100** | **31** | **51** |
 | **[Purina One](/nl/foods/brand/purina-one)** (25 producten) | **56 / 100** | **61** | **44** |
 
-*Gemiddelde Scanabowl-scores over alle beoordeelde volledige kattenvoedingen in onze database.*
+*Gemiddelde ScanABowl-scores over alle beoordeelde volledige kattenvoedingen in onze database.*
 
 ## Het grootste inzicht: brokken vs. natvoer
 
@@ -42,6 +42,6 @@ Wil je de voerbak van je kat verbeteren zonder meteen de duurste zak uit de wink
 - **Stap 1 (snelste winst):** Geef je nu vooral Whiskas- of Felix-brokken? Overstappen naar een betaalbare brok met duidelijk benoemd vlees — zoals **[Purina One](/nl/foods/brand/purina-one)** (brokken gem. 61), **[Smølke](/nl/foods/brand/smolke)** (gem. 74) of **[Edgard & Cooper](/nl/foods/brand/edgard-en-cooper)** (gem. 76) — levert direct een flinke sprong in eiwitkwaliteit op.
 - **Stap 2 (hoogste scores):** Merken als **[Almo Nature](/nl/foods/brand/almo-nature)** (gem. 82), **[Applaws](/nl/foods/brand/applaws)** (gem. 85), **[Acana](/nl/foods/brand/acana)** (gem. 87) en **[Orijen](/nl/foods/brand/orijen)** (gem. 93) laten zien hoe hoog een volledig kattenvoer kan scoren. Let bij merken als Applaws en Almo Nature wel altijd even op het label **volledig** versus **aanvullend** voer!
 
-Check de exacte score van het voer in jouw keukenkastje via de [Scanabowl-kattenvoervergelijker](/nl/foods?species=cat).
+Check de exacte score van het voer in jouw keukenkastje via de [ScanABowl-kattenvoervergelijker](/nl/foods?species=cat).
 
 *Dit is algemene informatie op basis van openbare etiketdata en geen diergeneeskundig advies. Meer over onze methode lees je op [Zo scoren wij](/nl/how-we-score).*
