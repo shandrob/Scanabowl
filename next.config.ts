@@ -31,7 +31,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   allowedDevOrigins,
   // blog posts are read from disk at run time (scheduled posts appear without a rebuild)
-  outputFileTracingIncludes: { "/*": ["./content/**/*"] },
+  outputFileTracingIncludes: {
+    "/*": ["./content/**/*"],
+    "/api/badge/[slug]": ["./lib/badges/assets/**/*"],
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
@@ -39,6 +42,13 @@ const nextConfig: NextConfig = {
       { source: "/data/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" }] },
       { source: "/products/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
       { source: "/blog-images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
+      {
+        source: "/badges/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
+          { key: "Cross-Origin-Resource-Policy", value: "cross-origin" },
+        ],
+      },
     ];
   },
 };
