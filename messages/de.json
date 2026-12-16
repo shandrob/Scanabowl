@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ScanABowl – Ist das Futter Ihres Tieres wirklich gut? Unabhängige Bewertungen für Hunde- und Katzenfutter",
-    "description": "Suchen Sie jedes Hunde- oder Katzenfutter und sehen Sie eine unabhängige Bewertung auf Basis von Zutaten und Nährwerten. Persönlich für Ihr Tier, Allergene werden herausgefiltert."
+    "description": "Prüfe jedes Hunde- oder Katzenfutter: unabhängige Bewertung nach Zutaten und Nährwerten, persönlich für dein Tier und mit Allergenfilter."
   },
   "nav": {
     "best": "Bestenlisten",
@@ -266,7 +266,7 @@
     "splitTextFirst": "{forms} stammen vom selben Rohstoff ({count} Formen), zusammen schätzungsweise {pct} % der Rezeptur – möglicherweise mehr als die erste Zutat ({first}). Hersteller dürfen einen Rohstoff so aufgeteilt angeben; das ist kein Fehler, macht die Reihenfolge auf dem Etikett aber weniger aussagekräftig.",
     "rankInType": "Platz {rank} von {total} · {type} · {species}",
     "metaTitle": "{name} – Bewertung {score}/100",
-    "metaDescription": "{name} von {brand}: unabhängige ScanABowl-Bewertung {score}/100 für {species}futter, mit Zutatenanalyse, Nährwerten und Allergiecheck.",
+    "metaDescription": "{name} ({brand}): ScanABowl-Score {score}/100 für {species}futter – Zutaten, Nährwerte & Allergiecheck.",
     "metaDescriptionNoScore": "{name} von {brand}: Zutaten und Nährwerte von {species}futter.",
     "jsonLdDescription": "{name} von {brand} – von ScanABowl analysiertes Tierfutter.",
     "scoreTitle": "ScanABowl-Bewertung",

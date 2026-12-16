@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { stageInName } from "../lib/catalog/clean";
+import { slugify, stageInName } from "../lib/catalog/clean";
 import { noResultSlug } from "../lib/analytics";
 import { createT, fillLinkLanguage } from "../lib/i18n/t";
+import { clampDescription } from "../lib/meta";
 
 describe("life stage in the product name", () => {
   it("wins over loose shop tags", () => {
@@ -27,5 +28,24 @@ describe("links in texts", () => {
     const t = createT(fillLinkLanguage({ a: "Zie de [methode](/{lang}/how-we-score).", b: "Originele versie ({lang})." }, "nl"));
     expect(t("a")).toBe("Zie de [methode](/nl/how-we-score).");
     expect(t("b", { lang: "English" })).toBe("Originele versie (English).");
+  });
+});
+
+describe("brand and product slugs", () => {
+  it("transliterates Nordic letters such as ø cleanly", () => {
+    expect(slugify("Smølke")).toBe("smolke");
+    expect(slugify("Smølke Adult Kip")).toMatch(/^smolke-/);
+  });
+});
+
+describe("meta description clamping", () => {
+  it("keeps short descriptions untouched and clamps long ones at a word boundary", () => {
+    expect(clampDescription("Short description.")).toBe("Short description.");
+    const long =
+      "Dit is een vrij lange Nederlandse beschrijving met meerdere woorden die net iets voorbij de maximale grens van honderdvijfenvijftig tekens komt voor zoekmachines.";
+    const clamped = clampDescription(long, 155);
+    expect(clamped.length).toBeLessThanOrEqual(155);
+    expect(clamped.endsWith("…")).toBe(true);
+    expect(clamped).not.toMatch(/\s…$/);
   });
 });

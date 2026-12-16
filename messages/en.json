@@ -266,7 +266,7 @@
     "splitTextFirst": "{forms} come from the same raw material ({count} forms), together an estimated {pct}% of the recipe – possibly more than the first ingredient ({first}). Manufacturers may list a raw material split up like this; it is not a mistake, but it makes the order on the label less telling.",
     "rankInType": "No. {rank} of {total} · {type} · {species}",
     "metaTitle": "{name} – score {score}/100",
-    "metaDescription": "{name} by {brand}: independent ScanABowl score {score}/100 for {species} food, with ingredient analysis, nutrients and allergy check.",
+    "metaDescription": "{name} ({brand}): ScanABowl score {score}/100 for {species} food – ingredients, nutrients & allergy check.",
     "metaDescriptionNoScore": "{name} by {brand}: ingredients and nutrients for {species} food.",
     "jsonLdDescription": "{name} by {brand} – pet food analysed by ScanABowl.",
     "scoreTitle": "ScanABowl Score",

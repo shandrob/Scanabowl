@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ScanABowl – Is het voer van jouw huisdier echt goed? Onafhankelijke scores voor hondenvoer en kattenvoer",
-    "description": "Zoek elk hondenvoer of kattenvoer op en zie een onafhankelijke score op basis van ingrediënten en voedingswaarden. Persoonlijk voor jouw huisdier, met allergieën uitgefilterd."
+    "description": "Zoek elk honden- of kattenvoer op voor een onafhankelijke score op basis van ingrediënten en voedingswaarden, met allergiefilter voor jouw huisdier."
   },
   "nav": {
     "best": "Beste keuzes",
@@ -266,7 +266,7 @@
     "splitTextFirst": "{forms} komen van dezelfde grondstof ({count} vormen), samen naar schatting {pct}% van het recept – mogelijk meer dan het eerste ingrediënt ({first}). Fabrikanten mogen een grondstof zo verdeeld vermelden; het is geen fout, maar het maakt de volgorde op het etiket minder zeggend.",
     "rankInType": "Nr. {rank} van {total} · {type} · {species}",
     "metaTitle": "{name} – score {score}/100",
-    "metaDescription": "{name} van {brand}: onafhankelijke ScanABowl-score {score}/100 voor {species}voer, met ingrediëntenanalyse, voedingswaarden en allergiecheck.",
+    "metaDescription": "{name} ({brand}): ScanABowl-score {score}/100 voor {species}voer – ingrediënten, voedingswaarden & allergiecheck.",
     "metaDescriptionNoScore": "{name} van {brand}: ingrediënten en voedingswaarden van {species}voer.",
     "jsonLdDescription": "{name} van {brand} – dierenvoer geanalyseerd door ScanABowl.",
     "scoreTitle": "ScanABowl-score",

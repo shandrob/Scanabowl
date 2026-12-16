@@ -51,6 +51,20 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/:lang(nl|en|de|fr)/foods/brand/sm-lke",
+        destination: "/:lang/foods/brand/smolke",
+        permanent: true,
+      },
+      {
+        source: "/:lang(nl|en|de|fr)/foods/sm-lke-:rest",
+        destination: "/:lang/foods/smolke-:rest",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

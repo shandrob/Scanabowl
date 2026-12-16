@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ScanABowl – La nourriture de votre animal est-elle vraiment bonne ? Notes indépendantes pour croquettes et pâtées",
-    "description": "Recherchez n’importe quel aliment pour chien ou chat et obtenez une note indépendante basée sur ses ingrédients et ses valeurs nutritionnelles. Personnalisé pour votre animal, allergènes exclus."
+    "description": "Comparez chaque aliment pour chien ou chat grâce à une note indépendante basée sur les ingrédients et nutriments, avec filtre allergènes."
   },
   "nav": {
     "best": "Meilleurs choix",
@@ -266,7 +266,7 @@
     "splitTextFirst": "{forms} proviennent de la même matière première ({count} formes), ensemble environ {pct} % de la recette – peut-être plus que le premier ingrédient ({first}). Les fabricants peuvent la déclarer ainsi répartie ; ce n'est pas une erreur, mais l'ordre de l'étiquette devient moins parlant.",
     "rankInType": "N° {rank} sur {total} · {type} · {species}",
     "metaTitle": "{name} – note {score}/100",
-    "metaDescription": "{name} de {brand} : note indépendante ScanABowl {score}/100 pour aliment {species}, avec analyse des ingrédients, valeurs nutritionnelles et contrôle des allergies.",
+    "metaDescription": "{name} ({brand}) : note ScanABowl {score}/100 pour {species} – ingrédients, nutriments & allergies.",
     "metaDescriptionNoScore": "{name} de {brand} : ingrédients et valeurs nutritionnelles d’un aliment {species}.",
     "jsonLdDescription": "{name} de {brand} – aliment pour animaux analysé par ScanABowl.",
     "scoreTitle": "Note ScanABowl",
