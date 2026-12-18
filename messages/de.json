@@ -386,6 +386,7 @@
     "fat_low": "Der Fettgehalt ist niedrig ({pct} % der Trockenmasse).",
     "fat_high": "Sehr hoher Fettgehalt ({pct} % der Trockenmasse) – energiereich, was Gewichtszunahme fördern kann.",
     "calcium_phosphorus": "Das Calcium-Phosphor-Verhältnis von {ratio}:1 liegt außerhalb des empfohlenen Bereichs von 1:1 bis 2:1.",
+    "calcium_high": "Der Calciumgehalt ist mit {pct} % der Trockenmasse hoch (über {max} %), was auf einen hohen Knochen- oder Mineralstoffanteil hinweisen kann.",
     "animal_protein_low": "Nur etwa {pct} % des Proteins stammen aus tierischen Zutaten; der Rest kommt aus Pflanzen.",
     "meat_poor": "Tierische Zutaten machen nur etwa {pct} % der Trockenmasse aus.",
     "first_not_animal": "Die erste Zutat ist keine tierische Zutat: {name}.",
@@ -630,6 +631,7 @@
         "h": "Was die Bewertung ist – und was nicht",
         "p": [
           "Die ScanABowl-Bewertung beurteilt das **Etikett**: die Zutatenliste und die Analysewerte, die auf der Verpackung stehen. Sie kann nicht sehen, wie verdaulich ein Futter wirklich ist, wie gut es hergestellt wird oder ob es in Fütterungsstudien belegt wurde.",
+          "Ein Zutatenname allein verrät außerdem nichts über die Rohstoffqualität: Zwei Futter können beide „Hühnermehl“ auflisten, während das eine mageres Fleischmehl enthält und das andere viel gemahlenen Knochen. Da dies nicht auf der Verpackung steht, nutzt ScanABowl Rohasche, Gesamtcalcium und das Calcium-Phosphor-Verhältnis als bestmögliche Etikett-Indikatoren für einen hohen Knochen- oder Mineralstoffanteil.",
           "Die World Small Animal Veterinary Association (WSAVA) weist darauf hin, dass eine Zutatenliste allein wenig über die Qualität eines Futters aussagt, und empfiehlt, auch die Qualitätskontrolle und Forschung des Herstellers zu betrachten. Nutzen Sie unsere Bewertung, um Rezepturen zu vergleichen und Schwächen zu erkennen – und sprechen Sie mit Ihrem Tierarzt, besonders wenn Ihr Tier eine Erkrankung hat."
         ]
       },
@@ -641,7 +643,7 @@
           "**Fett** – FEDIAF-Minimum 5,5 g pro 100 g Trockenmasse für erwachsene Hunde (8,5 g für Welpen) und 9 g für Katzen. Sehr viel Fett wird abgewertet, da es Gewichtszunahme fördert und eine Bauchspeicheldrüsenentzündung auslösen kann.",
           "**Kohlenhydrate (Katzen: 10 Punkte, Hunde: 4 Punkte)** – geschätzt aus dem, was nach Protein, Fett, Rohfaser, Asche und Feuchtigkeit übrig bleibt. Katzen sind Fleischfresser: Wenn sie wählen können, stellen sie sich eine Ration mit etwa 52 % der Energie aus Protein, 36 % aus Fett und nur 12 % aus Kohlenhydraten zusammen (Hewson-Hughes et al., 2011). Hunde sind flexibler, daher zählen Kohlenhydrate bei ihnen viel weniger. **Katzen-Trockenfutter vergleichen wir mit anderem Trockenfutter:** Trockenfutter wird mit Stärke geformt und enthält deshalb immer mehr Kohlenhydrate als Nassfutter. Ein kohlenhydratarmes Trockenfutter schneidet besser ab als ein stärkereiches, aber kein Trockenfutter verliert Punkte, nur weil es trocken ist.",
           "**Feuchtigkeit (Katzen)** – Katzen haben einen schwachen Durstreiz. Katzen, die ein feuchtigkeitsreiches Futter fressen, nehmen insgesamt mehr Wasser auf und scheiden verdünnteren Urin aus, mit geringerer Sättigung der Mineralstoffe, die Harnkristalle bilden (Buckley et al., 2011). Feuchtigkeit zählt nicht zur Bewertung, damit Trocken- und Nassfutter jeweils mit ihrer eigenen Art verglichen werden. Bei Trockenfutter zeigen wir einen Tipp zum Trinken, und im Tierprofil bekommt Nassfutter bei Katzen mit Harnwegsproblemen einen Pluspunkt.",
-          "**Rohfaser und Asche** – zu viel von beidem senkt die Bewertung (eine hohe Mineralstoffbelastung ist besonders für die Harnwege von Katzen wichtig).",
+          "**Rohfaser, Asche und Calcium** – zu viel Rohfaser oder Asche senkt die Bewertung (eine hohe Mineralstoffbelastung ist besonders für die Harnwege von Katzen wichtig), und ein sehr hoher Calciumgehalt in der Trockenmasse (über 2,5 % für erwachsene bzw. 1,8 % für wachsende Tiere) wird als Hinweis auf einen hohen Knochen- oder Mineralstoffanteil markiert.",
           "**Hunde: Calcium-Phosphor-Verhältnis und Vollständigkeit des Etiketts** – wenn Calcium und Phosphor angegeben sind, sollte das Verhältnis zwischen 1:1 und 2:1 liegen (FEDIAF). Futter mit vollständiger Analyse schneidet besser ab als Futter, das Werte weglässt."
         ]
       },

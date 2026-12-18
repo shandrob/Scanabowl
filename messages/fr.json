@@ -386,6 +386,7 @@
     "fat_low": "Les matières grasses sont faibles ({pct} % de la matière sèche).",
     "fat_high": "Teneur en matières grasses très élevée ({pct} % de la matière sèche) – riche en énergie, ce qui peut favoriser la prise de poids.",
     "calcium_phosphorus": "Le rapport calcium:phosphore de {ratio}:1 sort de la plage recommandée de 1:1 à 2:1.",
+    "calcium_high": "Le calcium est élevé ({pct} % de la matière sèche, au-dessus de {max} %), ce qui peut indiquer une forte proportion d’os ou de minéraux.",
     "animal_protein_low": "Seulement environ {pct} % des protéines proviennent d’ingrédients animaux ; le reste vient des plantes.",
     "meat_poor": "Les ingrédients animaux ne représentent qu’environ {pct} % de la matière sèche.",
     "first_not_animal": "Le premier ingrédient n’est pas un ingrédient animal : {name}.",
@@ -630,6 +631,7 @@
         "h": "Ce que la note est – et n’est pas",
         "p": [
           "La note ScanABowl évalue l’**étiquette** : la liste d’ingrédients et les constituants analytiques imprimés sur l’emballage. Elle ne peut pas voir la digestibilité réelle d’un aliment, la qualité de sa fabrication, ni s’il a été validé par des essais d’alimentation.",
+          "Le nom d’un ingrédient seul ne révèle pas non plus la qualité de la matière première : deux aliments peuvent tous deux indiquer « farine de poulet », l’un utilisant une farine maigre et l’autre une forte proportion d’os broyés. Comme cela ne figure pas sur l’emballage, ScanABowl utilise les cendres brutes, le calcium total et le rapport calcium:phosphore comme meilleurs indicateurs disponibles sur l’étiquette d’un excès d’os ou de minéraux.",
           "La World Small Animal Veterinary Association (WSAVA) souligne qu’une liste d’ingrédients seule dit peu de chose sur la qualité d’un aliment, et recommande de regarder aussi le contrôle qualité et la recherche du fabricant. Utilisez notre note pour comparer des recettes et repérer des points faibles – et parlez-en à votre vétérinaire, surtout si votre animal a une maladie."
         ]
       },
@@ -641,7 +643,7 @@
           "**Matières grasses** – minimum FEDIAF de 5,5 g pour 100 g de matière sèche pour les chiens adultes (8,5 g pour les chiots) et 9 g pour les chats. Une teneur très élevée est pénalisée, car elle favorise la prise de poids et peut déclencher une pancréatite.",
           "**Glucides (chats : 10 points, chiens : 4 points)** – estimés d’après ce qui reste après protéines, graisses, cellulose, cendres et humidité. Les chats sont des carnivores stricts : quand ils peuvent choisir, ils composent un régime avec environ 52 % de l’énergie issue des protéines, 36 % des graisses et seulement 12 % des glucides (Hewson-Hughes et al., 2011). Les chiens sont plus flexibles ; les glucides comptent donc beaucoup moins pour eux. **Nous comparons les croquettes pour chats avec d’autres croquettes :** les croquettes sont formées avec de l’amidon et contiennent donc toujours plus de glucides que la pâtée. Une croquette pauvre en glucides obtient un meilleur score qu’une croquette riche en amidon, mais aucune croquette ne perd de points simplement parce qu’elle est sèche.",
           "**Humidité (chats)** – les chats ont une faible sensation de soif. Les chats qui mangent un aliment riche en humidité absorbent davantage d’eau au total et produisent une urine plus diluée, avec une moindre saturation des minéraux formant les cristaux urinaires (Buckley et al., 2011). L’humidité ne compte pas dans le score, afin que croquettes et pâtées soient chacune comparées à leur propre catégorie. Pour les croquettes, nous affichons un conseil sur l’hydratation, et dans le profil de l’animal la pâtée obtient un bonus pour les chats ayant des problèmes urinaires.",
-          "**Cellulose et cendres** – trop de l’un ou de l’autre abaisse la note (une forte charge minérale compte surtout pour les voies urinaires des chats).",
+          "**Cellulose, cendres et calcium** – trop de cellulose ou de cendres abaisse la note (une forte charge minérale compte surtout pour les voies urinaires des chats), et un taux très élevé de calcium sur matière sèche (au-dessus de 2,5 % pour les adultes ou 1,8 % pour les animaux en croissance) est signalé comme signe d’un excès d’os ou de minéraux.",
           "**Chiens : rapport calcium:phosphore et exhaustivité de l’étiquette** – quand le calcium et le phosphore sont indiqués, le rapport doit se situer entre 1:1 et 2:1 (FEDIAF). Les aliments qui impriment une analyse complète sont mieux notés que ceux qui omettent des valeurs."
         ]
       },

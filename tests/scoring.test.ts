@@ -239,6 +239,37 @@ describe("scoreProduct", () => {
     const r = scoreProduct({ ...dryCatCereal, analysis: "Eiwit: 18%, Vetgehalte: 11%, Ruwe as: 7%, Ruwe celstof: 3%, Vocht: 9%" });
     expect(r.negatives.some((n) => n.code === "protein_below_min")).toBe(true);
   });
+  it("flags high dry-matter calcium (high bone/mineral load) and ignores impossible parse outliers", () => {
+    const base = scoreProduct({
+      ...dryCatCereal,
+      species: "dog",
+      analysis: "Eiwit: 28%, Vetgehalte: 14%, Ruwe as: 11%, Ruwe celstof: 3%, Vocht: 9%, Calcium: 1.5%, Fosfor: 1.1%",
+    });
+    const highCa = scoreProduct({
+      ...dryCatCereal,
+      species: "dog",
+      analysis: "Eiwit: 28%, Vetgehalte: 14%, Ruwe as: 11%, Ruwe celstof: 3%, Vocht: 9%, Calcium: 2.8%, Fosfor: 1.6%",
+    });
+    expect(highCa.negatives.some((n) => n.code === "calcium_high")).toBe(true);
+    expect(highCa.pillars!.nutrition.points).toBeLessThan(base.pillars!.nutrition.points);
+
+    // Puppy threshold is stricter (> 1.8% DM)
+    const puppyHighCa = scoreProduct({
+      ...dryCatCereal,
+      species: "dog",
+      lifeStage: "young",
+      analysis: "Eiwit: 28%, Vetgehalte: 14%, Ruwe as: 8%, Ruwe celstof: 3%, Vocht: 9%, Calcium: 1.9%, Fosfor: 1.3%",
+    });
+    expect(puppyHighCa.negatives.some((n) => n.code === "calcium_high")).toBe(true);
+
+    // Impossible calcium (> 55% of crude ash, e.g. g/kg parsed as %) is ignored
+    const parseOutlier = scoreProduct({
+      ...dryCatCereal,
+      species: "dog",
+      analysis: "Eiwit: 28%, Vetgehalte: 14%, Ruwe as: 8%, Ruwe celstof: 3%, Vocht: 9%, Calcium: 9.0%, Fosfor: 1.1%",
+    });
+    expect(parseOutlier.negatives.some((n) => n.code === "calcium_high")).toBe(false);
+  });
 });
 
 describe("nutrition", () => {

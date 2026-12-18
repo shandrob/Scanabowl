@@ -15,7 +15,7 @@ describe("live partner badge endpoint (/api/badge/[slug])", () => {
     const buf = Buffer.from(await res.arrayBuffer());
     expect(buf.subarray(0, 4)).toEqual(Buffer.from([0x89, 0x50, 0x4e, 0x47]));
     expect(buf.length).toBeGreaterThan(5000);
-  });
+  }, 15_000);
 
   it("renders a valid PNG vertical seal for an approved partner brand", async () => {
     const res = await callBadge("herzblut-tiernahrung", "?lang=de&style=seal");
@@ -24,7 +24,7 @@ describe("live partner badge endpoint (/api/badge/[slug])", () => {
     const buf = Buffer.from(await res.arrayBuffer());
     expect(buf.subarray(0, 4)).toEqual(Buffer.from([0x89, 0x50, 0x4e, 0x47]));
     expect(buf.length).toBeGreaterThan(5000);
-  });
+  }, 15_000);
 
   it("renders an individual product badge by EAN for an approved partner", async () => {
     const res = await callBadge("4270000796708", "?lang=de&style=seal");

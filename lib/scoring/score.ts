@@ -289,6 +289,11 @@ export function scoreProduct(input: ProductInput): ScoreResult {
       negatives.push({ code: "protein_below_min", params: { g: round(n.proteinPer1000kcal), min: ref.proteinPer1000 }, w: 8 });
       a -= 3;
     }
+    const caMax = stage === "young" ? 1.8 : 2.5;
+    if (n.dm.calcium !== undefined && n.dm.calcium > caMax && n.dm.calcium <= n.dm.ash * 0.55) {
+      negatives.push({ code: "calcium_high", params: { pct: round(n.dm.calcium, 1), max: caMax }, w: 2.5 });
+      a -= n.dm.calcium > caMax + 0.7 ? 2.5 : 1.5;
+    }
     confidence = n.estimated.length === 0 ? "high" : n.estimated.length <= 2 ? "medium" : "low";
     if (n.estimated.length > 0) flags.push({ code: "values_estimated", severity: "info", params: { fields: n.estimated.join(",") } });
   }

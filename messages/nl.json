@@ -386,6 +386,7 @@
     "fat_low": "Vet is laag ({pct}% van de droge stof).",
     "fat_high": "Zeer hoog vetgehalte ({pct}% van de droge stof) – energierijk, wat gewichtstoename kan bevorderen.",
     "calcium_phosphorus": "De calcium:fosfor-verhouding van {ratio}:1 valt buiten de aanbevolen 1:1 tot 2:1.",
+    "calcium_high": "Calcium is hoog ({pct}% van de droge stof, boven {max}%), wat kan wijzen op een hoog bot- of mineralengehalte.",
     "animal_protein_low": "Slechts ongeveer {pct}% van het eiwit komt uit dierlijke ingrediënten; de rest komt uit planten.",
     "meat_poor": "Dierlijke ingrediënten vormen slechts ongeveer {pct}% van de droge stof.",
     "first_not_animal": "Het eerste ingrediënt is geen dierlijk ingrediënt: {name}.",
@@ -630,6 +631,7 @@
         "h": "Wat de score wel en niet is",
         "p": [
           "De ScanABowl-score beoordeelt het **etiket**: de ingrediëntenlijst en de analytische bestanddelen die op de verpakking staan. Hij kan niet zien hoe goed verteerbaar een voer werkelijk is, hoe goed het gemaakt wordt of of het in voedingsproeven is aangetoond.",
+          "Een ingrediëntnaam alleen zegt bovendien niets over de grondstofkwaliteit: twee voedingen kunnen beide “kippenmeel” vermelden, terwijl het ene mager vleesmeel is en het andere veel gemalen bot bevat. Omdat dat niet op de verpakking staat, gebruikt ScanABowl ruwe as, totaal calcium en de calcium:fosfor-verhouding als de best mogelijke indicatoren op het etiket voor een hoog bot- of mineralengehalte.",
           "De World Small Animal Veterinary Association (WSAVA) wijst erop dat een ingrediëntenlijst op zichzelf weinig zegt over de kwaliteit van een voer, en adviseert ook te kijken naar kwaliteitscontrole en onderzoek van de fabrikant. Gebruik onze score om recepturen te vergelijken en zwakke punten te ontdekken – en overleg met je dierenarts, zeker als je dier een medische aandoening heeft."
         ]
       },
@@ -641,7 +643,7 @@
           "**Vet** – FEDIAF-minimum 5,5 g per 100 g droge stof voor volwassen honden (8,5 g voor pups) en 9 g voor katten. Zeer veel vet wordt afgestraft, omdat het gewichtstoename bevordert en alvleesklierontsteking kan uitlokken.",
           "**Koolhydraten (katten: 10 punten, honden: 4 punten)** – geschat uit wat overblijft na eiwit, vet, celstof, as en vocht. Katten zijn strikte vleeseters: als ze kunnen kiezen, stellen ze een menu samen met ongeveer 52% van de energie uit eiwit, 36% uit vet en slechts 12% uit koolhydraten (Hewson-Hughes et al., 2011). Honden zijn flexibeler, daarom tellen koolhydraten voor hen veel minder mee. **Droogvoer voor katten vergelijken we met ander droogvoer:** brokken worden met zetmeel gevormd en bevatten daardoor altijd meer koolhydraten dan natvoer. Een brok met weinig koolhydraten scoort hoger dan een zetmeelrijke brok, maar geen brok verliest punten alleen omdat het droogvoer is.",
           "**Vocht (katten)** – katten hebben een zwakke dorstprikkel. Katten die voer met veel vocht eten, nemen in totaal meer water op en produceren verdunnere urine, met een lagere verzadiging van de mineralen die urinekristallen vormen (Buckley et al., 2011). Vocht telt niet mee in de score, zodat droogvoer en natvoer elk met hun eigen soort worden vergeleken. Bij droogvoer tonen we een tip over drinken, en in het huisdierprofiel krijgt natvoer een pluspunt voor katten met urineproblemen.",
-          "**Celstof en as** – te veel van beide verlaagt de score (een hoge mineralenbelasting is vooral belangrijk voor de urinewegen van katten).",
+          "**Celstof, as en calcium** – te veel celstof of as verlaagt de score (een hoge mineralenbelasting is vooral belangrijk voor de urinewegen van katten), en een zeer hoog calciumgehalte op droge stof (boven 2,5% voor volwassen dieren of 1,8% voor groeiende dieren) wordt aangemerkt als teken van een hoog bot- of mineralengehalte.",
           "**Honden: calcium:fosfor-verhouding en volledigheid van het etiket** – als calcium en fosfor vermeld zijn, hoort de verhouding tussen 1:1 en 2:1 te liggen (FEDIAF). Voer dat een volledige analyse vermeldt scoort beter dan voer dat waarden weglaat."
         ]
       },

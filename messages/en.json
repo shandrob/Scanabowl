@@ -386,6 +386,7 @@
     "fat_low": "Fat is low ({pct}% of dry matter).",
     "fat_high": "Very high fat ({pct}% of dry matter) – energy-dense, which can promote weight gain.",
     "calcium_phosphorus": "The calcium:phosphorus ratio of {ratio}:1 lies outside the recommended 1:1 to 2:1.",
+    "calcium_high": "Calcium is high at {pct}% of dry matter (above {max}%), which can point to a high bone or mineral load.",
     "animal_protein_low": "Only about {pct}% of the protein comes from animal ingredients; the rest comes from plants.",
     "meat_poor": "Animal ingredients make up only about {pct}% of the dry matter.",
     "first_not_animal": "The first ingredient is not an animal ingredient: {name}.",
@@ -630,6 +631,7 @@
         "h": "What the score is – and what it is not",
         "p": [
           "The ScanABowl Score rates the **label**: the ingredient list and the analytical constituents printed on the pack. It cannot see how digestible a food really is, how well it is manufactured, or whether it has been proven in feeding trials.",
+          "An ingredient name alone also cannot reveal raw-material quality: two foods can both list “chicken meal”, while one uses lean meat meal and the other contains a large share of ground bone. Because that is not printed on the pack, ScanABowl uses crude ash, total calcium and the calcium:phosphorus ratio as the best available label-level indicators of excess bone or mineral content.",
           "The World Small Animal Veterinary Association (WSAVA) points out that an ingredient list alone says little about the quality of a food, and recommends also looking at the manufacturer’s quality control and research. Use our score to compare recipes and spot weak points – and talk to your vet, especially if your pet has a medical condition."
         ]
       },
@@ -641,7 +643,7 @@
           "**Fat** – FEDIAF minimum 5.5 g per 100 g dry matter for adult dogs (8.5 g for puppies) and 9 g for cats. Very high fat is penalised, as it promotes weight gain and can trigger pancreatitis.",
           "**Carbohydrates (cats: 10 points, dogs: 4 points)** – estimated from what remains after protein, fat, fibre, ash and moisture. Cats are obligate carnivores: when they can choose, they select a diet with roughly 52% of energy from protein, 36% from fat and only 12% from carbohydrates (Hewson-Hughes et al., 2011). Dogs are more flexible, so carbohydrates count far less for them. **We compare dry cat food with other dry food:** kibble is shaped with starch and therefore always contains more carbohydrates than wet food. A low-carb kibble scores higher than a starchy one, but no kibble loses points just for being dry.",
           "**Moisture (cats)** – cats have a weak thirst drive. Cats eating a high-moisture food take in more water in total and produce more dilute urine, with lower saturation of the minerals that form urinary crystals (Buckley et al., 2011). Moisture does not count in the score, so dry and wet food are each compared with their own kind. For dry food we show a tip about drinking, and in the pet profile wet food earns a bonus for cats with urinary problems.",
-          "**Fibre and ash** – too much of either lowers the score (a high mineral load matters especially for the urinary tract of cats).",
+          "**Fibre, ash and calcium** – too much fibre or ash lowers the score (a high mineral load matters especially for the urinary tract of cats), and very high dry-matter calcium (above 2.5% for adults or 1.8% for growing pets) is flagged as a sign of excess bone or mineral content.",
           "**Dogs: calcium:phosphorus ratio and label completeness** – when calcium and phosphorus are printed, the ratio should lie between 1:1 and 2:1 (FEDIAF). Foods that print a complete analysis score better than foods that leave values out."
         ]
       },
