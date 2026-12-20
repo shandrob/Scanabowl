@@ -7,7 +7,9 @@ import { useEffect, useRef, useState } from "react";
 import { SearchBox } from "@/components/foods/SearchBox";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { IconChevron, IconGlobe, IconMenu, IconPaw, IconSearch, IconX } from "@/components/ui/Icons";
+import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
 import { LOCALES, LOCALE_COOKIE, LOCALE_NAMES, localePath, stripLocale } from "@/lib/i18n/config";
+import { speciesLabel } from "@/lib/labels";
 import { usePets } from "@/lib/pets/store";
 
 function rememberLanguage(l: string) {
@@ -29,13 +31,15 @@ export function Header() {
   const lang = useLang();
   const pathname = usePathname();
   const rest = stripLocale(pathname);
-  const { active } = usePets();
+  const { pets, active, setActive } = usePets();
   // the mobile menu closes by itself when the page changes: remember *where* it was opened
   const [openAt, setOpenAt] = useState<string | null>(null);
   const open = openAt === pathname;
   const [searchOpen, setSearchOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [petOpen, setPetOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
+  const petRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -53,18 +57,25 @@ export function Header() {
     return () => document.removeEventListener("keydown", onKey);
   }, [searchOpen]);
   useEffect(() => {
-    if (!langOpen) return;
+    if (!langOpen && !petOpen) return;
     const close = (e: MouseEvent) => {
-      if (!langRef.current?.contains(e.target as Node)) setLangOpen(false);
+      const target = e.target as Node;
+      if (langOpen && !langRef.current?.contains(target)) setLangOpen(false);
+      if (petOpen && !petRef.current?.contains(target)) setPetOpen(false);
     };
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && setLangOpen(false);
+    const esc = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLangOpen(false);
+        setPetOpen(false);
+      }
+    };
     document.addEventListener("mousedown", close);
     document.addEventListener("keydown", esc);
     return () => {
       document.removeEventListener("mousedown", close);
       document.removeEventListener("keydown", esc);
     };
-  }, [langOpen]);
+  }, [langOpen, petOpen]);
 
   const isActive = (href: string) => rest === href || rest.startsWith(`${href}/`);
 
@@ -91,34 +102,107 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
             aria-label={t("nav.quickSearch")}
-            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-paper px-3 font-sans text-sm font-medium text-ink-soft shadow-sm transition hover:border-brand-mid hover:text-brand-deep"
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-paper px-2.5 font-sans text-sm font-medium text-ink-soft shadow-sm transition hover:border-brand-mid hover:text-brand-deep sm:px-3"
           >
             <IconSearch className="h-4 w-4 text-brand" />
             <span className="hidden xl:inline">{t("search.button")}</span>
           </button>
-          <Link
-            href={localePath(lang, "/my-pet")}
-            className="hidden items-center gap-2 whitespace-nowrap rounded-full border border-line bg-brand-soft px-3.5 py-1.5 font-sans text-sm font-medium text-brand-deep transition hover:border-brand-mid sm:inline-flex"
-          >
-            <IconPaw className="h-4 w-4 text-brand" />
-            {active ? <span className="max-w-[9ch] truncate">{active.name}</span> : <span>{t("nav.addPet")}</span>}
-          </Link>
+
+          {pets.length > 1 && active ? (
+            <div ref={petRef} className="relative">
+              <button
+                type="button"
+                onClick={() => {
+                  setPetOpen((v) => !v);
+                  setLangOpen(false);
+                }}
+                aria-haspopup="menu"
+                aria-expanded={petOpen}
+                aria-label={t("nav.switchPet")}
+                title={active.name}
+                className="inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-brand-soft px-2.5 font-sans text-sm font-medium text-brand-deep transition hover:border-brand-mid sm:px-3.5"
+              >
+                <IconPaw className="h-4 w-4 shrink-0 text-brand" />
+                <span className="hidden max-w-[9ch] truncate sm:inline">{active.name}</span>
+                <IconChevron className={`h-3.5 w-3.5 shrink-0 transition-transform ${petOpen ? "rotate-180" : ""}`} />
+              </button>
+              {petOpen && (
+                <ul role="menu" className="absolute right-0 mt-2 w-56 divide-y divide-line overflow-hidden rounded-xl border border-line bg-paper py-1 shadow-lift">
+                  {pets.map((p) => {
+                    const isCurrent = p.id === active.id;
+                    return (
+                      <li key={p.id} role="none">
+                        <button
+                          type="button"
+                          role="menuitem"
+                          onClick={() => {
+                            setActive(p.id);
+                            setPetOpen(false);
+                          }}
+                          className={`flex w-full items-center justify-between gap-2 px-4 py-2 text-left font-sans text-sm hover:bg-brand-soft ${
+                            isCurrent ? "bg-brand-soft/50 font-semibold text-brand-deep" : "text-ink"
+                          }`}
+                        >
+                          <span className="min-w-0">
+                            <span className="block truncate">{p.name}</span>
+                            <span className="block text-xs font-normal text-ink-soft">
+                              {speciesLabel(t, p.species)} · {p.weightKg} kg
+                            </span>
+                          </span>
+                          {isCurrent && <span aria-hidden>✓</span>}
+                        </button>
+                      </li>
+                    );
+                  })}
+                  <li role="none">
+                    <Link
+                      role="menuitem"
+                      href={localePath(lang, "/my-pet")}
+                      onClick={() => setPetOpen(false)}
+                      className="flex items-center justify-between bg-cream/60 px-4 py-2 font-sans text-xs font-semibold text-brand hover:bg-brand-soft"
+                    >
+                      <span>{t("personal.editPets")}</span>
+                      <span aria-hidden>→</span>
+                    </Link>
+                  </li>
+                </ul>
+              )}
+            </div>
+          ) : (
+            <Link
+              href={localePath(lang, "/my-pet")}
+              aria-label={active ? t("nav.petNamed", { name: active.name }) : t("nav.addPet")}
+              className={`items-center gap-2 whitespace-nowrap rounded-full border border-line bg-brand-soft px-2.5 py-1.5 font-sans text-sm font-medium text-brand-deep transition hover:border-brand-mid sm:px-3.5 ${
+                active ? "inline-flex h-9" : "hidden sm:inline-flex"
+              }`}
+            >
+              <IconPaw className="h-4 w-4 text-brand" />
+              {active ? (
+                <span className="hidden max-w-[9ch] truncate sm:inline">{active.name}</span>
+              ) : (
+                <span>{t("nav.addPet")}</span>
+              )}
+            </Link>
+          )}
 
           <div ref={langRef} className="relative">
             <button
               type="button"
-              onClick={() => setLangOpen((v) => !v)}
+              onClick={() => {
+                setLangOpen((v) => !v);
+                setPetOpen(false);
+              }}
               aria-haspopup="menu"
               aria-expanded={langOpen}
               aria-label={t("nav.language")}
-              className="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-3 py-1.5 font-sans text-sm font-medium text-ink shadow-sm transition hover:border-brand-mid"
+              className="inline-flex h-9 items-center gap-1 rounded-full border border-line bg-paper px-2.5 font-sans text-sm font-medium text-ink shadow-sm transition hover:border-brand-mid sm:gap-1.5 sm:px-3"
             >
-              <IconGlobe className="h-4 w-4 text-ink-faint" />
+              <IconGlobe className="hidden h-4 w-4 text-ink-faint sm:block" />
               <span className="uppercase">{lang}</span>
               <IconChevron className={`h-3.5 w-3.5 transition-transform ${langOpen ? "rotate-180" : ""}`} />
             </button>
@@ -170,7 +254,12 @@ export function Header() {
                 </Link>
               </li>
             ))}
-            <li className="pt-1">
+            <li className="pt-1 space-y-2">
+              {pets.length > 1 && (
+                <div className="px-1">
+                  <PetSwitchPills pets={pets} activeId={active?.id} onSelect={setActive} />
+                </div>
+              )}
               <Link href={localePath(lang, "/my-pet")} className="flex items-center gap-2 rounded-lg bg-brand px-3.5 py-3 font-sans font-semibold text-white">
                 <IconPaw className="h-4 w-4" />
                 {active ? t("nav.petNamed", { name: active.name }) : t("nav.addPet")}

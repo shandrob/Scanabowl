@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { betterThanCurrent } from "../components/pet/CurrentFoodAdvice";
+import { resolveCalcPet } from "../components/product/OrderCard";
 import type { IndexEntry } from "../lib/data/types";
+import { dailyEnergy } from "../lib/pets/energy";
 import { decodePetProfile, encodePetProfile } from "../lib/pets/share";
 import { personalFit } from "../lib/scoring/personalize";
 import type { PetProfile } from "../lib/scoring/types";
@@ -96,5 +98,32 @@ describe("pet profile: shareable link", () => {
     expect(decoded?.wetGramsPerDay).toBe(85);
     expect(decoded?.preferredType).toBe("dry");
     expect(decodePetProfile("not-valid-base64", "x")).toBeNull();
+  });
+});
+
+describe("order calculator: pet energy parity", () => {
+  it("preserves matched pet body condition, age, and neutering so OrderCard matches PersonalPanel", () => {
+    const dashi = pet({
+      name: "Dashi",
+      species: "cat",
+      weightKg: 3.2,
+      activity: "moderate",
+      bodyCondition: "underweight",
+      neutered: true,
+    });
+    const synced = dailyEnergy(resolveCalcPet(dashi, "cat", 3.2, "moderate"));
+    const direct = dailyEnergy(dashi);
+    expect(synced.kcal).toBe(direct.kcal);
+    expect(synced.kcal).toBe(196);
+
+    // interactive weight/activity override preserves bodyCondition without resetting to ideal
+    const heavier = dailyEnergy(resolveCalcPet(dashi, "cat", 4, "high"));
+    expect(heavier.kcal).toBeGreaterThan(synced.kcal);
+
+    // mismatched species or no profile falls back to standard ideal adult calculation
+    const dogProfile = pet({ name: "Rex", species: "dog", weightKg: 20, bodyCondition: "underweight" });
+    const fallback = dailyEnergy(resolveCalcPet(dogProfile, "cat", 3.2, "moderate"));
+    expect(fallback.kcal).toBe(163);
+    expect(dailyEnergy(resolveCalcPet(null, "cat", 3.2, "moderate")).kcal).toBe(163);
   });
 });

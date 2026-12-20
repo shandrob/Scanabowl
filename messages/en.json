@@ -27,7 +27,8 @@
     "close": "Close menu",
     "skip": "Skip to content",
     "labelDecoder": "Label decoder",
-    "quickSearch": "Quick search"
+    "quickSearch": "Quick search",
+    "switchPet": "Switch pet"
   },
   "common": {
     "dog": "Dog",
@@ -431,6 +432,7 @@
     "avgCatBasis": "Estimate for an average adult cat (4 kg, ~{kcal} kcal/day)",
     "wrongSpecies": "This is food for {food}, while {name} is one of the {pet}.",
     "switchPet": "Switch or add a pet",
+    "editPets": "Manage pets",
     "title": "For {name}",
     "allergyBad": "This food is not suitable for {name}.",
     "allergyDefinite": "It contains: {list}.",

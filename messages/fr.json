@@ -27,7 +27,8 @@
     "close": "Fermer le menu",
     "skip": "Aller au contenu",
     "labelDecoder": "Décodeur d’étiquettes",
-    "quickSearch": "Recherche rapide"
+    "quickSearch": "Recherche rapide",
+    "switchPet": "Changer d’animal"
   },
   "common": {
     "dog": "Chien",
@@ -431,6 +432,7 @@
     "avgCatBasis": "Estimation pour un chat adulte moyen (4 kg, ~{kcal} kcal/jour)",
     "wrongSpecies": "Il s’agit d’un aliment pour {food}, alors que {name} fait partie des {pet}.",
     "switchPet": "Changer ou ajouter un animal",
+    "editPets": "Gérer les profils",
     "title": "Pour {name}",
     "allergyBad": "Cet aliment ne convient pas à {name}.",
     "allergyDefinite": "Il contient : {list}.",

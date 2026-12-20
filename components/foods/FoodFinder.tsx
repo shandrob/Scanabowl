@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { CompareToggle } from "@/components/compare/CompareToggle";
+import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
 import { IconAlert, IconPaw } from "@/components/ui/Icons";
 import { SearchBox } from "./SearchBox";
 import { ProductCard } from "./ProductCard";
@@ -50,7 +51,7 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
   const t = useT();
   const lang = useLang();
   const params = useSearchParams();
-  const { active } = usePets();
+  const { pets, active, setActive } = usePets();
   const searchText = useSearchText();
 
   const [speciesChoice, setSpeciesChoice] = useState<Species>((params.get("species") as Species) === "cat" ? "cat" : "dog");
@@ -397,6 +398,19 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
               {ignorePet ? t("finder.usePet", { name: active.name }) : t("finder.ignorePet")}
             </button>
           </span>
+          {pets.length > 1 && (
+            <div className="w-full border-t border-brand/15 pt-2">
+              <PetSwitchPills
+                pets={pets}
+                activeId={active.id}
+                onSelect={(id) => {
+                  setActive(id);
+                  const picked = pets.find((p) => p.id === id);
+                  if (picked && picked.species !== species) setSpecies(picked.species);
+                }}
+              />
+            </div>
+          )}
         </div>
       )}
       {!active && (

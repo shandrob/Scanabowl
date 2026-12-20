@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
-import { IconExternal } from "@/components/ui/Icons";
+import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
+import { IconExternal, IconPaw } from "@/components/ui/Icons";
 import { localePath } from "@/lib/i18n/config";
 import { trackShopClick } from "@/lib/analytics";
 import { dailyEnergy, gramsPerDay, packGrams } from "@/lib/pets/energy";
@@ -31,20 +32,26 @@ function buildCalcPet(species: Species, weightKg: number, activity: Activity): P
 }
 
 /**
- * Reference price card + interactive daily portion, cost, 7-day transition & multi-shop price comparison card.
+ * Resolves the pet profile passed to `dailyEnergy` inside OrderCard so active profile
+ * attributes (body condition, age/life stage, neutering, size) stay in sync with PersonalPanel.
  */
-export function OrderCard({
-  ean = "",
-  name = "",
-  brand = "",
-  pack,
-  price,
-  bolUrl,
-  zooplusUrl,
-  species = "dog",
-  foodType = "dry",
-  kcalPer100g = null,
-}: {
+export function resolveCalcPet(
+  matchedPet: PetProfile | null,
+  species: Species,
+  weightKg: number,
+  activity: Activity,
+): PetProfile {
+  if (matchedPet && matchedPet.species === species) {
+    return {
+      ...matchedPet,
+      weightKg,
+      activity,
+    };
+  }
+  return buildCalcPet(species, weightKg, activity);
+}
+
+interface OrderCardProps {
   ean?: string;
   name?: string;
   brand?: string;
@@ -55,11 +62,52 @@ export function OrderCard({
   species?: Species;
   foodType?: FoodType;
   kcalPer100g?: number | null;
+}
+
+/**
+ * Reference price card + interactive daily portion, cost, 7-day transition & multi-shop price comparison card.
+ */
+export function OrderCard(props: OrderCardProps) {
+  const species = props.species ?? "dog";
+  const { pets, active, setActive } = usePets();
+  const matchedPet = active && active.species === species ? active : null;
+  const sameSpeciesPets = pets.filter((p) => p.species === species);
+  const resetKey = matchedPet
+    ? `${matchedPet.id}:${matchedPet.weightKg}:${matchedPet.activity}:${matchedPet.bodyCondition}:${matchedPet.ageYears}:${matchedPet.birthDate ?? ""}:${matchedPet.neutered}:${matchedPet.wetGramsPerDay ?? 0}`
+    : `guest:${species}`;
+
+  return (
+    <OrderCardBody
+      key={resetKey}
+      {...props}
+      matchedPet={matchedPet}
+      sameSpeciesPets={sameSpeciesPets}
+      onSelectPet={setActive}
+    />
+  );
+}
+
+function OrderCardBody({
+  ean = "",
+  name = "",
+  brand = "",
+  pack,
+  price,
+  bolUrl,
+  zooplusUrl,
+  species = "dog",
+  foodType = "dry",
+  kcalPer100g = null,
+  matchedPet,
+  sameSpeciesPets,
+  onSelectPet,
+}: OrderCardProps & {
+  matchedPet: PetProfile | null;
+  sameSpeciesPets: PetProfile[];
+  onSelectPet: (id: string) => void;
 }) {
   const t = useT();
   const lang = useLang();
-  const { active } = usePets();
-  const matchedPet = active && active.species === species ? active : null;
 
   const defaultWeight = matchedPet ? matchedPet.weightKg : species === "dog" ? 15 : 4;
   const [weightInput, setWeightInput] = useState<string>(String(defaultWeight));
@@ -86,7 +134,7 @@ export function OrderCard({
       ? (effectivePrice / (gramsInPack / 1000)).toFixed(2)
       : null;
 
-  const energy = dailyEnergy(buildCalcPet(species, weightKg, activity));
+  const energy = dailyEnergy(resolveCalcPet(matchedPet, species, weightKg, activity));
   const typicalWetKcalPer100g = species === "cat" ? 85 : 95;
   const typicalDryKcalPer100g = species === "cat" ? 385 : 365;
 
@@ -148,10 +196,25 @@ export function OrderCard({
 
       {dailyGrams !== null && (
         <div>
-          <h3 id={price && price > 0 ? undefined : "order-h"} className="font-display text-lg font-semibold text-brand-deep">
-            {t("order.calcTitle")}
-          </h3>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 id={price && price > 0 ? undefined : "order-h"} className="font-display text-lg font-semibold text-brand-deep">
+              {t("order.calcTitle")}
+            </h3>
+            {matchedPet && sameSpeciesPets.length <= 1 && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-brand-soft px-2.5 py-0.5 font-sans text-xs font-medium text-brand-deep">
+                <IconPaw className="h-3 w-3 text-brand" />
+                {matchedPet.name}
+              </span>
+            )}
+          </div>
           <p className="mt-0.5 font-sans text-xs text-ink-soft">{t("order.calcSubtitle")}</p>
+
+          <PetSwitchPills
+            pets={sameSpeciesPets}
+            activeId={matchedPet?.id}
+            onSelect={onSelectPet}
+            className="mt-2.5"
+          />
 
           {/* Weight & Activity Controls */}
           <div className="mt-3.5 space-y-3 rounded-xl border border-line bg-cream/70 p-3.5">

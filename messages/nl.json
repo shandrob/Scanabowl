@@ -27,7 +27,8 @@
     "close": "Menu sluiten",
     "skip": "Ga naar de inhoud",
     "labelDecoder": "Etiket ontcijferen",
-    "quickSearch": "Snel zoeken"
+    "quickSearch": "Snel zoeken",
+    "switchPet": "Wissel van huisdier"
   },
   "common": {
     "dog": "Hond",
@@ -431,6 +432,7 @@
     "avgCatBasis": "Richtwaarde voor een gemiddelde volwassen kat (4 kg, ~{kcal} kcal/dag)",
     "wrongSpecies": "Dit is voer voor {food}, terwijl {name} bij de {pet} hoort.",
     "switchPet": "Wissel of voeg een huisdier toe",
+    "editPets": "Profielen beheren",
     "title": "Voor {name}",
     "allergyBad": "Dit voer is niet geschikt voor {name}.",
     "allergyDefinite": "Het bevat: {list}.",

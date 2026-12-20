@@ -27,7 +27,8 @@
     "close": "Menü schließen",
     "skip": "Zum Inhalt springen",
     "labelDecoder": "Etikett-Decoder",
-    "quickSearch": "Schnellsuche"
+    "quickSearch": "Schnellsuche",
+    "switchPet": "Tier wechseln"
   },
   "common": {
     "dog": "Hund",
@@ -431,6 +432,7 @@
     "avgCatBasis": "Richtwert für eine durchschnittliche erwachsene Katze (4 kg, ~{kcal} kcal/Tag)",
     "wrongSpecies": "Dies ist Futter für {food}, {name} gehört jedoch zu den {pet}.",
     "switchPet": "Tier wechseln oder hinzufügen",
+    "editPets": "Profile verwalten",
     "title": "Für {name}",
     "allergyBad": "Dieses Futter ist für {name} nicht geeignet.",
     "allergyDefinite": "Es enthält: {list}.",

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { GRADE_STYLE, gradeOf } from "@/components/ui/grade";
+import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
 import { IconAlert, IconCheck, IconPaw, IconX } from "@/components/ui/Icons";
 import { ScoreRing } from "@/components/ui/ScoreRing";
 import { loadIndex } from "@/lib/data/client";
@@ -19,7 +20,7 @@ import type { Species } from "@/lib/scoring/types";
 export function PersonalPanel({ entry, species, ingredientsText, price }: { entry: IndexEntry; species: Species; ingredientsText: string; price?: number }) {
   const t = useT();
   const lang = useLang();
-  const { active } = usePets();
+  const { pets, active, setActive } = usePets();
   // the food this pet eats now (from the profile), to say "12 points higher than what Bella eats now"
   const currentId = active && active.species === species && active.currentFoodId !== entry.i ? active.currentFoodId : undefined;
   const [current, setCurrent] = useState<IndexEntry | null>(null);
@@ -79,9 +80,12 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
   if (active.species !== species) {
     return (
       <section className="rounded-2xl border border-line bg-paper p-5 text-sm text-ink-soft">
-        <IconPaw className="mr-2 inline h-4 w-4 text-brand" />
-        {t("personal.wrongSpecies", { name: active.name, food: speciesLabel(t, species, true), pet: speciesLabel(t, active.species, true) })}{" "}
-        <Link href={localePath(lang, "/my-pet")} className="font-sans font-semibold text-brand hover:underline">{t("personal.switchPet")}</Link>
+        <div>
+          <IconPaw className="mr-2 inline h-4 w-4 text-brand" />
+          {t("personal.wrongSpecies", { name: active.name, food: speciesLabel(t, species, true), pet: speciesLabel(t, active.species, true) })}{" "}
+          <Link href={localePath(lang, "/my-pet")} className="font-sans font-semibold text-brand hover:underline">{t("personal.switchPet")}</Link>
+        </div>
+        <PetSwitchPills pets={pets} activeId={active.id} onSelect={setActive} className="mt-3" />
       </section>
     );
   }
@@ -107,6 +111,7 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
         <IconPaw className="h-5 w-5 text-brand" />
         <h2 id="personal-h" className="font-display text-xl font-semibold tracking-tight text-ink">{t("personal.title", { name: active.name })}</h2>
       </div>
+      <PetSwitchPills pets={pets} activeId={active.id} onSelect={setActive} showManageLink className="mt-3" />
 
       {/* allergies */}
       {allergy.excluded ? (
