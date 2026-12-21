@@ -861,7 +861,9 @@
           "**Vercel** host de website en verwerkt technische gegevens zoals IP-adressen in serverlogs. Vercel Web Analytics telt bezoeken zonder cookies (zie hierboven).",
           "**Resend** bezorgt de e-mails die uit onze formulieren komen.",
           "**zooplus en Awin** – als je op een link naar zooplus klikt, kunnen zooplus en het affiliatenetwerk Awin eigen cookies plaatsen onder hun eigen privacybeleid.",
-        "**bol.com** – als je op een affiliate-link klikt, kunnen bol.com en zijn partnerplatform eigen cookies plaatsen onder hun eigen privacybeleid."
+          "**Brekz (Awin / TradeTracker)** – als je op een link naar Brekz klikt, kunnen Brekz en het bijbehorende affiliatenetwerk (zoals Awin of TradeTracker) eigen cookies plaatsen onder hun eigen privacybeleid.",
+          "**bol.com** – als je op een affiliate-link klikt, kunnen bol.com en zijn partnerplatform eigen cookies plaatsen onder hun eigen privacybeleid.",
+          "**Amazon** – als je op een link naar Amazon (zoals Amazon.nl, Amazon.de of Amazon.fr) klikt, kan Amazon eigen cookies plaatsen onder zijn eigen privacybeleid."
         ]
       },
       {

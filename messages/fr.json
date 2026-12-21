@@ -861,7 +861,9 @@
           "**Vercel** héberge le site et traite des données techniques comme les adresses IP dans les journaux du serveur. Vercel Web Analytics compte les visites sans cookies (voir ci-dessus).",
           "**Resend** achemine les e-mails générés par nos formulaires.",
           "**zooplus et Awin** – lorsque vous cliquez sur un lien vers zooplus, zooplus et le réseau d’affiliation Awin peuvent déposer leurs propres cookies selon leur propre politique de confidentialité.",
-        "**bol.com** – lorsque vous cliquez sur un lien d’affiliation, bol.com et sa plateforme partenaire peuvent déposer leurs propres cookies selon leur propre politique de confidentialité."
+          "**Brekz (Awin / TradeTracker)** – lorsque vous cliquez sur un lien vers Brekz, Brekz et le réseau d’affiliation concerné (comme Awin ou TradeTracker) peuvent déposer leurs propres cookies selon leur propre politique de confidentialité.",
+          "**bol.com** – lorsque vous cliquez sur un lien d’affiliation, bol.com et sa plateforme partenaire peuvent déposer leurs propres cookies selon leur propre politique de confidentialité.",
+          "**Amazon** – lorsque vous cliquez sur un lien vers Amazon (comme Amazon.nl, Amazon.de ou Amazon.fr), Amazon peut déposer ses propres cookies selon sa propre politique de confidentialité."
         ]
       },
       {
