@@ -102,8 +102,14 @@ export function gramsPerDay(kcalPerDay: number, kcalPer100g: number): number {
   return Math.round((kcalPerDay / kcalPer100g) * 100);
 }
 
-/** "12x85 g" -> 1020, "1.5 kg" -> 1500, "70 g" -> 70. */
+/** "12x85 g" -> 1020, "1.5 kg" -> 1500, "70 g" -> 70, "10+2 kg" (bonus bag) -> 12000. */
 export function packGrams(pack: string): number | null {
+  // "Senior 7+ 12 kg" is an age, not a bonus bag: the plus must have the same spacing on both sides
+  const bonus = pack.toLowerCase().match(/(?<![\d.,])(\d+(?:[.,]\d+)?)(\s*)\+\2(\d+(?:[.,]\d+)?)\s*(kg|g)\b/);
+  if (bonus) {
+    const [a, b] = [bonus[1], bonus[3]].map((x) => Number.parseFloat(x.replace(",", ".")));
+    if (a > b) return Math.round((a + b) * (bonus[4] === "kg" ? 1000 : 1));
+  }
   const m = pack.toLowerCase().match(/(?:(\d+)\s*x\s*)?(\d+(?:[.,]\d+)?)\s*(kg|g)\b/);
   if (!m) return null;
   const n = Number.parseFloat(m[2].replace(",", "."));

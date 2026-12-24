@@ -23,6 +23,11 @@ describe("scheduled blog publishing", () => {
     expect(getPost("nl", "2026-01-12-kat-uitdroging-winter", day("2030-01-01"))?.title).toMatch(/uitdroogt/i);
   });
 
+  it("names no languages for a post that is not out yet", () => {
+    expect(postLanguages("2026-09-28-natvoer-kat-water", day("2026-09-20"))).toEqual([]);
+    expect(postLanguages("2026-09-28-natvoer-kat-water", day("2026-10-01"))).toContain("nl");
+  });
+
   it("never lists the template folder", () => {
     expect(listPosts("nl", day("2030-01-01")).some((p) => p.slug.startsWith("_"))).toBe(false);
   });

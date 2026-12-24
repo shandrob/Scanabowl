@@ -282,8 +282,8 @@ export function PetManager() {
             </div>
             <div>
               <label htmlFor="pet-weight" className={labelCls}>{t("pet.weight")}</label>
-              <input id="pet-weight" type="number" inputMode="decimal" min={0.5} max={100} step={0.1} className={inputCls} value={draft.weightKg || ""} onChange={(e) => set("weightKg", Number(e.target.value))} aria-invalid={errors.weight} />
-              {errors.weight && <p id="name-err" className="mt-1 text-sm text-danger">{t("pet.weightInvalid")}</p>}
+              <input id="pet-weight" type="number" inputMode="decimal" min={0.5} max={100} step={0.1} className={inputCls} value={draft.weightKg || ""} onChange={(e) => set("weightKg", Number(e.target.value))} aria-invalid={errors.weight} aria-describedby={errors.weight ? "weight-err" : undefined} />
+              {errors.weight && <p id="weight-err" className="mt-1 text-sm text-danger">{t("pet.weightInvalid")}</p>}
             </div>
           </div>
           {draft.species === "dog" && (

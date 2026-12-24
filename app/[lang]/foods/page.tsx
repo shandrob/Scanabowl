@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { FoodFinder } from "@/components/foods/FoodFinder";
-import { POPULAR_FOODS, popularBrands } from "@/lib/data/popular";
+import { popularBrands, popularFoods } from "@/lib/data/popular";
 import type { Meta } from "@/lib/data/types";
 import metaJson from "@/data/generated/meta.json";
 import { alternateLanguages, isLocale, localePath } from "@/lib/i18n/config";
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 export default async function FoodsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
-  const [dict, popBrands] = await Promise.all([getDictionary(lang), popularBrands(18)]);
+  const [dict, popBrands, popFoods] = await Promise.all([getDictionary(lang), popularBrands(18), popularFoods()]);
   const t = createT(dict);
   const meta = metaJson as Meta;
   return (
@@ -55,7 +55,7 @@ export default async function FoodsPage({ params }: { params: Promise<{ lang: st
           <div>
             <h3 className="mb-3 font-sans text-xs font-semibold text-ink-soft">{t("home.popularFoodsHeading")}</h3>
             <ul className="flex flex-wrap gap-2">
-              {POPULAR_FOODS.map((item) => {
+              {popFoods.map((item) => {
                 const dotColor =
                   item.score >= 75
                     ? "bg-grade-a"

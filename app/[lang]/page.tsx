@@ -9,13 +9,14 @@ import { IconArrow, IconBarcode, IconCheck, IconPaw, IconSearch, IconShield } fr
 import { listPosts } from "@/lib/blog";
 import { ALLERGEN_SLUGS } from "@/lib/data/allergens";
 import { detailToIndex } from "@/lib/data/index-entry";
-import { HERO_EXAMPLES, POPULAR_FOODS, popularBrands } from "@/lib/data/popular";
+import { HERO_EXAMPLES, popularBrands, popularFoods } from "@/lib/data/popular";
 import { productCounts, topProducts } from "@/lib/data/products";
 import { GUIDE_TEXT } from "@/lib/guides/content";
 import { GUIDES } from "@/lib/guides/defs";
 import { LOCALE_TAGS, alternateLanguages, isLocale, localePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createRaw, createT } from "@/lib/i18n/t";
+import { allergenInText } from "@/lib/labels";
 import { Rich } from "@/components/ui/Rich";
 import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
@@ -57,11 +58,12 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const dict = await getDictionary(lang);
   const t = createT(dict);
   const raw = createRaw(dict);
-  const [counts, dogs, cats, popBrands] = await Promise.all([
+  const [counts, dogs, cats, popBrands, popFoods] = await Promise.all([
     productCounts(),
     topProducts("dog", 3),
     topProducts("cat", 3),
     popularBrands(18),
+    popularFoods(),
   ]);
   const posts = listPosts(lang).slice(0, 3);
   const faq = raw<Array<{ q: string; a: string }>>("home.faq");
@@ -184,7 +186,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 </div>
               </div>
 
-              <div className="mt-5 grid grid-cols-2 gap-3">
+              <dl className="mt-5 grid grid-cols-2 gap-3">
                 <div className="rounded-xl border border-line bg-cream p-4">
                   <dt className="font-sans text-xs font-medium text-ink-soft">{t("home.statFoods")}</dt>
                   <dd className="mt-1 font-sans text-2xl font-bold tabular-nums text-brand-deep">
@@ -197,7 +199,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                     {counts.brands}
                   </dd>
                 </div>
-              </div>
+              </dl>
 
               <ul className="mt-5 space-y-2.5 font-sans text-sm text-ink-soft">
                 <li className="flex items-start gap-2.5">
@@ -389,7 +391,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                   prefetch={false}
                   className="inline-flex items-center gap-1.5 rounded-full border border-[#E2DDD5] bg-cream px-3.5 py-2 font-sans text-sm font-medium text-ink transition hover:border-brand-mid hover:bg-brand-soft hover:text-brand-deep"
                 >
-                  <span>{t("finder.without")} {t(`allergen.${slug}`).toLowerCase()}</span>
+                  <span>{t("finder.without")} {allergenInText(t, slug, lang)}</span>
                 </Link>
               </li>
             ))}
@@ -497,7 +499,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 {t("home.popularFoodsHeading")}
               </h3>
               <ul className="flex flex-wrap gap-2">
-                {POPULAR_FOODS.map((item) => (
+                {popFoods.map((item) => (
                   <li key={item.slug}>
                     <Link
                       href={localePath(lang, `/foods/${item.slug}`)}

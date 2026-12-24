@@ -3,6 +3,7 @@ import { GradeBadge, GRADE_STYLE, gradeOf } from "@/components/ui/grade";
 import { ProductImage } from "@/components/ui/ProductImage";
 import { ScoreRing } from "@/components/ui/ScoreRing";
 import type { IndexEntry } from "@/lib/data/types";
+import { formatAmount } from "@/lib/format";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import type { TFunction } from "@/lib/i18n/t";
 import { foodTypeLabel, gradeLabel, scoreAria, stageLabel } from "@/lib/labels";
@@ -29,7 +30,7 @@ export function ProductCard({
   const showPersonal = personalScore !== undefined && personalScore !== null && entry.sc !== null && personalScore !== entry.sc;
   const grams = entry.pk ? packGrams(entry.pk) : null;
   const perKgNum = entry.pc && grams && grams > 0 ? entry.pc / (grams / 1000) : null;
-  const perKg = perKgNum !== null ? perKgNum.toFixed(2) : null;
+  const perKg = perKgNum !== null ? formatAmount(perKgNum, lang) : null;
   const isBestValue = entry.sc !== null && entry.sc >= 75 && perKgNum !== null && perKgNum <= (entry.t === "wet" ? 6.5 : 5.5);
 
   return (
@@ -56,7 +57,7 @@ export function ProductCard({
           {perKg ? (
             <span className="rounded-md bg-stone px-2 py-0.5 font-mono text-[0.72rem] font-semibold tabular-nums text-ink-soft">{t("order.perKg", { price: perKg })}</span>
           ) : entry.pc ? (
-            <span className="rounded-md bg-stone px-2 py-0.5 font-mono text-[0.72rem] font-semibold tabular-nums text-ink-soft">€{entry.pc.toFixed(2)}</span>
+            <span className="rounded-md bg-stone px-2 py-0.5 font-mono text-[0.72rem] font-semibold tabular-nums text-ink-soft">€{formatAmount(entry.pc, lang)}</span>
           ) : null}
         </div>
       </div>

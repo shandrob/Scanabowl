@@ -74,6 +74,7 @@ export function CompareTool() {
     let alive = true;
     loadIndex(species)
       .then((data) => alive && setLoaded({ species, data }))
+      .then(() => alive && setFailed(false))
       .catch(() => alive && setFailed(true));
     return () => {
       alive = false;

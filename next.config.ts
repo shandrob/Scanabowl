@@ -9,6 +9,7 @@ const csp = [
   "connect-src 'self' https://vitals.vercel-insights.com https://va.vercel-scripts.com",
   "object-src 'none'",
   "base-uri 'self'",
+  "form-action 'self'",
   "frame-ancestors 'self'",
 ].join("; ");
 

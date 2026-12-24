@@ -39,7 +39,7 @@ export function useSubmit(kind: "product" | "brand" | "report" | "contact") {
       const res = await fetch("/api/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...payload, kind, lang, ts: loadedAt }),
+        body: JSON.stringify({ ...payload, kind, lang, ts: loadedAt, elapsed: Date.now() - loadedAt }),
       });
       const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string; fields?: Array<{ field: string; code: string }> };
       if (data.ok) {

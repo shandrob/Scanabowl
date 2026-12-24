@@ -1,4 +1,4 @@
-import { bolAffiliateUrl } from "./bol";
+import { bolAffiliateUrl, isBolUrl } from "./bol";
 import type { Locale } from "./i18n/config";
 import { SITE } from "./site";
 import { zooplusLink, zooplusSearchQuery } from "./zooplus";
@@ -80,12 +80,12 @@ export function shopLinks(p: ShopTarget, lang: Locale, clickRef: string): ShopLi
     },
   ];
 
-  if (lang === "nl" || lang === "en" || p.bolUrl) {
+  if (lang === "nl" || lang === "en" || isBolUrl(p.bolUrl)) {
     links.push({
       id: "bol",
       label: "bol.com",
       url: bolAffiliateUrl({ ean: p.ean, name: p.name, bolUrl: p.bolUrl }, clickRef),
-      exact: Boolean(p.bolUrl),
+      exact: isBolUrl(p.bolUrl),
     });
   }
 

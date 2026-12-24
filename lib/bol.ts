@@ -16,8 +16,13 @@ export interface BolTarget {
   bolUrl?: string;
 }
 
+/** Is this really a page on bol.com? Anything else is ignored and replaced by a search. */
+export function isBolUrl(url: string | undefined): url is string {
+  return !!url && /^https:\/\/(www\.)?bol\.com\//i.test(url);
+}
+
 export function bolTargetUrl(p: BolTarget): string {
-  if (p.bolUrl && /^https:\/\/(www\.)?bol\.com\//i.test(p.bolUrl)) return p.bolUrl;
+  if (isBolUrl(p.bolUrl)) return p.bolUrl;
   const query = p.ean || p.name;
   return `https://www.bol.com/nl/nl/s/?searchtext=${encodeURIComponent(query)}`;
 }

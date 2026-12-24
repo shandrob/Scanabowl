@@ -53,7 +53,7 @@ export function negotiate(header: string | null | undefined): Locale {
       const q = params.find((p) => p.trim().startsWith("q="));
       return { tag: tag.toLowerCase(), q: q ? Number.parseFloat(q.trim().slice(2)) : 1 };
     })
-    .filter((x) => x.tag && Number.isFinite(x.q))
+    .filter((x) => x.tag && x.q > 0) // q=0 means "not this language"
     .sort((a, b) => b.q - a.q);
   for (const { tag } of ranked) {
     const base = tag.split("-")[0];

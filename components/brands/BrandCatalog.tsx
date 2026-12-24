@@ -14,6 +14,9 @@ import { matchesQuery, queryTerms, searchHaystack } from "@/lib/search";
 
 type BrandSort = "score" | "value" | "price" | "name";
 
+/** Cards shown at first and added per click: "without dairy" has 2800+ foods, which made one page 8 MB of HTML. */
+const PAGE = 60;
+
 function pricePerKg(e: IndexEntry): number {
   if (!e.pc || e.pc <= 0) return 99999;
   const g = e.pk ? packGrams(e.pk) : null;
@@ -101,6 +104,11 @@ export function BrandCatalog({
       return (b.entry.sc ?? -1) - (a.entry.sc ?? -1) || a.entry.n.localeCompare(b.entry.n);
     });
   }, [allItems, speciesFilter, typeFilter, categoryFilter, stageFilter, grainFreeOnly, q, sort]);
+
+  // "show more" resets by itself whenever a filter changes
+  const signature = [speciesFilter, typeFilter, categoryFilter, stageFilter, grainFreeOnly, q, sort].join("|");
+  const [more, setMore] = useState({ signature, shown: PAGE });
+  const shown = more.signature === signature ? more.shown : PAGE;
 
   const activeFilters =
     speciesFilter !== "all" || typeFilter !== "all" || categoryFilter !== "all" || stageFilter !== "all" || grainFreeOnly || q.trim().length > 0;
@@ -279,24 +287,37 @@ export function BrandCatalog({
           <p className="mt-1 font-sans text-sm text-ink-soft">{t("finder.emptyText")}</p>
         </div>
       ) : (
-        <ul className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-          {filtered.map(({ entry, species }) => {
-            const pet = active && active.species === species ? active : null;
-            const fit = pet ? personalFit(entry, pet) : null;
-            return (
-              <li key={entry.i}>
-                <ProductCard
-                  entry={entry}
-                  species={species}
-                  lang={lang}
-                  t={t}
-                  personalScore={fit?.score}
-                  petName={pet?.name}
-                />
-              </li>
-            );
-          })}
-        </ul>
+        <>
+          <ul className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {filtered.slice(0, shown).map(({ entry, species }) => {
+              const pet = active && active.species === species ? active : null;
+              const fit = pet ? personalFit(entry, pet) : null;
+              return (
+                <li key={entry.i}>
+                  <ProductCard
+                    entry={entry}
+                    species={species}
+                    lang={lang}
+                    t={t}
+                    personalScore={fit?.score}
+                    petName={pet?.name}
+                  />
+                </li>
+              );
+            })}
+          </ul>
+          {shown < filtered.length && (
+            <div className="mt-8 text-center">
+              <button
+                type="button"
+                onClick={() => setMore({ signature, shown: shown + PAGE })}
+                className="rounded-full border border-line bg-paper px-7 py-3 font-sans text-sm font-semibold text-ink hover:border-brand"
+              >
+                {t("common.showMore", { count: Math.min(PAGE, filtered.length - shown) })}
+              </button>
+            </div>
+          )}
+        </>
       )}
     </section>
   );

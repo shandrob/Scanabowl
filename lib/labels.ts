@@ -1,3 +1,4 @@
+import type { Locale } from "./i18n/config";
 import type { TFunction } from "./i18n/t";
 import type { Category, FoodType, Grade, LifeStage, Species } from "./scoring/types";
 
@@ -21,6 +22,12 @@ export function gradeLabel(t: TFunction, grade: Grade): string {
 
 export function speciesLabel(t: TFunction, sp: Species, plural = false): string {
   return t(`common.${sp}${plural ? "s" : ""}`);
+}
+
+/** Allergen name in the middle of a sentence: "zonder kip", but "ohne Huhn" (German nouns keep their capital). */
+export function allergenInText(t: TFunction, id: string, lang: Locale): string {
+  const name = t(`allergen.${id}`);
+  return lang === "de" ? name : name.toLowerCase();
 }
 
 export function scoreAria(t: TFunction, score: number | null, grade: Grade | null): string {

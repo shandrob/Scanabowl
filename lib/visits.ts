@@ -58,6 +58,7 @@ export async function redis(commands: (string | number)[][]): Promise<unknown[] 
       headers: { Authorization: `Bearer ${cfg.token}`, "Content-Type": "application/json" },
       body: JSON.stringify(commands),
       cache: "no-store",
+      signal: AbortSignal.timeout(3_000),
     });
     if (!res.ok) return null;
     const out = (await res.json()) as { result?: unknown }[];

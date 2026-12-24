@@ -57,12 +57,17 @@ export async function POST(req: Request) {
   } catch {
     return NextResponse.json({ ok: false, error: "invalid" }, { status: 400 });
   }
+  if (typeof body !== "object" || body === null || Array.isArray(body)) {
+    return NextResponse.json({ ok: false, error: "invalid" }, { status: 400 });
+  }
   const b = body as Record<string, unknown>;
 
-  // bots fill the hidden field or submit within a second of loading the page (or omit ts)
+  // bots fill the hidden field or submit within a second of loading the page (or omit the time)
   if (typeof b.website === "string" && b.website.trim() !== "") return NextResponse.json({ ok: true });
-  const loaded = Number(b.ts);
-  if (!Number.isFinite(loaded) || Date.now() - loaded < 2500) {
+  // `elapsed` is measured on the visitor's own clock; `ts` (pages loaded before this field existed) is compared with
+  // ours, which wrongly rejects a visitor whose clock runs ahead
+  const elapsed = typeof b.elapsed === "number" ? b.elapsed : Date.now() - Number(b.ts);
+  if (!Number.isFinite(elapsed) || elapsed < 2500) {
     return NextResponse.json({ ok: false, error: "too_fast" }, { status: 429 });
   }
 
@@ -86,6 +91,7 @@ export async function POST(req: Request) {
   const sendViaResend = async (recipient: string) =>
     fetch("https://api.resend.com/emails", {
       method: "POST",
+      signal: AbortSignal.timeout(15_000),
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from,

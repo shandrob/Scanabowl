@@ -125,9 +125,9 @@ export function getPost(lang: Locale, slug: string, now = new Date()): Post | nu
   return { ...b.meta, html };
 }
 
-/** Which languages a (published) post exists in - for hreflang and the language switcher. */
-export function postLanguages(slug: string): Locale[] {
-  return LOCALES.filter((l) => fs.existsSync(path.join(DIR, slug, `${l}.md`)));
+/** Which languages a post is published in (no drafts, no future dates) - for hreflang and the language switcher. */
+export function postLanguages(slug: string, now = new Date()): Locale[] {
+  return LOCALES.filter((l) => build(slug, l, now)?.meta.translated);
 }
 
 export function publishedSlugs(now = new Date()): string[] {

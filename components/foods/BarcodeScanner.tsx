@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useT } from "@/components/i18n/DictionaryProvider";
 import { IconX } from "@/components/ui/Icons";
 
@@ -8,10 +8,22 @@ type ImageSource = HTMLVideoElement | ImageBitmap | HTMLImageElement;
 type Detector = { detect: (v: ImageSource) => Promise<Array<{ rawValue: string }>> };
 const FORMATS = ["ean_13", "ean_8", "upc_a", "upc_e"];
 
+/**
+ * The fallback decoder loads its WebAssembly file from a public CDN by default, which our Content-Security-Policy
+ * blocks. scripts/build-data.ts copies that file to public/data, so it comes from our own site instead.
+ * (The version in the address makes sure a visitor never keeps an old decoder after an update.)
+ */
+const wasmLocation = (version: string) => (file: string, prefix: string) => (file.endsWith(".wasm") ? `/data/${file}?v=${version}` : prefix + file);
+let wasmReady = false;
+
 async function createDetector(): Promise<Detector> {
   const native = (globalThis as unknown as { BarcodeDetector?: new (o: { formats: string[] }) => Detector }).BarcodeDetector;
   if (native) return new native({ formats: FORMATS });
   const mod = await import("barcode-detector/ponyfill");
+  if (!wasmReady) {
+    mod.prepareZXingModule({ overrides: { locateFile: wasmLocation(mod.ZXING_WASM_VERSION) } });
+    wasmReady = true;
+  }
   return new mod.BarcodeDetector({ formats: FORMATS as never }) as unknown as Detector;
 }
 
@@ -27,11 +39,15 @@ export function BarcodeScanner({ onDetect, onClose }: { onDetect: (code: string)
   const [status, setStatus] = useState<"starting" | "scanning" | "denied" | "unsupported">("starting");
   const [photoMsg, setPhotoMsg] = useState<string | null>(null);
   const doneRef = useRef(false);
+  // the parent passes new functions on every render; the camera must not restart because of that
+  const detected = useEffectEvent((code: string) => onDetect(code));
+  const close = useEffectEvent(() => onClose());
 
   useEffect(() => {
     let stopped = false;
     let timer: number | undefined;
     let stream: MediaStream | null = null;
+    const stopCamera = () => stream?.getTracks().forEach((tr) => tr.stop());
 
     (async () => {
       try {
@@ -40,13 +56,17 @@ export function BarcodeScanner({ onDetect, onClose }: { onDetect: (code: string)
           return;
         }
         const detector = await createDetector();
+        if (stopped) return;
         stream = await navigator.mediaDevices.getUserMedia({
           video: { facingMode: { ideal: "environment" }, width: { ideal: 1280 } },
           audio: false,
         });
-        if (stopped) return;
         const video = videoRef.current;
-        if (!video) return;
+        // closed while the browser was still asking for permission: switch the camera off again
+        if (stopped || !video) {
+          stopCamera();
+          return;
+        }
         video.srcObject = stream;
         await video.play();
         setStatus("scanning");
@@ -54,10 +74,11 @@ export function BarcodeScanner({ onDetect, onClose }: { onDetect: (code: string)
           if (stopped || doneRef.current) return;
           try {
             const codes = await detector.detect(video);
+            if (stopped) return;
             const hit = codes.find((c) => /^\d{8,14}$/.test(c.rawValue));
             if (hit) {
               doneRef.current = true;
-              onDetect(hit.rawValue);
+              detected(hit.rawValue);
               return;
             }
           } catch {
@@ -67,20 +88,22 @@ export function BarcodeScanner({ onDetect, onClose }: { onDetect: (code: string)
         };
         tick();
       } catch (e) {
+        if (stopped) return;
+        stopCamera();
         const name = (e as { name?: string })?.name;
         setStatus(name === "NotAllowedError" || name === "SecurityError" ? "denied" : "unsupported");
       }
     })();
 
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && close();
     document.addEventListener("keydown", esc);
     return () => {
       stopped = true;
       if (timer) window.clearTimeout(timer);
-      stream?.getTracks().forEach((tr) => tr.stop());
+      stopCamera();
       document.removeEventListener("keydown", esc);
     };
-  }, [onDetect, onClose]);
+  }, []);
 
   const onPhotoChange = async (ev: React.ChangeEvent<HTMLInputElement>) => {
     const file = ev.target.files?.[0];

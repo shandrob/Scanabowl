@@ -35,7 +35,10 @@ function readFeedFile(file: string): string {
 
 async function download(url: string, dest: string): Promise<boolean> {
   try {
-    const res = await fetch(url, { headers: { "User-Agent": "Scanabowl image import (+https://www.scanabowl.com)" } });
+    const res = await fetch(url, {
+      headers: { "User-Agent": "Scanabowl image import (+https://www.scanabowl.com)" },
+      signal: AbortSignal.timeout(15_000),
+    });
     if (!res.ok) return false;
     const type = res.headers.get("content-type") ?? "";
     if (!type.startsWith("image/")) return false;

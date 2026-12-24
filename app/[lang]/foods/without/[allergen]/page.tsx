@@ -11,6 +11,7 @@ import {
 import { isLocale, localePath, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createT } from "@/lib/i18n/t";
+import { allergenInText } from "@/lib/labels";
 import { pageMeta } from "@/lib/meta";
 import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = await getAllergenSummary(allergen);
   if (!data) return {};
   const t = createT(await getDictionary(lang));
-  const allergenName = t(`allergen.${data.slug}`).toLowerCase();
+  const allergenName = allergenInText(t, data.slug, lang);
   return pageMeta(
     lang,
     `/foods/without/${data.slug}`,
@@ -48,7 +49,7 @@ export default async function AllergenFreePage({ params }: Props) {
 
   const t = createT(await getDictionary(lang));
   const allergenLabel = t(`allergen.${data.slug}`);
-  const allergenLower = allergenLabel.toLowerCase();
+  const allergenLower = allergenInText(t, data.slug, lang);
   const editorial = getAllergenEditorial(data.slug, lang, allergenLabel);
 
   const jsonLd = {
@@ -96,7 +97,7 @@ export default async function AllergenFreePage({ params }: Props) {
                   : "border border-line bg-paper text-ink-soft hover:border-brand-mid hover:text-ink"
               }`}
             >
-              {t("finder.without")} {t(`allergen.${slug}`).toLowerCase()}
+              {t("finder.without")} {allergenInText(t, slug, lang)}
             </Link>
           );
         })}

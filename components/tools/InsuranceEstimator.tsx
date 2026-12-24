@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useT } from "@/components/i18n/DictionaryProvider";
+import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { speciesLabel } from "@/lib/labels";
 import type { Species } from "@/lib/scoring/types";
 
@@ -22,6 +22,7 @@ const ESTIMATES: Record<Species, Record<AgeBand, { minPrem: number; maxPrem: num
 
 export function InsuranceEstimator() {
   const t = useT();
+  const lang = useLang();
   const [species, setSpecies] = useState<Species>("dog");
   const [age, setAge] = useState<AgeBand>("young");
 
@@ -89,7 +90,7 @@ export function InsuranceEstimator() {
             €{est.minPrem}–€{est.maxPrem} <span className="font-sans text-sm font-normal text-ink-soft">{t("insurance.perMonth")}</span>
           </p>
           <p className="mt-1 font-sans text-xs tabular-nums text-ink-soft">
-            {t("insurance.fiveYearCost", { min: fiveYearMin.toLocaleString(), max: fiveYearMax.toLocaleString() })}
+            {t("insurance.fiveYearCost", { min: fiveYearMin.toLocaleString(lang), max: fiveYearMax.toLocaleString(lang) })}
           </p>
           <p className="mt-2.5 font-sans text-xs leading-relaxed text-ink-soft">{t("insurance.insureNote")}</p>
         </div>
@@ -100,7 +101,7 @@ export function InsuranceEstimator() {
             €{est.buffer} <span className="font-sans text-sm font-normal text-ink-soft">{t("insurance.perMonth")}</span>
           </p>
           <p className="mt-1 font-sans text-xs tabular-nums text-ink-soft">
-            {t("insurance.fiveYearBuffer", { total: fiveYearBuffer.toLocaleString() })}
+            {t("insurance.fiveYearBuffer", { total: fiveYearBuffer.toLocaleString(lang) })}
           </p>
           <p className="mt-2.5 font-sans text-xs leading-relaxed text-ink-soft">{t("insurance.bufferNote")}</p>
         </div>

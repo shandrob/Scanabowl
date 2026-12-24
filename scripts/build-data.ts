@@ -9,6 +9,7 @@
  *         public/data/index.{dog,cat}.json          slim records (food finder, barcode lookup)
  *         data/generated/meta.json                  counts + brand lists
  *         public/products/<ean>.webp                optimised product photos
+ *         public/data/zxing_reader.wasm             barcode decoder, copied from node_modules
  *         database/build-report.txt                 problems you may want to fix in the database
  *
  * This runs automatically before every `npm run build`, i.e. on every deploy.
@@ -19,6 +20,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { field, readCsv } from "../lib/catalog/csv";
 import { inferFoodType, knownBrands, normalizeEan, slugify, toSpecies } from "../lib/catalog/clean";
+import { bundlePack, priceForPack } from "../lib/catalog/packs";
 import { rowToProduct, type CatalogProduct, type RowContext, type Source } from "../lib/catalog/records";
 import { packGrams } from "../lib/pets/energy";
 import { recipeKey } from "../lib/guides/defs";
@@ -47,6 +49,7 @@ function csvFiles(dir: string): string[] {
 /**
  * Merge two records for the same product. `winner` (e.g. a brand or manual CSV row) takes precedence for every field
  * it provides, while any empty field on `winner` falls back to `fallback` so existing prices, links or analyses are never lost.
+ * A price taken over from `fallback` is converted when that row describes another pack (24 cans instead of one).
  */
 function mergeProducts(winner: CatalogProduct, fallback: CatalogProduct): CatalogProduct {
   return {
@@ -58,7 +61,7 @@ function mergeProducts(winner: CatalogProduct, fallback: CatalogProduct): Catalo
     ingredients: winner.ingredients || fallback.ingredients,
     analysis: winner.analysis || fallback.analysis,
     pack: winner.pack || fallback.pack,
-    price: winner.price ?? fallback.price,
+    price: winner.price ?? priceForPack(fallback.price, fallback.pack, winner.pack || fallback.pack),
     bolUrl: winner.bolUrl ?? fallback.bolUrl,
     zooplusUrl: winner.zooplusUrl ?? fallback.zooplusUrl,
     image: winner.image ?? fallback.image,
@@ -146,6 +149,10 @@ async function main() {
   fs.mkdirSync(path.join(PUB, "data"), { recursive: true });
   fs.mkdirSync(path.join(PUB, "products"), { recursive: true });
 
+  // The barcode scanner's decoder for browsers without a built-in one (e.g. iPhone Safari). Served from our own site:
+  // the Content-Security-Policy blocks the public CDN that the library uses by default.
+  fs.copyFileSync(path.join(ROOT, "node_modules", "zxing-wasm", "dist", "reader", "zxing_reader.wasm"), path.join(PUB, "data", "zxing_reader.wasm"));
+
   // ---------------------------------------------------------------- read
   const raw: Array<{ row: Row; source: Source; file: string }> = [];
   for (const [folder, source] of [
@@ -176,7 +183,7 @@ async function main() {
       const ean = normalizeEan(field(row, "ean"));
       const url = (row.zooplus_url ?? "").trim();
       const price = field(row, "price") || undefined;
-      const pack = field(row, "pack") || undefined;
+      const pack = bundlePack(field(row, "name"), field(row, "pack")) || undefined;
       if (ean && url) zooplus.set(ean, { url, price, pack });
       if (url) {
         const sp = toSpecies(field(row, "species"), field(row, "name"));
@@ -206,7 +213,7 @@ async function main() {
         continue;
       }
       // photos come from database/images (npm run data:zooplus -- --images), never hot-linked from the shop
-      raw.push({ row: { ...row, afbeelding: "" }, source: "scraped", file: path.relative(DB, file) });
+      raw.push({ row: { ...row, afbeelding: "", ...(pack ? { verpakking: pack } : {}) }, source: "scraped", file: path.relative(DB, file) });
     }
   }
   const brandList = knownBrands(raw.map(({ row }) => ({ name: field(row, "name"), brand: field(row, "brand") })));
@@ -312,8 +319,7 @@ async function main() {
         const zg = z.pack ? packGrams(z.pack) : null;
         if (exactEan) {
           // When zooplus sells a multipack (e.g. 6x400g) under the single-can EAN (400g), scale price to match p.pack
-          const scaled = pg && zg && pg !== zg ? Math.round(n * (pg / zg) * 100) / 100 : n;
-          if (scaled > 0 && scaled < 1000) p.price = scaled;
+          p.price = priceForPack(n, z.pack, p.pack);
         } else if (pg && zg && pg === zg) {
           p.price = n;
         }

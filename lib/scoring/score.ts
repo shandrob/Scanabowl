@@ -197,7 +197,7 @@ export function scoreProduct(input: ProductInput): ScoreResult {
   };
   const kinds = new Set(ings.map((i) => i.info.kind));
   if (kinds.has("sugar")) deduct(cat ? 4.5 : 4, "sugar");
-  if (kinds.has("colourant") || /(kleurstof|colou?rant|farbstoff|e1\d\d)/.test(additiveText)) deduct(3, "colourant");
+  if (kinds.has("colourant") || /(kleurstof|colou?rant|farbstoff|e1\d\d(?!\d))/.test(additiveText)) deduct(3, "colourant");
   if (kinds.has("preservative") || /(bha|bht|ethoxyquin|propylgallaat|propyl gallate|sorbaat|nitriet)/.test(additiveText)) {
     deduct(2.5, "preservative");
   }

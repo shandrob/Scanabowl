@@ -28,6 +28,18 @@ const PROTEIN_CHIPS = ["chicken", "beef", "fish", "lamb", "turkey", "duck", "rab
 /** slider value that means "no maximum" */
 const NO_CARB_LIMIT = 70;
 
+// Filters come from the address, which anybody can edit or mistype: an unknown value used to hide every food.
+const TYPES = ["all", "dry", "wet", "frozen", "semi-moist", "other"] as const;
+const STAGES = ["all", "young", "adult", "senior"] as const;
+const SORTS = ["score", "match", "value", "price", "name", "kcal"] as const;
+function oneOf<T extends string>(value: string | null, allowed: readonly T[], fallback: T): T {
+  return allowed.find((a) => a === value) ?? fallback;
+}
+function inRange(value: string | null, min: number, max: number, fallback: number): number {
+  const n = value ? Number(value) : Number.NaN;
+  return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+}
+
 function pricePerKg(e: IndexEntry): number {
   if (!e.pc || e.pc <= 0) return 99999;
   const g = e.pk ? packGrams(e.pk) : null;
@@ -63,7 +75,7 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
     setSpeciesTouched(true);
   };
   const [q, setQ] = useState(params.get("q") ?? "");
-  const [typeChoice, setTypeChoice] = useState<FoodType | "all">((params.get("type") as FoodType) || "all");
+  const [typeChoice, setTypeChoice] = useState<FoodType | "all">(() => oneOf(params.get("type"), TYPES, "all"));
   const [typeTouched, setTypeTouched] = useState(params.has("type"));
   // until the visitor picks a type, start on the type they said they want to feed (pet profile)
   const type: FoodType | "all" = !typeTouched && active?.preferredType && active.species === species ? active.preferredType : typeChoice;
@@ -71,17 +83,17 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
     setTypeChoice(v);
     setTypeTouched(true);
   };
-  const [stage, setStage] = useState<LifeStage | "all">((params.get("stage") as LifeStage) || "all");
+  const [stage, setStage] = useState<LifeStage | "all">(() => oneOf(params.get("stage"), STAGES, "all"));
   const [brand, setBrand] = useState(params.get("brand") ?? "");
   const [grainFree, setGrainFree] = useState(params.get("gf") === "1");
-  const [minScore, setMinScore] = useState(Number(params.get("min") ?? 0));
-  const [sort, setSort] = useState<Sort>((params.get("sort") as Sort) || "score");
+  const [minScore, setMinScore] = useState(() => inRange(params.get("min"), 0, 100, 0));
+  const [sort, setSort] = useState<Sort>(() => oneOf(params.get("sort"), SORTS, "score"));
   // label filters that work without a pet profile
   const [exclude, setExclude] = useState<string[]>(() => (params.get("ex") ?? "").split(",").filter((a) => (EXCLUDE_CHIPS as readonly string[]).includes(a)));
   const [includeProteins, setIncludeProteins] = useState<string[]>(() => (params.get("inc") ?? "").split(",").filter((p) => (PROTEIN_CHIPS as readonly string[]).includes(p)));
   const [single, setSingle] = useState(params.get("sp") === "1");
-  const [minProtein, setMinProtein] = useState(Number(params.get("minp") ?? 0));
-  const [maxCarbs, setMaxCarbs] = useState(Number(params.get("maxc") ?? NO_CARB_LIMIT) || NO_CARB_LIMIT);
+  const [minProtein, setMinProtein] = useState(() => inRange(params.get("minp"), 0, 100, 0));
+  const [maxCarbs, setMaxCarbs] = useState(() => inRange(params.get("maxc"), 1, NO_CARB_LIMIT, NO_CARB_LIMIT));
   const [extra, setExtra] = useState(false);
   const [ignorePet, setIgnorePet] = useState(false);
   const [loaded, setLoaded] = useState<{ species: Species; data: IndexEntry[] } | null>(null);
@@ -93,7 +105,11 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
   useEffect(() => {
     let alive = true;
     loadIndex(species)
-      .then((data) => alive && setLoaded({ species, data }))
+      .then((data) => {
+        if (!alive) return;
+        setLoaded({ species, data });
+        setFailed(null);
+      })
       .catch(() => alive && setFailed(species));
     return () => {
       alive = false;

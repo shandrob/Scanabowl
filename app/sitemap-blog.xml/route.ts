@@ -14,13 +14,15 @@ const url = (lang: Locale, path: string) => `${SITE.url}${localePath(lang, path)
 
 export function GET() {
   const entries: string[] = [];
+  const posts = new Map(LOCALES.map((lang) => [lang, new Map(listPosts(lang).map((p) => [p.slug, p]))]));
   for (const slug of publishedSlugs()) {
     const path = `/blog/${slug}`;
     const langs = postLanguages(slug);
     const alternates = langs.map((l) => `<xhtml:link rel="alternate" hreflang="${LOCALE_TAGS[l]}" href="${x(url(l, path))}"/>`).join("");
     for (const lang of LOCALES) {
-      const post = listPosts(lang).find((p) => p.slug === slug);
-      const lastmod = post ? `<lastmod>${post.date.toISOString()}</lastmod>` : "";
+      const post = posts.get(lang)?.get(slug);
+      if (!post) continue; // the page would be a 404 in this language
+      const lastmod = `<lastmod>${post.date.toISOString()}</lastmod>`;
       entries.push(`<url><loc>${x(url(lang, path))}</loc>${lastmod}<changefreq>yearly</changefreq><priority>0.6</priority>${alternates}</url>`);
     }
   }

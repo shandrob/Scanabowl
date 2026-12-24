@@ -1,7 +1,7 @@
 /**
  * Import a pet food brand's CSV file into database/brands/<brand>.csv.
  *
- *   npm run data:import-brand -- path/to/brand.csv [--brand="Brand Name"] [--images]
+ *   npm run data:import-brand -- path/to/brand.csv [--brand="Brand Name"] [--no-images]
  *   npm run data:build
  *
  * Supports semicolon, comma, or tab delimiters, UTF-8 / Windows-1252 encodings,
@@ -14,7 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { assembleAnalysis, field, readCsv, writeCsv } from "../lib/catalog/csv";
 import { normalizeEan, slugify } from "../lib/catalog/clean";
-import { rowToProduct } from "../lib/catalog/records";
+import { productToRow, rowToProduct } from "../lib/catalog/records";
 
 const ROOT = path.resolve(__dirname, "..");
 const BRANDS_DIR = path.join(ROOT, "database", "brands");
@@ -96,19 +96,10 @@ async function main() {
       if (await downloadImage(ean, imgUrl)) downloadedImages++;
     }
 
+    // productToRow writes values the website build reads back unchanged (a treat stays a treat, "all ages" stays that)
     outRows.push({
-      ean: p.ean,
-      naam: p.name,
-      merk: p.brand,
-      doeldier: p.species === "cat" ? "Kat" : "Hond",
-      voertype: p.foodType === "wet" ? "Natvoer" : p.foodType === "frozen" ? "Diepvries" : "Brokken",
-      levensfase: p.lifeStage === "young" ? "Puppy/Kitten" : p.lifeStage === "senior" ? "Senior" : "Adult",
-      categorie: p.category === "veterinary" ? "Dieetvoer" : p.category === "complementary" ? "Aanvullend" : "Volledig",
-      verpakking: p.pack,
-      prijs: p.price ?? "",
-      ingredienten: p.ingredients,
+      ...productToRow(p),
       analyse: p.analysis || assembleAnalysis(rowWithBrand),
-      bol_url: p.bolUrl ?? "",
       afbeelding: imgUrl,
       bron: "brand",
     });

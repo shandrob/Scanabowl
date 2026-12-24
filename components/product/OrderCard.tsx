@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
 import { IconExternal, IconPaw } from "@/components/ui/Icons";
+import { formatAmount } from "@/lib/format";
 import { localePath } from "@/lib/i18n/config";
 import { trackShopClick } from "@/lib/analytics";
 import { dailyEnergy, gramsPerDay, packGrams } from "@/lib/pets/energy";
@@ -131,7 +132,7 @@ function OrderCardBody({
   const gramsInPack = pack ? packGrams(pack) : null;
   const perKg =
     effectivePrice && gramsInPack && gramsInPack > 0
-      ? (effectivePrice / (gramsInPack / 1000)).toFixed(2)
+      ? formatAmount(effectivePrice / (gramsInPack / 1000), lang)
       : null;
 
   const energy = dailyEnergy(resolveCalcPet(matchedPet, species, weightKg, activity));
@@ -166,7 +167,7 @@ function OrderCardBody({
     effectivePrice && gramsInPack && dailyGrams !== null ? (effectivePrice / gramsInPack) * dailyGrams : null;
   const costPerMonth = costPerDay !== null ? costPerDay * 30 : null;
 
-  const fmtMoney = (v: number) => v.toFixed(2).replace(".", lang === "en" ? "." : ",");
+  const fmtMoney = (v: number) => formatAmount(v, lang);
   const shops =
     name || ean
       ? shopLinks({ ean, name, brand, bolUrl, zooplusUrl }, lang, `scanabowl-${lang}-${ean || "product"}`)
@@ -244,6 +245,7 @@ function OrderCardBody({
                   <button
                     key={act}
                     type="button"
+                    aria-pressed={activity === act}
                     onClick={() => setActivity(act)}
                     className={`rounded-lg px-2 py-1.5 font-sans text-xs font-semibold transition ${
                       activity === act
@@ -266,6 +268,7 @@ function OrderCardBody({
                   <button
                     key={g}
                     type="button"
+                    aria-pressed={wetGrams === g}
                     onClick={() => setWetGrams(g)}
                     className={`rounded-lg px-2 py-1.5 font-sans text-xs font-semibold tabular-nums transition ${
                       wetGrams === g

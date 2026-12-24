@@ -1,5 +1,6 @@
 import { parse } from "csv-parse/sync";
 import { extractPack, normalizeEan } from "./clean";
+import { bundlePack } from "./packs";
 
 /**
  * The zooplus product file ("product feed") from the Awin affiliate network.
@@ -172,7 +173,7 @@ export function feedItem(row: Record<string, string>): FeedItem | null {
     url,
     image: pick(row, "merchant_image_url", "large_image", "aw_image_url", "image_link"),
     ...(Number.isFinite(price) && price > 0 && price < 1000 ? { price: Math.round(price * 100) / 100 } : {}),
-    pack: extractPack(name) || pick(row, "dimensions"),
+    pack: bundlePack(name, extractPack(name)) || pick(row, "dimensions"),
     category,
     ingredients,
     analysis,
