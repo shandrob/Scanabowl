@@ -70,7 +70,7 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none mt-8 select-none font-display text-[clamp(4.4rem,16.8vw,15.2rem)] font-extrabold leading-[0.78] tracking-[-0.045em] text-brand-deep -mb-4 sm:-mb-8 lg:-mb-10"
+          className="pointer-events-none mt-8 select-none pb-6 font-display text-[clamp(2.75rem,15.2vw,13.5rem)] font-extrabold leading-none tracking-[-0.045em] text-brand-deep sm:pb-8"
         >
           ScanABowl
         </div>
