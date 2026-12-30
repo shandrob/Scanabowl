@@ -92,7 +92,7 @@ export default async function GuidePage({ params }: Props) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-8 sm:px-6">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
       <nav aria-label={t("common.breadcrumb")} className="font-sans text-xs text-ink-faint">
         <ol className="flex flex-wrap items-center gap-2">
           <li><Link href={localePath(lang)} className="hover:text-ink hover:underline">{t("nav.home")}</Link></li>
@@ -103,20 +103,20 @@ export default async function GuidePage({ params }: Props) {
         </ol>
       </nav>
 
-      <header className="mt-6 max-w-3xl">
-        <p className="font-sans text-xs font-semibold text-brand">
+      <header className="mt-6 border-b border-line pb-8">
+        <p className="font-sans text-xs font-semibold uppercase tracking-wider text-brand">
           {speciesLabel(t, g.def.species, true)} · {t("guides.kicker", { year })}
         </p>
-        <h1 className="mt-2 font-display text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">{text.h1}</h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-soft"><Rich text={text.intro} /></p>
+        <h1 className="mt-2 max-w-4xl font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{text.h1}</h1>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft"><Rich text={text.intro} /></p>
         <p className="mt-3 font-sans text-xs tabular-nums text-ink-faint">{t("guides.compared", { count: g.candidates.toLocaleString(lang), brands: g.brands })}</p>
       </header>
 
-      <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[minmax(0,1fr)_320px]">
         <section aria-labelledby="list-h">
           <h2 id="list-h" className="sr-only">{t("guides.listTitle", { count: g.top.length })}</h2>
           {g.top.length === 0 ? (
-            <p className="rounded-2xl border border-dashed border-line bg-paper p-8 text-center text-ink-soft">{t("guides.empty")}</p>
+            <p className="border-y border-dashed border-line py-8 text-center text-ink-soft">{t("guides.empty")}</p>
           ) : (
             <ol className="space-y-4">
               {g.top.map((p, i) => (

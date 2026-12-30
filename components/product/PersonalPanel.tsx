@@ -6,7 +6,7 @@ import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { GRADE_STYLE, gradeOf } from "@/components/ui/grade";
 import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
 import { IconAlert, IconCheck, IconPaw, IconX } from "@/components/ui/Icons";
-import { ScoreRing } from "@/components/ui/ScoreRing";
+import { ScoreBlock } from "@/components/ui/ScoreBlock";
 import { loadIndex } from "@/lib/data/client";
 import type { IndexEntry } from "@/lib/data/types";
 import { localePath } from "@/lib/i18n/config";
@@ -106,10 +106,10 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
   const listNames = (ids: string[]) => ids.map((a) => (t(`allergen.${a}`).startsWith("allergen.") ? a : t(`allergen.${a}`))).join(", ");
 
   return (
-    <section aria-labelledby="personal-h" className="rounded-2xl border border-brand/30 bg-paper p-6 shadow-card sm:p-8">
+    <section aria-labelledby="personal-h" className="border-t-[1.5px] border-brand bg-stone/45 p-6 sm:p-8">
       <div className="flex items-center gap-2">
         <IconPaw className="h-5 w-5 text-brand" />
-        <h2 id="personal-h" className="font-display text-xl font-semibold tracking-tight text-ink">{t("personal.title", { name: active.name })}</h2>
+        <h2 id="personal-h" className="font-display text-2xl font-bold tracking-[-0.02em] text-ink">{t("personal.title", { name: active.name })}</h2>
       </div>
       <PetSwitchPills pets={pets} activeId={active.id} onSelect={setActive} showManageLink className="mt-3" />
 
@@ -147,10 +147,10 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
       {fit.score !== null && !allergy.excluded && (
         <div className="mt-6 flex flex-col gap-5 sm:flex-row sm:items-start">
           <div className="flex items-center gap-4">
-            <ScoreRing score={fit.score} grade={grade} size={88} label={scoreAria(t, fit.score, grade)} />
+            <ScoreBlock score={fit.score} ariaLabel={scoreAria(t, fit.score, grade)} />
             <div>
               <p className="font-sans text-xs font-semibold text-ink-faint">{t("personal.matchFor", { name: active.name })}</p>
-              <p className={`font-display text-lg font-semibold ${grade ? GRADE_STYLE[grade].text : ""}`}>
+              <p className={`font-display text-lg font-bold ${grade ? GRADE_STYLE[grade].text : ""}`}>
                 {fit.delta === 0 ? t("personal.sameAsBase") : t(fit.delta > 0 ? "personal.deltaUp" : "personal.deltaDown", { delta: Math.abs(fit.delta), name: active.name })}
               </p>
             </div>

@@ -25,13 +25,15 @@ export default async function BlogIndex({ params }: { params: Promise<{ lang: st
   const t = createT(await getDictionary(lang));
   const posts = listPosts(lang);
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6">
-      <h1 className="font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{t("blog.title")}</h1>
-      <p className="mt-2 max-w-2xl text-lg text-ink-soft">{t("blog.subtitle")}</p>
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
+      <header className="border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{t("blog.title")}</h1>
+        <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t("blog.subtitle")}</p>
+      </header>
       {posts.length === 0 ? (
-        <p className="mt-10 rounded-2xl border border-dashed border-line bg-paper p-8 text-center text-ink-soft">{t("blog.empty")}</p>
+        <p className="mt-10 border-y border-dashed border-line py-8 text-center text-ink-soft">{t("blog.empty")}</p>
       ) : (
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((p) => (
             <li key={p.slug}>
               <BlogCard post={p} lang={lang} t={t} />

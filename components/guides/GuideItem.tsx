@@ -1,18 +1,18 @@
 import Link from "next/link";
-import { GradeBadge, gradeOf } from "@/components/ui/grade";
+import { gradeOf } from "@/components/ui/grade";
 import { IconExternal } from "@/components/ui/Icons";
 import { ProductImage } from "@/components/ui/ProductImage";
-import { ScoreRing } from "@/components/ui/ScoreRing";
+import { ScoreBlock, ScoreRuler } from "@/components/ui/ScoreBlock";
 import type { ProductDetail } from "@/lib/data/types";
 import type { GuideDef } from "@/lib/guides/defs";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import type { TFunction } from "@/lib/i18n/t";
-import { foodTypeLabel, gradeLabel, scoreAria, stageLabel } from "@/lib/labels";
+import { foodTypeLabel, scoreAria, stageLabel } from "@/lib/labels";
 import { shopLinks } from "@/lib/shops";
 
 const num = (v: number, lang: Locale, digits = 0) => v.toLocaleString(lang, { maximumFractionDigits: digits, minimumFractionDigits: digits });
 
-/** One ranked food in a "best food for ..." list: photo, score, and the numbers that matter. */
+/** Ranked editorial ledger row for "best food for ..." buying guides. */
 export function GuideItem({ p, rank, def, lang, t }: { p: ProductDetail; rank: number; def: GuideDef; lang: Locale; t: TFunction }) {
   const grade = p.grade ?? gradeOf(p.score);
   const n = p.nutrition;
@@ -31,44 +31,51 @@ export function GuideItem({ p, rank, def, lang, t }: { p: ProductDetail; rank: n
   const primaryShop = shopLinks({ ean: p.ean, name: p.name, brand: p.brand, bolUrl: p.bolUrl, zooplusUrl: p.zooplusUrl }, lang, `scanabowl-${lang}-guide-${def.slug}`)[0];
 
   return (
-    <article className="flex flex-col gap-4 rounded-2xl border border-line bg-paper p-4 shadow-card sm:flex-row sm:items-center sm:p-5">
-      <div className="flex items-center gap-4 sm:contents">
-        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-soft font-display text-base font-semibold tabular-nums text-brand-deep" aria-label={t("guides.rank", { n: rank })}>
-          {rank}
-        </span>
-        <Link href={href} prefetch={false} className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-cream p-1" tabIndex={-1} aria-hidden>
-          <ProductImage ean={p.ean} image={p.image} hasImage={!!p.image} alt="" size={96} />
-        </Link>
-        <div className="flex shrink-0 flex-col items-center gap-1.5 sm:order-last">
-          <ScoreRing score={p.score} grade={grade} size={64} label={scoreAria(t, p.score, grade)} />
-          {grade && <GradeBadge grade={grade} label={gradeLabel(t, grade)} />}
-        </div>
-      </div>
-      <div className="min-w-0 flex-1">
-        <p className="truncate font-sans text-xs font-semibold text-ink-faint">{p.brand}</p>
-        <h3 className="mt-0.5 font-display text-lg font-semibold leading-snug tracking-tight text-ink">
-          <Link href={href} prefetch={false} className="hover:text-brand-deep hover:underline">{p.name}</Link>
+    <article className="grid grid-cols-[40px_76px_minmax(0,1fr)_auto] items-center gap-4 border-b border-line px-2 py-5 transition-colors hover:bg-stone/60 sm:grid-cols-[48px_88px_minmax(0,1.6fr)_150px_64px] sm:gap-5">
+      <span
+        className="font-display text-2xl font-bold tabular-nums text-ink-faint sm:text-3xl"
+        aria-label={t("guides.rank", { n: rank })}
+      >
+        {String(rank).padStart(2, "0")}
+      </span>
+
+      <Link href={href} prefetch={false} className="flex h-24 w-[76px] shrink-0 items-center justify-center rounded-md bg-paper p-1.5 sm:w-[88px]" tabIndex={-1} aria-hidden>
+        <ProductImage ean={p.ean} image={p.image} hasImage={!!p.image} alt="" size={88} />
+      </Link>
+
+      <div className="min-w-0">
+        <p className="truncate font-sans text-xs text-ink-faint sm:text-sm">
+          {p.brand} · {foodTypeLabel(t, p.foodType)} · {stageLabel(t, p.lifeStage, p.species)}
+          {p.grainFree ? ` · ${t("common.grainFree")}` : ""}
+        </p>
+        <h3 className="mt-0.5 font-display text-lg font-semibold leading-snug tracking-[-0.015em] text-ink sm:text-xl">
+          <Link href={href} prefetch={false} className="hover:text-brand hover:underline">{p.name}</Link>
         </h3>
-        <div className="mt-2 flex flex-wrap gap-1.5 font-sans text-xs text-ink-soft">
-          <span className="rounded-md bg-stone px-2 py-0.5">{foodTypeLabel(t, p.foodType)}</span>
-          <span className="rounded-md bg-stone px-2 py-0.5">{stageLabel(t, p.lifeStage, p.species)}</span>
-          {p.grainFree && <span className="rounded-md bg-brand-soft px-2 py-0.5 font-medium text-brand-deep">{t("common.grainFree")}</span>}
-        </div>
-        {facts.length > 0 && <p className="mt-2 font-sans text-xs tabular-nums text-ink-soft">{facts.join(" · ")}</p>}
-        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-          <Link href={href} prefetch={false} className="font-sans text-sm font-semibold text-brand hover:underline">{t("guides.view")} →</Link>
+        {facts.length > 0 && <p className="mt-1.5 font-sans text-xs tabular-nums text-ink-soft sm:text-sm">{facts.join(" · ")}</p>}
+        <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5">
+          <Link href={href} prefetch={false} className="border-b border-ink pb-0.5 font-sans text-xs font-semibold text-ink hover:border-brand hover:text-brand sm:text-sm">
+            {t("guides.view")} →
+          </Link>
           {primaryShop && (
             <a
               href={primaryShop.url}
               target="_blank"
               rel="sponsored nofollow noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-full border border-line bg-cream px-3 py-1 font-sans text-xs font-semibold text-ink transition hover:border-brand hover:text-brand-deep"
+              className="inline-flex items-center gap-1 font-sans text-xs font-semibold text-brand hover:underline"
             >
               {primaryShop.exact ? t("order.zooplusExact") : t("order.zooplusButton")}
               <IconExternal className="h-3 w-3" />
             </a>
           )}
         </div>
+      </div>
+
+      <div className="hidden sm:block">
+        {p.score !== null && <ScoreRuler score={p.score} />}
+      </div>
+
+      <div className="justify-self-end">
+        {p.score !== null && <ScoreBlock score={p.score} ariaLabel={scoreAria(t, p.score, grade)} />}
       </div>
     </article>
   );

@@ -27,7 +27,7 @@ export default async function PetInsurancePage({ params }: { params: Promise<{ l
   const exclusions = raw<string[]>("insurance.exclusions");
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
       <nav aria-label={t("common.breadcrumb")} className="font-sans text-xs text-ink-faint">
         <ol className="flex flex-wrap items-center gap-2">
           <li>
@@ -42,24 +42,24 @@ export default async function PetInsurancePage({ params }: { params: Promise<{ l
         </ol>
       </nav>
 
-      <header className="mt-6 max-w-3xl">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 font-sans text-xs font-semibold text-brand-deep">
-          <IconShield className="h-3.5 w-3.5 text-brand" />
+      <header className="mt-6 border-b border-line pb-8">
+        <span className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-wider text-brand">
+          <IconShield className="h-3.5 w-3.5" />
           {t("insurance.badge")}
         </span>
-        <h1 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-tight text-brand-deep sm:text-5xl">
+        <h1 className="mt-2 max-w-4xl font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">
           {t("insurance.title")}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-soft">{t("insurance.intro")}</p>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{t("insurance.intro")}</p>
       </header>
 
       <div className="mt-8">
         <InsuranceEstimator />
       </div>
 
-      <section className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-        <div className="rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-7">
-          <h2 className="font-display text-xl font-semibold text-brand-deep">{t("insurance.checklistTitle")}</h2>
+      <section className="mt-12 grid grid-cols-1 gap-10 border-t border-line pt-10 md:grid-cols-2">
+        <div>
+          <h2 className="font-display text-2xl font-bold text-ink">{t("insurance.checklistTitle")}</h2>
           <ul className="mt-4 space-y-3 font-sans text-sm leading-relaxed text-ink-soft">
             {checklist.map((item, idx) => (
               <li key={idx} className="flex gap-2.5">
@@ -70,8 +70,8 @@ export default async function PetInsurancePage({ params }: { params: Promise<{ l
           </ul>
         </div>
 
-        <div className="rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-7">
-          <h2 className="font-display text-xl font-semibold text-ink">{t("insurance.exclusionsTitle")}</h2>
+        <div className="md:border-l md:border-line md:pl-10">
+          <h2 className="font-display text-2xl font-bold text-ink">{t("insurance.exclusionsTitle")}</h2>
           <ul className="mt-4 space-y-3 font-sans text-sm leading-relaxed text-ink-soft">
             {exclusions.map((item, idx) => (
               <li key={idx} className="flex gap-2.5">

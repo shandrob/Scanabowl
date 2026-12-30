@@ -25,39 +25,39 @@ export default async function BrandsPage({ params }: { params: Promise<{ lang: s
   const steps = raw<string[]>("brands.steps");
   const promises = raw<string[]>("brands.promises");
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-12 sm:px-6">
-      <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{t("brands.title")}</h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-soft">{t("brands.intro")}</p>
-      </div>
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
+      <header className="border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{t("brands.title")}</h1>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{t("brands.intro")}</p>
+      </header>
 
-      <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
+      <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div className="order-2 lg:order-1"><BrandForm /></div>
-        <aside className="order-1 space-y-6 lg:order-2 lg:sticky lg:top-24 lg:self-start">
-          <section className="rounded-2xl border border-line bg-paper p-6 shadow-card">
-            <h2 className="font-display text-xl font-semibold tracking-tight text-ink">{t("brands.howTitle")}</h2>
+        <aside className="order-1 space-y-8 lg:order-2 lg:sticky lg:top-24 lg:self-start lg:border-l lg:border-line lg:pl-8">
+          <section className="border-b border-line pb-6">
+            <h2 className="font-display text-xl font-bold tracking-tight text-ink">{t("brands.howTitle")}</h2>
             <ol className="mt-4 space-y-3">
               {steps.map((s, i) => (
                 <li key={i} className="flex gap-3 text-sm text-ink-soft">
-                  <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-soft font-sans text-xs font-semibold text-brand-deep">{i + 1}</span>
+                  <span className="font-display text-sm font-bold tabular-nums text-brand">{String(i + 1).padStart(2, "0")}</span>
                   <Rich text={s} />
                 </li>
               ))}
             </ol>
           </section>
-          <section className="rounded-2xl border border-line bg-paper p-6 shadow-card">
-            <h2 className="font-display text-xl font-semibold tracking-tight text-ink">{t("brands.csvTitle")}</h2>
+          <section className="border-b border-line pb-6">
+            <h2 className="font-display text-xl font-bold tracking-tight text-ink">{t("brands.csvTitle")}</h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-soft"><Rich text={t("brands.csvText")} /></p>
             <a
               href="/scanabowl-brand-template.csv"
               download="scanabowl-brand-template.csv"
-              className="mt-4 inline-flex w-full items-center justify-center rounded-full border border-line bg-cream px-4 py-2.5 font-sans text-sm font-semibold text-ink transition hover:border-brand hover:text-brand"
+              className="mt-4 inline-flex w-full items-center justify-center rounded-md border border-rule bg-transparent px-4 py-2.5 font-sans text-sm font-semibold text-ink transition hover:bg-stone"
             >
               {t("brands.csvButton")}
             </a>
           </section>
-          <section className="rounded-2xl border border-brand/25 bg-brand-soft/60 p-6">
-            <h2 className="flex items-center gap-2 font-display text-xl font-semibold tracking-tight text-ink"><IconShield className="h-5 w-5 text-brand" />{t("brands.promiseTitle")}</h2>
+          <section className="rounded-md bg-stone/70 p-6">
+            <h2 className="flex items-center gap-2 font-display text-xl font-bold tracking-tight text-ink"><IconShield className="h-5 w-5 text-brand" />{t("brands.promiseTitle")}</h2>
             <ul className="mt-4 space-y-3">
               {promises.map((s, i) => (
                 <li key={i} className="flex gap-2.5 text-sm text-ink"><IconCheck className="mt-0.5 h-5 w-5 shrink-0 text-grade-a" /><Rich text={s} /></li>

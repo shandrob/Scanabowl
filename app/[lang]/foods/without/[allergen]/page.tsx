@@ -91,10 +91,10 @@ export default async function AllergenFreePage({ params }: Props) {
               key={slug}
               href={localePath(lang, `/foods/without/${slug}`)}
               prefetch={false}
-              className={`rounded-full px-3.5 py-1.5 font-sans text-xs font-semibold transition ${
+              className={`rounded-md px-3 py-1.5 font-sans text-xs font-semibold transition ${
                 active
-                  ? "bg-brand text-white shadow-sm"
-                  : "border border-line bg-paper text-ink-soft hover:border-brand-mid hover:text-ink"
+                  ? "bg-brand text-[#F7F4EA]"
+                  : "border border-line bg-transparent text-ink-soft hover:border-ink hover:text-ink"
               }`}
             >
               {t("finder.without")} {allergenInText(t, slug, lang)}
@@ -104,12 +104,12 @@ export default async function AllergenFreePage({ params }: Props) {
       </div>
 
       {/* Hero Header */}
-      <header className="mt-6">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-grade-a-soft px-3 py-1 font-sans text-xs font-semibold text-grade-a">
+      <header className="mt-8 border-b border-line pb-8">
+        <span className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold uppercase tracking-wider text-grade-a">
           <IconCheck className="h-3.5 w-3.5" />
           {t("allergenPages.strictBadge")}
         </span>
-        <h1 className="mt-2 font-display text-4xl font-semibold leading-tight tracking-tight text-brand-deep sm:text-5xl">
+        <h1 className="mt-2 font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">
           {t("allergenPages.h1", { allergen: allergenLower })}
         </h1>
         <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink-soft">
@@ -117,26 +117,26 @@ export default async function AllergenFreePage({ params }: Props) {
         </p>
       </header>
 
-      {/* Key Stats */}
-      <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <div className="rounded-2xl border border-line bg-paper p-5 shadow-card">
+      {/* Borderless Editorial Key Stats */}
+      <dl className="mt-8 grid grid-cols-2 gap-6 border-b border-line pb-8 sm:grid-cols-4">
+        <div>
           <dt className="font-sans text-xs text-ink-faint">{t("allergenPages.statSafeTotal")}</dt>
-          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums text-grade-a">{data.totalSafe}</dd>
+          <dd className="mt-1 font-display text-4xl font-bold tabular-nums text-grade-a">{data.totalSafe}</dd>
         </div>
-        <div className="rounded-2xl border border-line bg-paper p-5 shadow-card">
+        <div className="sm:border-l sm:border-line sm:pl-6">
           <dt className="font-sans text-xs text-ink-faint">{t("allergenPages.statSafeDogs")}</dt>
-          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums text-ink">{data.safeDogs.length}</dd>
+          <dd className="mt-1 font-display text-4xl font-bold tabular-nums text-ink">{data.safeDogs.length}</dd>
         </div>
-        <div className="rounded-2xl border border-line bg-paper p-5 shadow-card">
+        <div className="sm:border-l sm:border-line sm:pl-6">
           <dt className="font-sans text-xs text-ink-faint">{t("allergenPages.statSafeCats")}</dt>
-          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums text-ink">{data.safeCats.length}</dd>
+          <dd className="mt-1 font-display text-4xl font-bold tabular-nums text-ink">{data.safeCats.length}</dd>
         </div>
-        <div className="rounded-2xl border border-line bg-paper p-5 shadow-card">
+        <div className="sm:border-l sm:border-line sm:pl-6">
           <dt className="font-sans text-xs text-ink-faint">{t("allergenPages.statFilteredOut")}</dt>
-          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums text-ink">
+          <dd className="mt-1 font-display text-4xl font-bold tabular-nums text-ink">
             {data.definiteCount + data.vagueCount}
           </dd>
-          <dd className="mt-0.5 font-sans text-[11px] tabular-nums text-ink-faint">
+          <dd className="mt-0.5 font-sans text-xs tabular-nums text-ink-faint">
             {t("allergenPages.statFilteredSub", { definite: data.definiteCount, vague: data.vagueCount })}
           </dd>
         </div>

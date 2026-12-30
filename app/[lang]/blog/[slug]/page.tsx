@@ -70,46 +70,46 @@ export default async function BlogPost({ params }: Props) {
   };
 
   return (
-    <article className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6">
+    <article className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
       <nav aria-label={t("common.breadcrumb")} className="font-sans text-xs text-ink-faint">
         <Link href={localePath(lang, "/blog")} className="hover:text-ink hover:underline">← {t("blog.back")}</Link>
       </nav>
-      <header className="mt-6 max-w-3xl">
-        <p className="font-sans text-xs text-ink-faint">
+      <header className="mt-6 max-w-4xl border-b border-line pb-8">
+        <p className="font-sans text-xs font-medium text-ink-faint">
           <time dateTime={post.date.toISOString()}>{formatDate(post.date, lang)}</time> · {t("blog.minutes", { n: post.minutes })}
         </p>
-        <h1 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">{post.title}</h1>
-        {post.description && <p className="mt-4 text-xl leading-relaxed text-ink-soft">{post.description}</p>}
+        <h1 className="mt-3 font-display text-4xl font-bold leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{post.title}</h1>
+        {post.description && <p className="mt-4 max-w-3xl text-xl leading-relaxed text-ink-soft">{post.description}</p>}
       </header>
 
       {!post.translated && (
-        <p className="mt-6 flex max-w-3xl gap-3 rounded-xl border border-warn/30 bg-warn-soft p-4 text-sm text-ink">
+        <p className="mt-6 flex max-w-3xl gap-3 rounded-md border border-warn/30 bg-warn-soft p-4 text-sm text-ink">
           <IconInfo className="mt-0.5 h-5 w-5 shrink-0 text-warn" />
           {t("blog.notTranslated", { lang: post.lang.toUpperCase() })}
         </p>
       )}
 
       {post.cover && (
-        <div className="relative mt-8 aspect-[16/9] max-w-4xl overflow-hidden rounded-2xl border border-line bg-stone">
+        <div className="relative mt-8 aspect-[16/9] max-w-4xl overflow-hidden rounded-[10px] bg-stone">
           <Image src={post.cover} alt="" fill priority sizes="(min-width: 1024px) 896px, 100vw" unoptimized className="object-cover" />
         </div>
       )}
 
       <div className="prose-scan mt-10" dangerouslySetInnerHTML={{ __html: post.html }} />
 
-      <aside className="mt-12 max-w-3xl rounded-2xl border border-brand/25 bg-brand-soft/50 p-6">
-        <h2 className="font-display text-xl font-semibold tracking-tight text-ink">{t("blog.ctaTitle")}</h2>
-        <p className="mt-1 text-ink-soft">{t("blog.ctaText")}</p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <Link href={localePath(lang, "/foods")} className="rounded-full bg-brand px-5 py-2.5 font-sans text-sm font-semibold text-white hover:bg-brand-deep">{t("blog.ctaFoods")}</Link>
-          <Link href={localePath(lang, "/my-pet")} className="rounded-full border border-line bg-paper px-5 py-2.5 font-sans text-sm font-semibold text-ink hover:border-brand">{t("blog.ctaPet")}</Link>
+      <aside className="mt-12 max-w-3xl rounded-[10px] bg-brand-deep p-7 text-[#F7F4EA] sm:p-8">
+        <h2 className="font-display text-2xl font-bold tracking-[-0.02em]">{t("blog.ctaTitle")}</h2>
+        <p className="mt-1.5 text-[#D4E3D8]">{t("blog.ctaText")}</p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link href={localePath(lang, "/foods")} className="rounded-md bg-[#F7F4EA] px-5 py-2.5 font-sans text-sm font-bold text-brand-deep hover:bg-cream">{t("blog.ctaFoods")}</Link>
+          <Link href={localePath(lang, "/my-pet")} className="rounded-md border border-[#F7F4EA]/35 px-5 py-2.5 font-sans text-sm font-semibold text-[#F7F4EA] hover:border-[#F7F4EA]">{t("blog.ctaPet")}</Link>
         </div>
       </aside>
 
       {more.length > 0 && (
-        <section className="mt-16 border-t border-line pt-8" aria-labelledby="more-h">
-          <h2 id="more-h" className="font-display text-2xl font-semibold tracking-tight text-ink">{t("blog.more")}</h2>
-          <ul className="mt-6 grid gap-6 md:grid-cols-3">
+        <section className="mt-16 border-t border-line pt-10" aria-labelledby="more-h">
+          <h2 id="more-h" className="font-display text-2xl font-bold tracking-[-0.02em] text-ink">{t("blog.more")}</h2>
+          <ul className="mt-6 grid gap-8 md:grid-cols-3">
             {more.map((p) => (
               <li key={p.slug}><BlogCard post={p} lang={lang} t={t} /></li>
             ))}

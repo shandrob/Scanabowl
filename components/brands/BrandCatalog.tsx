@@ -280,15 +280,23 @@ export function BrandCatalog({
         </div>
       </div>
 
-      {/* All Products Grid */}
+      {/* All Products Ledger */}
       {filtered.length === 0 ? (
-        <div className="mt-6 rounded-2xl border border-line bg-paper p-8 text-center shadow-card">
+        <div className="mt-6 border-y border-dashed border-line py-10 text-center">
           <p className="font-display text-xl font-semibold text-ink">{t("finder.emptyTitle")}</p>
           <p className="mt-1 font-sans text-sm text-ink-soft">{t("finder.emptyText")}</p>
         </div>
       ) : (
         <>
-          <ul className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+          <div className="mt-6 hidden grid-cols-[80px_minmax(0,1.8fr)_90px_96px_130px_68px] gap-5 border-b-[1.5px] border-rule px-2 pb-2.5 font-sans text-xs font-semibold text-ink-faint sm:grid">
+            <span>{t("finder.colPack")}</span>
+            <span>{t("finder.colFood")}</span>
+            <span>{t("compare.protein")}</span>
+            <span>{t("compare.price")}</span>
+            <span>{t("finder.colScale")}</span>
+            <span className="pr-7 text-right">{t("finder.colScore")}</span>
+          </div>
+          <ul className="border-t-[1.5px] border-rule sm:border-t-0">
             {filtered.slice(0, shown).map(({ entry, species }) => {
               const pet = active && active.species === species ? active : null;
               const fit = pet ? personalFit(entry, pet) : null;
@@ -311,7 +319,7 @@ export function BrandCatalog({
               <button
                 type="button"
                 onClick={() => setMore({ signature, shown: shown + PAGE })}
-                className="rounded-full border border-line bg-paper px-7 py-3 font-sans text-sm font-semibold text-ink hover:border-brand"
+                className="rounded-md border border-rule bg-transparent px-7 py-3 font-sans text-sm font-semibold text-ink transition hover:bg-stone"
               >
                 {t("common.showMore", { count: Math.min(PAGE, filtered.length - shown) })}
               </button>

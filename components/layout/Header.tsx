@@ -88,7 +88,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-3 px-4 sm:px-6 lg:grid lg:h-[84px] lg:grid-cols-[1fr_auto_1fr] lg:px-14">
+      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-2 px-3 sm:px-6 lg:grid lg:h-[84px] lg:grid-cols-[1fr_auto_1fr] lg:px-14">
         <nav aria-label={t("nav.main")} className="hidden items-center gap-7 lg:flex">
           {NAV.map((n) => (
             <Link
@@ -104,17 +104,17 @@ export function Header() {
           ))}
         </nav>
 
-        <Link href={localePath(lang)} className="flex items-center gap-2.5 lg:justify-center" aria-label="ScanABowl">
-          <Image src="/logo.png" alt="" width={40} height={40} className="h-9 w-9 rounded-md lg:h-11 lg:w-11" priority />
-          <span className="font-display text-xl font-extrabold tracking-[-0.03em] text-brand-deep lg:text-2xl">ScanABowl</span>
+        <Link href={localePath(lang)} className="flex shrink-0 items-center gap-2 sm:gap-2.5 lg:justify-center" aria-label="ScanABowl">
+          <Image src="/logo.png" alt="" width={40} height={40} className="h-8 w-8 shrink-0 rounded-md sm:h-9 sm:w-9 lg:h-11 lg:w-11" priority />
+          <span className="whitespace-nowrap font-display text-[17px] font-extrabold tracking-[-0.03em] text-brand-deep sm:text-xl lg:text-2xl">ScanABowl</span>
         </Link>
 
-        <div className="ml-auto flex items-center gap-2 sm:gap-3 lg:ml-0 lg:justify-end">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2.5 lg:justify-end">
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
             aria-label={t("nav.quickSearch")}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line bg-transparent text-ink-soft transition hover:border-ink hover:text-ink"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-line bg-transparent text-ink-soft transition hover:border-ink hover:text-ink sm:h-10 sm:w-10"
           >
             <IconSearch className="h-4 w-4" />
           </button>
@@ -129,11 +129,11 @@ export function Header() {
               aria-haspopup="menu"
               aria-expanded={langOpen}
               aria-label={t("nav.language")}
-              className="inline-flex h-10 items-center gap-1 rounded-md px-2 font-sans text-sm font-semibold text-ink-soft transition hover:text-ink"
+              className="inline-flex h-9 items-center gap-0.5 rounded-md px-1.5 font-sans text-xs font-semibold text-ink-soft transition hover:text-ink sm:h-10 sm:gap-1 sm:px-2 sm:text-sm"
             >
               <IconGlobe className="hidden h-4 w-4 text-ink-faint sm:block" />
               <span className="uppercase">{lang}</span>
-              <IconChevron className={`h-3.5 w-3.5 transition-transform ${langOpen ? "rotate-180" : ""}`} />
+              <IconChevron className={`h-3 w-3 transition-transform sm:h-3.5 sm:w-3.5 ${langOpen ? "rotate-180" : ""}`} />
             </button>
             {langOpen && (
               <ul role="menu" className="absolute right-0 mt-2 w-44 divide-y divide-line overflow-hidden rounded-md border border-line bg-paper py-1 shadow-lift">
@@ -168,11 +168,11 @@ export function Header() {
                 aria-expanded={petOpen}
                 aria-label={t("nav.switchPet")}
                 title={active.name}
-                className="inline-flex h-10 items-center gap-1.5 whitespace-nowrap rounded-md bg-brand px-3 font-sans text-sm font-semibold text-[#F7F4EA] transition hover:bg-brand-deep sm:px-4"
+                className="inline-flex h-9 items-center gap-1 whitespace-nowrap rounded-md bg-brand px-2 font-sans text-sm font-semibold text-[#F7F4EA] transition hover:bg-brand-deep sm:h-10 sm:gap-1.5 sm:px-4"
               >
                 <IconPaw className="h-4 w-4 shrink-0" />
                 <span className="hidden max-w-[9ch] truncate sm:inline">{active.name}</span>
-                <IconChevron className={`h-3.5 w-3.5 shrink-0 transition-transform ${petOpen ? "rotate-180" : ""}`} />
+                <IconChevron className={`h-3 w-3 shrink-0 transition-transform sm:h-3.5 sm:w-3.5 ${petOpen ? "rotate-180" : ""}`} />
               </button>
               {petOpen && (
                 <ul role="menu" className="absolute right-0 mt-2 w-56 divide-y divide-line overflow-hidden rounded-md border border-line bg-paper py-1 shadow-lift">
@@ -220,8 +220,8 @@ export function Header() {
             <Link
               href={localePath(lang, "/my-pet")}
               aria-label={active ? t("nav.petNamed", { name: active.name }) : t("nav.addPet")}
-              className={`items-center gap-2 whitespace-nowrap rounded-md bg-brand px-3 font-sans text-sm font-semibold text-[#F7F4EA] transition hover:bg-brand-deep sm:px-4 ${
-                active ? "inline-flex h-10" : "hidden h-10 sm:inline-flex"
+              className={`items-center gap-2 whitespace-nowrap rounded-md bg-brand px-2.5 font-sans text-sm font-semibold text-[#F7F4EA] transition hover:bg-brand-deep sm:h-10 sm:px-4 ${
+                active ? "inline-flex h-9" : "hidden h-10 sm:inline-flex"
               }`}
             >
               <IconPaw className="h-4 w-4" />
@@ -235,7 +235,7 @@ export function Header() {
 
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line bg-transparent text-ink lg:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-line bg-transparent text-ink sm:h-10 sm:w-10 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t("nav.close") : t("nav.menu")}

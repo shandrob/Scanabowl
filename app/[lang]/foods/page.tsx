@@ -30,19 +30,19 @@ export default async function FoodsPage({ params }: { params: Promise<{ lang: st
   const t = createT(dict);
   const meta = metaJson as Meta;
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-8">
         <div>
-          <h1 className="font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{t("finder.title")}</h1>
-          <p className="mt-2 max-w-2xl text-lg text-ink-soft">{t("finder.subtitle", { count: (meta.counts.scoredDog + meta.counts.scoredCat).toLocaleString(lang) })}</p>
+          <h1 className="font-display text-4xl font-bold leading-[1.02] tracking-[-0.035em] text-ink sm:text-6xl">{t("finder.title")}</h1>
+          <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t("finder.subtitle", { count: (meta.counts.scoredDog + meta.counts.scoredCat).toLocaleString(lang) })}</p>
         </div>
-        <Link href={localePath(lang, "/foods/brand")} className="font-sans text-sm font-semibold text-brand hover:underline">
+        <Link href={localePath(lang, "/foods/brand")} className="border-b-[1.5px] border-ink pb-0.5 font-sans text-sm font-semibold text-ink transition hover:border-brand hover:text-brand">
           {t("nav.allBrands")} →
         </Link>
       </div>
 
       <div className="mt-8">
-        <Suspense fallback={<div className="h-64 animate-pulse rounded-2xl border border-line bg-paper" />}>
+        <Suspense fallback={<div className="h-64 animate-pulse border-y border-line bg-stone/40" />}>
           <FoodFinder brands={meta.brands} />
         </Suspense>
       </div>

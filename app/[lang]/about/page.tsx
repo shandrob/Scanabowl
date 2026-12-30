@@ -36,21 +36,23 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-12 sm:px-6">
-      <h1 className="font-display text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">{t("about.title")}</h1>
-      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft"><Rich text={t("about.intro")} /></p>
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
+      <header className="border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{t("about.title")}</h1>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft"><Rich text={t("about.intro")} /></p>
+      </header>
 
       {story && (
-        <section aria-labelledby="story-h" className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-8 rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-10 md:grid-cols-[240px_minmax(0,1fr)]">
+        <section aria-labelledby="story-h" className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-10 border-b border-line pb-12 md:grid-cols-[280px_minmax(0,1fr)] lg:gap-14">
           {story.photo ? (
-            <Image src={story.photo} alt={story.photoAlt} width={480} height={600} unoptimized priority className="h-auto w-full max-w-[240px] rounded-xl border border-line object-cover" />
+            <Image src={story.photo} alt={story.photoAlt} width={480} height={600} unoptimized priority className="h-auto w-full max-w-[280px] rounded-[10px] object-cover" />
           ) : (
             <div className="hidden md:block">
-              <Image src="/logo.png" alt="" width={240} height={240} className="rounded-xl border border-line" />
+              <Image src="/logo.png" alt="" width={240} height={240} className="rounded-[10px]" />
             </div>
           )}
           <div>
-            <h2 id="story-h" className="font-display text-3xl font-semibold tracking-tight text-ink">{story.title}</h2>
+            <h2 id="story-h" className="font-display text-3xl font-bold tracking-[-0.02em] text-ink">{story.title}</h2>
             <div className="prose-scan mt-4" dangerouslySetInnerHTML={{ __html: story.html }} />
           </div>
         </section>

@@ -53,7 +53,7 @@ export default async function BrandIndex({ params }: { params: Promise<{ lang: s
   const href = (slug: string) => localePath(lang, `/foods/brand/${slug}`);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-8 sm:px-6">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
       <nav aria-label={t("common.breadcrumb")} className="font-sans text-xs text-ink-faint">
         <ol className="flex flex-wrap items-center gap-2">
           <li><Link href={localePath(lang)} className="hover:text-ink hover:underline">{t("nav.home")}</Link></li>
@@ -63,22 +63,24 @@ export default async function BrandIndex({ params }: { params: Promise<{ lang: s
           <li className="text-ink-soft" aria-current="page">{t("brandPages.indexTitle")}</li>
         </ol>
       </nav>
-      <h1 className="mt-6 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{t("brandPages.indexTitle")}</h1>
-      <p className="mt-3 max-w-3xl text-lg text-ink-soft">{t("brandPages.indexIntro", { min: MIN_FOODS_FOR_PAGE })}</p>
+      <header className="mt-6 border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{t("brandPages.indexTitle")}</h1>
+        <p className="mt-3 max-w-3xl text-lg text-ink-soft">{t("brandPages.indexIntro", { min: MIN_FOODS_FOR_PAGE })}</p>
+      </header>
 
       {ranking.length > 0 && (
-        <section aria-labelledby="top-h" className="mt-10 rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-8">
-          <h2 id="top-h" className="font-display text-2xl font-semibold tracking-tight text-ink">{t("brandPages.topTitle")}</h2>
-          <ol className="mt-5 grid gap-x-8 gap-y-3 sm:grid-flow-col sm:grid-rows-5">
+        <section aria-labelledby="top-h" className="mt-12 border-b border-line pb-10">
+          <h2 id="top-h" className="border-b-[1.5px] border-rule pb-3 font-display text-2xl font-bold tracking-[-0.02em] text-ink">{t("brandPages.topTitle")}</h2>
+          <ol className="mt-4 grid gap-x-10 gap-y-2 sm:grid-flow-col sm:grid-rows-5">
             {ranking.map((b, i) => (
-              <li key={b.slug} className="flex items-center gap-3 border-b border-line pb-2">
-                <span className="w-6 text-right font-sans text-sm font-semibold tabular-nums text-ink-faint">{i + 1}.</span>
+              <li key={b.slug} className="flex items-center gap-3 border-b border-line py-2.5">
+                <span className="w-6 text-right font-display text-sm font-bold tabular-nums text-ink-faint">{String(i + 1).padStart(2, "0")}</span>
                 <Link href={href(b.slug)} prefetch={false} className="min-w-0 flex-1 truncate font-semibold text-ink hover:text-brand hover:underline">{b.name}</Link>
                 <AvgBadge avg={b.avg} t={t} />
               </li>
             ))}
           </ol>
-          <p className="mt-5 font-sans text-xs text-ink-faint">{t("brandPages.topNote", { min: MIN_SCORED_FOR_RANKING })}</p>
+          <p className="mt-4 font-sans text-xs text-ink-faint">{t("brandPages.topNote", { min: MIN_SCORED_FOR_RANKING })}</p>
         </section>
       )}
 

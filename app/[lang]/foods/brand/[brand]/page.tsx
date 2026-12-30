@@ -109,7 +109,7 @@ export default async function BrandPage({ params }: Props) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-12 pt-8 sm:px-6">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-10 sm:px-6 lg:px-14 lg:pt-14">
       <nav aria-label={t("common.breadcrumb")} className="font-sans text-xs text-ink-faint">
         <ol className="flex flex-wrap items-center gap-2">
           <li><Link href={localePath(lang)} className="hover:text-ink hover:underline">{t("nav.home")}</Link></li>
@@ -121,20 +121,22 @@ export default async function BrandPage({ params }: Props) {
       </nav>
 
       {/* Header */}
-      <div className="mt-6 flex flex-wrap items-center gap-3">
-        <h1 className="font-display text-4xl font-semibold tracking-tight text-brand-deep sm:text-5xl">{b.name}</h1>
-        {story.origin && (
-          <span className="rounded-full bg-brand-soft px-3 py-1 font-sans text-xs font-semibold text-brand-deep">
-            {story.origin}
-          </span>
-        )}
-      </div>
-      <p className="mt-3 max-w-3xl font-sans text-lg leading-relaxed text-ink-soft">
-        {t("brandPages.intro", { brand: b.name, count: b.count })}
-      </p>
+      <header className="mt-6 border-b border-line pb-8">
+        <div className="flex flex-wrap items-baseline gap-4">
+          <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{b.name}</h1>
+          {story.origin && (
+            <span className="font-sans text-sm font-semibold text-brand">
+              {story.origin}
+            </span>
+          )}
+        </div>
+        <p className="mt-3 max-w-3xl font-sans text-lg leading-relaxed text-ink-soft">
+          {t("brandPages.intro", { brand: b.name, count: b.count })}
+        </p>
+      </header>
 
       {/* Key Stats */}
-      <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
+      <div className="mt-8 grid grid-cols-2 gap-6 border-b border-line pb-8 md:grid-cols-4">
         <Stat label={t("brandPages.statFoods")} value={String(b.count)} sub={b.scored > 0 ? `${b.scored} ${t("brandPages.scoredCount")}` : undefined} />
         <Stat label={t("brandPages.statAvg")} value={b.avg === null ? "–" : `${b.avg}/100`} />
         <Stat label={t("brandPages.statBest")} value={b.best === null ? "–" : `${b.best}/100`} sub={b.lowest !== null && b.lowest !== b.best ? `${t("brandPages.statLowest")}: ${b.lowest}/100` : undefined} />

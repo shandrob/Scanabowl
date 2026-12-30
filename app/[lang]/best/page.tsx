@@ -29,23 +29,23 @@ function GuideCard({ g, lang, t, year }: { g: GuideData; lang: Locale; t: TFunct
   return (
     <Link
       href={localePath(lang, `/best/${g.def.slug}`)}
-      className="group flex h-full gap-4 rounded-2xl border border-line bg-paper p-5 shadow-card transition hover:border-brand/40 hover:shadow-lift"
+      className="group flex h-full items-center gap-5 border-b border-line px-2 py-5 transition-colors hover:bg-stone/70"
     >
       <div className="min-w-0 flex-1">
-        <h3 className="font-display text-lg font-semibold leading-snug tracking-tight text-ink group-hover:text-brand-deep">{text.h1}</h3>
+        <h3 className="font-display text-xl font-semibold leading-snug tracking-[-0.015em] text-ink group-hover:text-brand">{text.h1}</h3>
         <p className="mt-1 text-sm text-ink-soft">{text.card}</p>
         {first && (
-          <p className="mt-3 font-sans text-xs tabular-nums text-ink-soft">
-            {t("guides.topPick")} <span className="font-semibold text-ink">{first.brand}</span> · <span className="font-semibold text-brand-deep">{first.score}/100</span>
+          <p className="mt-2.5 font-sans text-xs tabular-nums text-ink-faint">
+            {t("guides.topPick")} <span className="font-semibold text-ink">{first.brand}</span> · <span className="font-bold text-brand">{first.score}/100</span>
           </p>
         )}
-        <span className="mt-3 inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand">
-          {t("guides.openList", { count: g.top.length })} <IconArrow className="h-4 w-4" />
+        <span className="mt-2.5 inline-flex items-center gap-1.5 border-b border-ink pb-0.5 font-sans text-xs font-semibold text-ink group-hover:border-brand group-hover:text-brand">
+          {t("guides.openList", { count: g.top.length })} <IconArrow className="h-3.5 w-3.5" />
         </span>
       </div>
       {first && (
-        <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-cream p-1" aria-hidden>
-          <ProductImage ean={first.ean} image={first.image} hasImage={!!first.image} alt="" size={80} />
+        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-md bg-paper p-1.5" aria-hidden>
+          <ProductImage ean={first.ean} image={first.image} hasImage={!!first.image} alt="" size={76} />
         </div>
       )}
     </Link>
@@ -60,9 +60,9 @@ export default async function GuidesIndex({ params }: { params: Promise<{ lang: 
   const year = dataYear();
   const guides = (await allGuides()).filter((g) => g.top.length > 0);
   const section = (sp: Species, title: string) => (
-    <section aria-labelledby={`${sp}-h`} className="mt-12">
-      <h2 id={`${sp}-h`} className="font-display text-2xl font-semibold tracking-tight text-ink">{title}</h2>
-      <ul className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2">
+    <section aria-labelledby={`${sp}-h`} className="mt-14">
+      <h2 id={`${sp}-h`} className="border-b-[1.5px] border-rule pb-3 font-display text-2xl font-bold tracking-[-0.02em] text-ink">{title}</h2>
+      <ul className="grid grid-cols-[minmax(0,1fr)] gap-x-8 md:grid-cols-2">
         {guides
           .filter((g) => g.def.species === sp)
           .map((g) => (
@@ -73,14 +73,16 @@ export default async function GuidesIndex({ params }: { params: Promise<{ lang: 
   );
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-8 pt-12 sm:px-6">
-      <h1 className="font-display text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">{t("guides.indexTitle")}</h1>
-      <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink-soft">{t("guides.indexIntro")}</p>
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-12 sm:px-6 lg:px-14 lg:pt-16">
+      <header className="border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">{t("guides.indexTitle")}</h1>
+        <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink-soft">{t("guides.indexIntro")}</p>
+      </header>
       {section("cat", t("guides.forCats"))}
       {section("dog", t("guides.forDogs"))}
 
-      <section aria-labelledby="allergen-guides-h" className="mt-14 rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-8">
-        <h2 id="allergen-guides-h" className="font-display text-2xl font-semibold tracking-tight text-brand-deep">
+      <section aria-labelledby="allergen-guides-h" className="mt-16 border-t border-line pt-10">
+        <h2 id="allergen-guides-h" className="font-display text-2xl font-bold tracking-[-0.02em] text-ink">
           {t("allergenPages.indexTitle")}
         </h2>
         <p className="mt-1.5 max-w-3xl font-sans text-sm leading-relaxed text-ink-soft">

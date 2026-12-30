@@ -19,11 +19,13 @@ export default async function SuggestPage({ params }: { params: Promise<{ lang: 
   if (!isLocale(lang)) notFound();
   const t = createT(await getDictionary(lang));
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-8 pt-12 sm:px-6">
-      <h1 className="font-display text-4xl font-semibold tracking-tight text-ink">{t("suggest.title")}</h1>
-      <p className="mt-3 text-lg text-ink-soft">{t("suggest.intro")}</p>
+    <div className="mx-auto max-w-4xl px-4 pb-12 pt-10 sm:px-6 lg:pt-14">
+      <header className="border-b border-line pb-8">
+        <h1 className="font-display text-4xl font-bold leading-[1.04] tracking-[-0.03em] text-ink sm:text-5xl">{t("suggest.title")}</h1>
+        <p className="mt-3 text-lg text-ink-soft">{t("suggest.intro")}</p>
+      </header>
       <div className="mt-8">
-        <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl border border-line bg-paper" />}>
+        <Suspense fallback={<div className="h-96 animate-pulse border-y border-line bg-stone/40" />}>
           <SuggestForm />
         </Suspense>
       </div>
