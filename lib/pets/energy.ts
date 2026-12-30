@@ -1,4 +1,4 @@
-import type { PetProfile } from "../scoring/types";
+import type { FoodType, PetProfile } from "../scoring/types";
 
 /**
  * Life stage and daily energy of a pet.
@@ -100,6 +100,110 @@ export function dailyEnergy(pet: PetProfile, now = new Date()): EnergyResult {
 export function gramsPerDay(kcalPerDay: number, kcalPer100g: number): number {
   if (!kcalPer100g) return 0;
   return Math.round((kcalPerDay / kcalPer100g) * 100);
+}
+
+export interface PortionBreakdown {
+  energy: EnergyResult;
+  /** Total daily kcal needed by the pet */
+  totalKcal: number;
+  /** Whether mixed feeding (wet + dry) is active */
+  mixed: boolean;
+  /** Grams per day of THIS food (the product being viewed) */
+  thisFoodGrams: number;
+  /** kcal per day supplied by THIS food */
+  thisFoodKcal: number;
+  /** kcal per 100 g of THIS food */
+  thisFoodKcalPer100g: number;
+  /** Companion food type when mixed feeding is active */
+  companionType: "wet" | "dry" | null;
+  /** Grams per day of the companion food (dry kibble when viewing wet; wet food when viewing dry) */
+  companionGrams: number;
+  /** kcal per day supplied by the companion food */
+  companionKcal: number;
+  /** Assumed kcal per 100 g for the companion food */
+  companionKcalPer100g: number;
+  /** Body condition multiplier actually applied (0.8 overweight, 1.2 underweight, 1.0 ideal/young) */
+  bodyConditionFactor: number;
+}
+
+/**
+ * Single source of truth for daily portion & mixed-feeding calculations.
+ * Used identically by both PersonalPanel ("Voor {name}") and OrderCard ("Dagportie- & kostencalculator")
+ * so numbers can never drift and every intermediate value can be shown transparently to the owner.
+ */
+export function calculatePortion(
+  pet: PetProfile,
+  foodType: FoodType,
+  kcalPer100g: number,
+  wetGrams: number,
+  now = new Date(),
+): PortionBreakdown {
+  const energy = dailyEnergy(pet, now);
+  const totalKcal = energy.kcal;
+  const typicalWetKcalPer100g = pet.species === "cat" ? 85 : 95;
+  const typicalDryKcalPer100g = pet.species === "cat" ? 385 : 365;
+  const bodyConditionFactor =
+    energy.stage === "young"
+      ? 1
+      : pet.bodyCondition === "overweight"
+        ? 0.8
+        : pet.bodyCondition === "underweight"
+          ? 1.2
+          : 1;
+
+  const cleanWet = Math.max(0, Math.round(wetGrams));
+
+  if (foodType === "wet" && cleanWet > 0) {
+    const thisFoodKcal = Math.min(totalKcal, Math.round((cleanWet * kcalPer100g) / 100));
+    const companionKcal = Math.max(0, totalKcal - thisFoodKcal);
+    const companionGrams = companionKcal > 0 ? gramsPerDay(companionKcal, typicalDryKcalPer100g) : 0;
+    return {
+      energy,
+      totalKcal,
+      mixed: true,
+      thisFoodGrams: cleanWet,
+      thisFoodKcal,
+      thisFoodKcalPer100g: Math.round(kcalPer100g),
+      companionType: "dry",
+      companionGrams,
+      companionKcal,
+      companionKcalPer100g: typicalDryKcalPer100g,
+      bodyConditionFactor,
+    };
+  }
+
+  if (foodType !== "wet" && cleanWet > 0) {
+    const companionKcal = Math.min(Math.round(totalKcal * 0.85), Math.round((cleanWet * typicalWetKcalPer100g) / 100));
+    const thisFoodKcal = Math.max(0, totalKcal - companionKcal);
+    const thisFoodGrams = gramsPerDay(thisFoodKcal, kcalPer100g);
+    return {
+      energy,
+      totalKcal,
+      mixed: true,
+      thisFoodGrams,
+      thisFoodKcal,
+      thisFoodKcalPer100g: Math.round(kcalPer100g),
+      companionType: "wet",
+      companionGrams: cleanWet,
+      companionKcal,
+      companionKcalPer100g: typicalWetKcalPer100g,
+      bodyConditionFactor,
+    };
+  }
+
+  return {
+    energy,
+    totalKcal,
+    mixed: false,
+    thisFoodGrams: gramsPerDay(totalKcal, kcalPer100g),
+    thisFoodKcal: totalKcal,
+    thisFoodKcalPer100g: Math.round(kcalPer100g),
+    companionType: null,
+    companionGrams: 0,
+    companionKcal: 0,
+    companionKcalPer100g: 0,
+    bodyConditionFactor,
+  };
 }
 
 /** "12x85 g" -> 1020, "1.5 kg" -> 1500, "70 g" -> 70, "10+2 kg" (bonus bag) -> 12000. */

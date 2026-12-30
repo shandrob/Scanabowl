@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
+import { PortionBreakdownPanel } from "@/components/product/PortionBreakdownPanel";
 import { IconExternal, IconPaw } from "@/components/ui/Icons";
 import { formatAmount } from "@/lib/format";
 import { localePath } from "@/lib/i18n/config";
 import { trackShopClick } from "@/lib/analytics";
-import { dailyEnergy, gramsPerDay, packGrams } from "@/lib/pets/energy";
+import { calculatePortion, packGrams } from "@/lib/pets/energy";
 import { usePets } from "@/lib/pets/store";
 import type { FoodType, PetProfile, Species } from "@/lib/scoring/types";
 import { shopLinks } from "@/lib/shops";
@@ -135,30 +136,10 @@ function OrderCardBody({
       ? formatAmount(effectivePrice / (gramsInPack / 1000), lang)
       : null;
 
-  const energy = dailyEnergy(resolveCalcPet(matchedPet, species, weightKg, activity));
-  const typicalWetKcalPer100g = species === "cat" ? 85 : 95;
-  const typicalDryKcalPer100g = species === "cat" ? 385 : 365;
-
-  let dailyGrams: number | null = null;
-  let mainKcal = energy.kcal;
-  let companionGrams = 0;
-  let companionKcal = 0;
-
-  if (kcalPer100g && kcalPer100g > 0) {
-    if (foodType === "wet" && wetGrams > 0) {
-      dailyGrams = wetGrams;
-      mainKcal = Math.min(energy.kcal, Math.round((wetGrams * kcalPer100g) / 100));
-      companionKcal = Math.max(0, energy.kcal - mainKcal);
-      companionGrams = companionKcal > 0 ? gramsPerDay(companionKcal, typicalDryKcalPer100g) : 0;
-    } else if (foodType !== "wet" && wetGrams > 0) {
-      companionGrams = wetGrams;
-      companionKcal = Math.min(Math.round(energy.kcal * 0.85), Math.round((wetGrams * typicalWetKcalPer100g) / 100));
-      mainKcal = Math.max(0, energy.kcal - companionKcal);
-      dailyGrams = gramsPerDay(mainKcal, kcalPer100g);
-    } else {
-      dailyGrams = gramsPerDay(energy.kcal, kcalPer100g);
-    }
-  }
+  const calcPet = resolveCalcPet(matchedPet, species, weightKg, activity);
+  const portion =
+    kcalPer100g && kcalPer100g > 0 ? calculatePortion(calcPet, foodType, kcalPer100g, wetGrams) : null;
+  const dailyGrams = portion ? portion.thisFoodGrams : null;
 
   const wetPresets = species === "cat" ? [0, 40, 85, 100, 170] : [0, 100, 200, 400];
   const rawDaysPerPack =
@@ -327,46 +308,45 @@ function OrderCardBody({
             )}
           </div>
 
-          {/* Results Grid */}
-          {wetGrams > 0 && (
-            <div className="mt-3 rounded-xl border border-brand/25 bg-brand-soft/60 px-3 py-2 font-sans text-xs leading-snug text-brand-deep">
-              {foodType === "wet"
-                ? t("order.mixedSummaryWet", { wetGrams: dailyGrams, dryGrams: companionGrams, dryKcal: companionKcal })
-                : t("order.mixedSummaryDry", { dryGrams: dailyGrams, wetGrams: companionGrams, wetKcal: companionKcal })}
+          {/* Results: unmistakable wet + dry split + verifiable calculation ledger */}
+          {portion && (
+            <div className="mt-3.5">
+              <PortionBreakdownPanel
+                portion={portion}
+                species={species}
+                foodType={foodType}
+                weightKg={weightKg}
+                compact
+              />
             </div>
           )}
 
-          <div className="mt-3.5 grid grid-cols-2 gap-2.5">
-            <div className="rounded-xl border border-line bg-cream p-3">
-              <p className="font-sans text-[11px] font-medium text-ink-soft">{t("personal.portionStatLabel")}</p>
-              <p className="mt-0.5 font-sans text-base font-bold tabular-nums text-brand-deep">
-                {t("personal.gramsPerDayUnit", { grams: dailyGrams })}
-              </p>
-              <p className="font-sans text-[11px] tabular-nums text-ink-faint">~{mainKcal} kcal</p>
-            </div>
-
-            {costPerDay !== null ? (
-              <div className="rounded-xl border border-brand/25 bg-brand-soft/60 p-3">
-                <p className="font-sans text-[11px] font-medium text-brand-deep">{t("personal.costStatLabel")}</p>
-                <p className="mt-0.5 font-sans text-base font-bold tabular-nums text-brand-deep">
-                  {t("personal.euroPerDayUnit", { cost: fmtMoney(costPerDay) })}
-                </p>
-                {costPerMonth !== null && (
-                  <p className="font-sans text-[11px] tabular-nums text-ink-soft">
-                    {t("order.perMonth", { cost: fmtMoney(costPerMonth) })}
+          {(costPerDay !== null || daysPerPack !== null) && (
+            <div className="mt-2.5 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              {costPerDay !== null && (
+                <div className="rounded-md border border-brand/25 bg-brand-soft/60 p-3">
+                  <p className="font-sans text-[11px] font-medium text-brand-deep">{t("personal.costStatLabel")}</p>
+                  <p className="mt-0.5 font-display text-lg font-bold tabular-nums text-brand-deep">
+                    {t("personal.euroPerDayUnit", { cost: fmtMoney(costPerDay) })}
                   </p>
-                )}
-              </div>
-            ) : daysPerPack !== null ? (
-              <div className="rounded-xl border border-line bg-cream p-3">
-                <p className="font-sans text-[11px] font-medium text-ink-soft">{t("order.packLastsLabel")}</p>
-                <p className="mt-0.5 font-sans text-base font-bold tabular-nums text-brand-deep">
-                  {t("order.packLastsDays", { days: daysPerPack })}
-                </p>
-                {pack && <p className="font-sans text-[11px] text-ink-faint">{pack}</p>}
-              </div>
-            ) : null}
-          </div>
+                  {costPerMonth !== null && (
+                    <p className="font-sans text-[11px] tabular-nums text-ink-soft">
+                      {t("order.perMonth", { cost: fmtMoney(costPerMonth) })}
+                    </p>
+                  )}
+                </div>
+              )}
+              {daysPerPack !== null && (
+                <div className="rounded-md border border-line bg-cream p-3">
+                  <p className="font-sans text-[11px] font-medium text-ink-soft">{t("order.packLastsLabel")}</p>
+                  <p className="mt-0.5 font-display text-lg font-bold tabular-nums text-brand-deep">
+                    {t("order.packLastsDays", { days: daysPerPack })}
+                  </p>
+                  {pack && <p className="font-sans text-[11px] text-ink-faint">{pack}</p>}
+                </div>
+              )}
+            </div>
+          )}
 
           {daysPerPack !== null && costPerDay !== null && (
             <p className="mt-2 font-sans text-xs tabular-nums text-ink-soft">

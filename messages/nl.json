@@ -1307,5 +1307,19 @@
     "allergensPossible": "Kan verborgen zitten (vaag etiket)",
     "allergensNone": "Geen veelvoorkomende voedselallergenen herkend in deze tekst.",
     "disclaimer": "Live berekend in je browser met de echte ScanABowl-formule. Zonder volledige analytische bestanddelen gebruikt het voedingsdeel (35 pt) een voorzichtige schatting."
+  },
+  "portion": {
+    "thisWetLabel": "Dit natvoer (per dag)",
+    "thisDryLabel": "Deze brokken (per dag)",
+    "soleFoodLabel": "Alleen dit voer (per dag)",
+    "plusDryLabel": "+ Aanvullen met brokken",
+    "plusWetLabel": "+ Natvoer erbij",
+    "calcCheckTitle": "Controleberekening",
+    "stepNeed": "Dagbehoefte",
+    "stepThisWet": "Dit natvoer",
+    "stepWet": "Natvoer erbij",
+    "stepDryRemain": "Resterend voor brokken",
+    "stepThisDry": "Resterend voor deze brokken",
+    "stepSole": "Portie van dit voer"
   }
 }

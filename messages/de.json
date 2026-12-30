@@ -1307,5 +1307,19 @@
     "allergensPossible": "Könnte versteckt sein (vage Angabe)",
     "allergensNone": "Keine häufigen Futtermittelallergene in diesem Text erkannt.",
     "disclaimer": "Live im Browser mit der echten ScanABowl-Formel berechnet. Ohne vollständige Analysewerte nutzt der Nährstoffteil (35 Pkt.) eine vorsichtige Basisschätzung."
+  },
+  "portion": {
+    "thisWetLabel": "Dieses Nassfutter (pro Tag)",
+    "thisDryLabel": "Dieses Trockenfutter (pro Tag)",
+    "soleFoodLabel": "Nur dieses Futter (pro Tag)",
+    "plusDryLabel": "+ Mit Trockenfutter ergänzen",
+    "plusWetLabel": "+ Nassfutter dazu",
+    "calcCheckTitle": "Kontrollrechnung",
+    "stepNeed": "Tagesbedarf",
+    "stepThisWet": "Dieses Nassfutter",
+    "stepWet": "Nassfutter",
+    "stepDryRemain": "Rest für Trockenfutter",
+    "stepThisDry": "Rest für dieses Trockenfutter",
+    "stepSole": "Tagesportion dieses Futters"
   }
 }

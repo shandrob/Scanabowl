@@ -1307,5 +1307,19 @@
     "allergensPossible": "Pourrait contenir (termes vagues)",
     "allergensNone": "Aucun allergène alimentaire courant détecté dans ce texte.",
     "disclaimer": "Calculé en direct dans votre navigateur avec le moteur ScanABowl. Sans constituants analytiques complets, le pilier nutritionnel (35 pts) utilise une estimation prudente."
+  },
+  "portion": {
+    "thisWetLabel": "Cette pâtée (par jour)",
+    "thisDryLabel": "Ces croquettes (par jour)",
+    "soleFoodLabel": "Cet aliment seul (par jour)",
+    "plusDryLabel": "+ Compléter avec des croquettes",
+    "plusWetLabel": "+ Pâtée en complément",
+    "calcCheckTitle": "Détail du calcul",
+    "stepNeed": "Besoin quotidien",
+    "stepThisWet": "Cette pâtée",
+    "stepWet": "Pâtée",
+    "stepDryRemain": "Reste pour les croquettes",
+    "stepThisDry": "Reste pour ces croquettes",
+    "stepSole": "Ration de cet aliment"
   }
 }

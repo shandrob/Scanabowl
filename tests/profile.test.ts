@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { betterThanCurrent } from "../components/pet/CurrentFoodAdvice";
 import { resolveCalcPet } from "../components/product/OrderCard";
 import type { IndexEntry } from "../lib/data/types";
-import { dailyEnergy } from "../lib/pets/energy";
+import { calculatePortion, dailyEnergy } from "../lib/pets/energy";
 import { decodePetProfile, encodePetProfile } from "../lib/pets/share";
 import { personalFit } from "../lib/scoring/personalize";
 import type { PetProfile } from "../lib/scoring/types";
@@ -125,5 +125,38 @@ describe("order calculator: pet energy parity", () => {
     const fallback = dailyEnergy(resolveCalcPet(dogProfile, "cat", 3.2, "moderate"));
     expect(fallback.kcal).toBe(163);
     expect(dailyEnergy(resolveCalcPet(null, "cat", 3.2, "moderate")).kcal).toBe(163);
+  });
+
+  it("computes verifiable wet + dry mixed feeding breakdown for a 6 kg calm cat with 40 g wet food", () => {
+    const mochi = pet({
+      name: "Mochi",
+      species: "cat",
+      weightKg: 6,
+      activity: "low",
+      bodyCondition: "ideal",
+      neutered: true,
+      wetGramsPerDay: 40,
+    });
+    // On a wet food page (102 kcal / 100 g): 40 g wet = 41 kcal, leaving 175 kcal (~45 g dry at 385 kcal/100 g)
+    const onWet = calculatePortion(mochi, "wet", 102, 40);
+    expect(onWet.totalKcal).toBe(216);
+    expect(onWet.mixed).toBe(true);
+    expect(onWet.thisFoodGrams).toBe(40);
+    expect(onWet.thisFoodKcal).toBe(41);
+    expect(onWet.companionType).toBe("dry");
+    expect(onWet.companionKcal).toBe(175);
+    expect(onWet.companionGrams).toBe(45);
+    expect(onWet.thisFoodKcal + onWet.companionKcal).toBe(onWet.totalKcal);
+
+    // On a dry food page (380 kcal / 100 g): 40 g wet (~34 kcal), leaving 182 kcal (48 g of this dry food)
+    const onDry = calculatePortion(mochi, "dry", 380, 40);
+    expect(onDry.totalKcal).toBe(216);
+    expect(onDry.mixed).toBe(true);
+    expect(onDry.companionType).toBe("wet");
+    expect(onDry.companionGrams).toBe(40);
+    expect(onDry.companionKcal).toBe(34);
+    expect(onDry.thisFoodKcal).toBe(182);
+    expect(onDry.thisFoodGrams).toBe(48);
+    expect(onDry.thisFoodKcal + onDry.companionKcal).toBe(onDry.totalKcal);
   });
 });

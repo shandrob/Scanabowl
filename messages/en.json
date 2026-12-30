@@ -1307,5 +1307,19 @@
     "allergensPossible": "Could hide (vague wording)",
     "allergensNone": "No common food allergens detected in this text.",
     "disclaimer": "Calculated live in your browser with the exact ScanABowl scoring engine. Without full analytical constituents, the nutrient pillar (35 pts) uses a cautious baseline estimate."
+  },
+  "portion": {
+    "thisWetLabel": "This wet food (per day)",
+    "thisDryLabel": "This dry food (per day)",
+    "soleFoodLabel": "This food only (per day)",
+    "plusDryLabel": "+ Top up with dry kibble",
+    "plusWetLabel": "+ Wet food alongside",
+    "calcCheckTitle": "Calculation breakdown",
+    "stepNeed": "Daily energy need",
+    "stepThisWet": "This wet food",
+    "stepWet": "Wet food",
+    "stepDryRemain": "Remaining for dry kibble",
+    "stepThisDry": "Remaining for this kibble",
+    "stepSole": "Daily portion of this food"
   }
 }

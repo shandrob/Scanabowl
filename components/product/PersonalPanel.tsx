@@ -5,13 +5,14 @@ import { useEffect, useState } from "react";
 import { useLang, useT } from "@/components/i18n/DictionaryProvider";
 import { GRADE_STYLE, gradeOf } from "@/components/ui/grade";
 import { PetSwitchPills } from "@/components/pet/PetSwitchPills";
+import { PortionBreakdownPanel } from "@/components/product/PortionBreakdownPanel";
 import { IconAlert, IconCheck, IconPaw, IconX } from "@/components/ui/Icons";
 import { ScoreBlock } from "@/components/ui/ScoreBlock";
 import { loadIndex } from "@/lib/data/client";
 import type { IndexEntry } from "@/lib/data/types";
 import { localePath } from "@/lib/i18n/config";
 import { scoreAria, speciesLabel } from "@/lib/labels";
-import { dailyEnergy, gramsPerDay, packGrams } from "@/lib/pets/energy";
+import { calculatePortion, gramsPerDay, packGrams } from "@/lib/pets/energy";
 import { usePets } from "@/lib/pets/store";
 import { personalFit } from "@/lib/scoring/personalize";
 import type { Species } from "@/lib/scoring/types";
@@ -94,12 +95,9 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
   const { allergy } = fit;
   const grade = gradeOf(fit.score);
   const petAllergens = [...active.allergens.map((a) => t(`allergen.${a}`)), ...active.customAllergens];
-  const energy = dailyEnergy(active);
-  const wetGrams = entry.t === "dry" ? (active.wetGramsPerDay ?? 0) : 0;
-  const typicalWetKcalPer100g = species === "cat" ? 85 : 95;
-  const wetKcal = wetGrams > 0 ? Math.min(Math.round(energy.kcal * 0.85), Math.round((wetGrams * typicalWetKcalPer100g) / 100)) : 0;
-  const effectiveKcal = Math.max(0, energy.kcal - wetKcal);
-  const grams = entry.k ? gramsPerDay(effectiveKcal, entry.k) : null;
+  const wetGrams = active.wetGramsPerDay ?? 0;
+  const portion = entry.k ? calculatePortion(active, entry.t, entry.k, wetGrams) : null;
+  const grams = portion ? portion.thisFoodGrams : null;
   const pack = packGrams(entry.pk);
   const perDay = price && pack && grams ? (price / pack) * grams : null;
   const currentFit = current && currentId === current.i ? personalFit(current, active) : null;
@@ -187,34 +185,19 @@ export function PersonalPanel({ entry, species, ingredientsText, price }: { entr
       )}
 
       {/* portion + cost */}
-      {grams !== null && !allergy.excluded && (
-        <div className="mt-6 rounded-xl border border-line bg-cream p-4">
-          <p className="font-sans text-xs font-semibold text-ink-soft">{t("personal.portionTitle", { name: active.name })}</p>
-          <div className="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2">
-            <div className="rounded-xl border border-line bg-paper px-4 py-3">
-              <p className="font-sans text-xs font-medium text-ink-soft">{t("personal.portionStatLabel")}</p>
-              <p className="mt-0.5 font-display text-xl font-semibold tabular-nums text-ink">{t("personal.gramsPerDayUnit", { grams })}</p>
-            </div>
-            {perDay !== null && (
-              <div className="rounded-xl border border-brand/30 bg-brand-soft/60 px-4 py-3">
-                <p className="font-sans text-xs font-medium text-brand-deep">{t("personal.costStatLabel")}</p>
-                <p className="mt-0.5 font-display text-xl font-semibold tabular-nums text-brand-deep">
-                  {t("personal.euroPerDayUnit", { cost: perDay.toFixed(2).replace(".", lang === "en" ? "." : ",") })}
-                </p>
-              </div>
-            )}
-          </div>
-          <p className="mt-3 text-sm">
-            {t("personal.portionText", { kcal: effectiveKcal, grams })}
-            {perDay !== null && <> {t("personal.costText", { cost: perDay.toFixed(2).replace(".", lang === "en" ? "." : ",") })}</>}
-          </p>
-          {wetGrams > 0 && wetKcal > 0 && (
-            <p className="mt-1.5 font-sans text-xs font-medium text-brand-deep">
-              {t("personal.mixedNote", { wetGrams, name: active.name, wetKcal })}
+      {portion !== null && !allergy.excluded && (
+        <div className="mt-6 border-t border-line pt-5">
+          <p className="mb-3 font-sans text-xs font-semibold text-ink-soft">{t("personal.portionTitle", { name: active.name })}</p>
+          <PortionBreakdownPanel portion={portion} species={species} foodType={entry.t} weightKg={active.weightKg} />
+          {perDay !== null && (
+            <p className="mt-3 font-sans text-sm font-semibold text-brand-deep">
+              {t("personal.costText", { cost: perDay.toFixed(2).replace(".", lang === "en" ? "." : ",") })}
             </p>
           )}
           {active.reproduction && <p className="mt-2 text-sm font-medium text-ink">{t("personal.reproNote", { name: active.name })}</p>}
-          <p className="mt-2 font-sans text-xs text-ink-faint">{t(`personal.energyBasis.${energy.basis}`, { factor: energy.factor })} {t("personal.portionNote")}</p>
+          <p className="mt-2 font-sans text-xs text-ink-faint">
+            {t(`personal.energyBasis.${portion.energy.basis}`, { factor: portion.energy.factor })} {t("personal.portionNote")}
+          </p>
         </div>
       )}
     </section>
