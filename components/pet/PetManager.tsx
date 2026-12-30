@@ -380,7 +380,7 @@ export function PetManager() {
                     step={5}
                     inputMode="numeric"
                     aria-label={t("pet.mixedWetLabel")}
-                    placeholder="40"
+                    placeholder="…"
                     value={draft.wetGramsPerDay ?? ""}
                     onChange={(e) => {
                       const v = Number(e.target.value);

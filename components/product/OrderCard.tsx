@@ -115,7 +115,7 @@ function OrderCardBody({
   const [activity, setActivity] = useState<Activity>(matchedPet?.activity ?? "moderate");
   const [customPrice, setCustomPrice] = useState<string>(price && price > 0 ? price.toFixed(2) : "");
   const [wetGrams, setWetGrams] = useState<number>(
-    foodType !== "wet" && matchedPet?.wetGramsPerDay ? matchedPet.wetGramsPerDay : 0,
+    matchedPet?.wetGramsPerDay ? matchedPet.wetGramsPerDay : 0,
   );
 
   const parsedWeight = Number.parseFloat(weightInput.replace(",", "."));
@@ -161,8 +161,14 @@ function OrderCardBody({
   }
 
   const wetPresets = species === "cat" ? [0, 40, 85, 100, 170] : [0, 100, 200, 400];
+  const rawDaysPerPack =
+    dailyGrams && dailyGrams > 0 && gramsInPack && gramsInPack > 0 ? gramsInPack / dailyGrams : null;
   const daysPerPack =
-    dailyGrams && dailyGrams > 0 && gramsInPack && gramsInPack > 0 ? Math.max(1, Math.round(gramsInPack / dailyGrams)) : null;
+    rawDaysPerPack === null
+      ? null
+      : rawDaysPerPack < 1
+        ? rawDaysPerPack.toFixed(1).replace(".", lang === "en" ? "." : ",")
+        : String(Math.round(rawDaysPerPack));
   const costPerDay =
     effectivePrice && gramsInPack && dailyGrams !== null ? (effectivePrice / gramsInPack) * dailyGrams : null;
   const costPerMonth = costPerDay !== null ? costPerDay * 30 : null;
@@ -288,7 +294,7 @@ function OrderCardBody({
                     inputMode="numeric"
                     aria-label={t(foodType === "wet" ? "order.mixedWetLabel" : "order.mixedDryLabel")}
                     value={wetGrams > 0 ? wetGrams : ""}
-                    placeholder="40"
+                    placeholder="…"
                     onChange={(e) => {
                       const v = Number(e.target.value);
                       setWetGrams(Number.isFinite(v) && v > 0 ? Math.min(2000, Math.round(v)) : 0);
