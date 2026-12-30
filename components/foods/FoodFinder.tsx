@@ -393,7 +393,7 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
 
       {/* pet banner */}
       {active && active.species === species && (
-        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-brand/25 bg-brand-soft/60 px-4 py-3 text-sm">
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-line py-3.5 text-sm">
           <IconPaw className="h-4 w-4 text-brand" />
           {ignorePet ? (
             <span className="text-ink-soft">{t("finder.petIgnored", { name: active.name })}</span>
@@ -415,7 +415,7 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
             </button>
           </span>
           {pets.length > 1 && (
-            <div className="w-full border-t border-brand/15 pt-2">
+            <div className="w-full border-t border-line/70 pt-2.5">
               <PetSwitchPills
                 pets={pets}
                 activeId={active.id}
@@ -430,26 +430,26 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
         </div>
       )}
       {!active && (
-        <div className="mt-5 rounded-2xl border border-line bg-paper px-4 py-3 text-sm text-ink-soft">
+        <div className="mt-5 border-y border-line py-3.5 text-sm text-ink-soft">
           <IconPaw className="mr-2 inline h-4 w-4 text-brand" />
           {t("finder.noPet")}{" "}
           <Link href={localePath(lang, "/my-pet")} className="font-sans font-semibold text-brand hover:underline">{t("finder.createProfile")} →</Link>
         </div>
       )}
 
-      <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
-        {/* filters */}
+      <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[240px_minmax(0,1fr)]">
+        {/* borderless hairline filter rail */}
         <aside>
           <button
             type="button"
-            className="mb-3 flex w-full items-center justify-between rounded-xl border border-line bg-paper px-4 py-3 font-sans text-sm font-semibold lg:hidden"
+            className="mb-3 flex w-full items-center justify-between rounded-md border border-line bg-paper px-4 py-3 font-sans text-sm font-semibold lg:hidden"
             aria-expanded={filtersOpen}
             onClick={() => setFiltersOpen((v) => !v)}
           >
             {t("finder.filters")}
             <span aria-hidden>{filtersOpen ? "−" : "+"}</span>
           </button>
-          <div className={`${filtersOpen ? "block" : "hidden"} rounded-2xl border border-line bg-paper p-5 shadow-card lg:sticky lg:top-24 lg:block`}>{filters}</div>
+          <div className={`${filtersOpen ? "block" : "hidden"} border-t border-line pt-4 lg:sticky lg:top-24 lg:block lg:border-r lg:border-t-0 lg:pr-7 lg:pt-0`}>{filters}</div>
         </aside>
 
         {/* results */}
@@ -526,7 +526,15 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
           )}
           {view && view.rows.length > 0 && (
             <>
-              <ul className="grid grid-cols-[minmax(0,1fr)] gap-4 2xl:grid-cols-2">
+              <div className="hidden grid-cols-[80px_minmax(0,1.8fr)_90px_96px_130px_68px] gap-5 border-b-[1.5px] border-rule px-2 pb-2.5 font-sans text-xs font-semibold text-ink-faint sm:grid">
+                <span>{t("finder.colPack")}</span>
+                <span>{t("finder.colFood")}</span>
+                <span>{t("compare.protein")}</span>
+                <span>{t("compare.price")}</span>
+                <span>{t("finder.colScale")}</span>
+                <span className="text-right pr-7">{t("finder.colScore")}</span>
+              </div>
+              <ul className="border-t-[1.5px] border-rule sm:border-t-0">
                 {view.rows.slice(0, shown).map(({ e, personal }) => (
                   <li key={e.i} className="relative">
                     <ProductCard entry={e} species={species} lang={lang} t={t} personalScore={personal} petName={pet?.name} />
@@ -536,7 +544,7 @@ export function FoodFinder({ brands }: { brands: Meta["brands"] }) {
               </ul>
               {shown < view.rows.length && (
                 <div className="mt-8 text-center">
-                  <button type="button" onClick={() => setMore({ signature, shown: shown + PAGE })} className="rounded-full border border-line bg-paper px-7 py-3 font-sans text-sm font-semibold text-ink hover:border-brand">
+                  <button type="button" onClick={() => setMore({ signature, shown: shown + PAGE })} className="rounded-md border border-rule bg-transparent px-7 py-3 font-sans text-sm font-semibold text-ink transition hover:bg-stone">
                     {t("common.showMore", { count: Math.min(PAGE, view.rows.length - shown) })}
                   </button>
                 </div>

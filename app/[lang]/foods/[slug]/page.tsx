@@ -145,34 +145,34 @@ export default async function ProductPage({ params }: Props) {
         </ol>
       </nav>
 
-      {/* Product Header */}
-      <header className="mt-6 flex flex-col gap-6 sm:flex-row sm:items-center">
-        <div className="h-40 w-40 shrink-0 overflow-hidden rounded-2xl border border-line bg-paper p-2 shadow-card">
-          <ProductImage ean={p.ean} image={p.image} hasImage={!!p.image} alt={p.name} size={200} priority />
+      {/* Product Header — v2 Editorial Opening Showcase */}
+      <header className="mt-6 grid grid-cols-1 gap-8 border-b border-line pb-8 sm:grid-cols-[220px_minmax(0,1fr)] sm:items-center lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-12">
+        <div className="flex h-56 w-full items-center justify-center rounded-[10px] bg-stone p-5 sm:h-64">
+          <ProductImage ean={p.ean} image={p.image} hasImage={!!p.image} alt={p.name} size={240} priority />
         </div>
         {p.imageCredit && (
-          <p className="-mt-3 font-sans text-xs text-ink-faint sm:hidden">
+          <p className="-mt-4 font-sans text-xs text-ink-faint sm:hidden">
             <PhotoCredit credit={p.imageCredit} t={t} />
           </p>
         )}
-        <div className="min-w-0 flex-1">
-          <p className="font-sans text-xs font-semibold text-brand">
+        <div className="min-w-0">
+          <p className="font-sans text-sm font-semibold text-ink-faint">
             {brandSlug ? (
-              <Link href={localePath(lang, `/foods/brand/${brandSlug}`)} prefetch={false} title={t("brandPages.moreFromBrand", { brand: p.brand })} className="hover:underline">
+              <Link href={localePath(lang, `/foods/brand/${brandSlug}`)} prefetch={false} title={t("brandPages.moreFromBrand", { brand: p.brand })} className="text-brand hover:underline">
                 {p.brand}
               </Link>
             ) : (
               p.brand
             )}
+            {" · "}
+            {foodTypeLabel(t, p.foodType)} · {speciesLabel(t, p.species)}
+            {p.pack ? ` · ${p.pack}` : ""}
           </p>
-          <h1 className="mt-1 font-display text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl">{p.name}</h1>
-          <ul className="mt-3 flex flex-wrap gap-2 font-sans text-xs text-ink-soft">
-            <li className="rounded-full border border-line bg-paper px-3 py-1">{speciesLabel(t, p.species)}</li>
-            <li className="rounded-full border border-line bg-paper px-3 py-1">{foodTypeLabel(t, p.foodType)}</li>
-            <li className="rounded-full border border-line bg-paper px-3 py-1">{stageLabel(t, p.lifeStage, p.species)}</li>
-            {p.grainFree && <li className="rounded-full bg-brand-soft px-3 py-1 font-medium text-brand-deep">{t("common.grainFree")}</li>}
-            {p.pack && <li className="rounded-full border border-line bg-paper px-3 py-1">{p.pack}</li>}
-            {p.ean && <li className="rounded-full border border-line bg-paper px-3 py-1 tabular-nums text-ink-faint">EAN {p.ean}</li>}
+          <h1 className="mt-1.5 font-display text-3xl font-bold leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl">{p.name}</h1>
+          <ul className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 font-sans text-xs font-medium text-ink-soft">
+            <li>{stageLabel(t, p.lifeStage, p.species)}</li>
+            {p.grainFree && <li className="font-semibold text-brand">{t("common.grainFree")}</li>}
+            {p.ean && <li className="tabular-nums text-ink-faint">EAN {p.ean}</li>}
           </ul>
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <CompareButton id={p.id} species={p.species} />

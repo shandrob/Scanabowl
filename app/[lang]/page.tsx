@@ -2,22 +2,18 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BlogCard } from "@/components/blog/BlogCard";
-import { ProductCard } from "@/components/foods/ProductCard";
+import { HeroPetsIllustration } from "@/components/home/HeroPetsIllustration";
+import { HomeFourAnswers, type FourAnswerItem } from "@/components/home/HomeFourAnswers";
 import { SearchBox } from "@/components/foods/SearchBox";
-import { IconArrow, IconBarcode, IconCheck, IconPaw, IconSearch, IconShield } from "@/components/ui/Icons";
+import { Rich } from "@/components/ui/Rich";
+import { ScoreBlock, ScoreRuler } from "@/components/ui/ScoreBlock";
 import { listPosts } from "@/lib/blog";
-import { ALLERGEN_SLUGS } from "@/lib/data/allergens";
-import { detailToIndex } from "@/lib/data/index-entry";
-import { HERO_EXAMPLES, popularBrands, popularFoods } from "@/lib/data/popular";
-import { productCounts, topProducts } from "@/lib/data/products";
-import { GUIDE_TEXT } from "@/lib/guides/content";
-import { GUIDES } from "@/lib/guides/defs";
+import { HERO_EXAMPLES, popularBrands } from "@/lib/data/popular";
+import { allProducts, getProduct, productCounts, topProducts } from "@/lib/data/products";
 import { LOCALE_TAGS, alternateLanguages, isLocale, localePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { createRaw, createT } from "@/lib/i18n/t";
-import { allergenInText } from "@/lib/labels";
-import { Rich } from "@/components/ui/Rich";
+import { foodTypeLabel, speciesLabel } from "@/lib/labels";
 import { safeJsonLd } from "@/lib/security";
 import { SITE } from "@/lib/site";
 
@@ -34,53 +30,81 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   };
 }
 
-const EXAMPLE_DOT: Record<(typeof HERO_EXAMPLES)[number]["key"], string> = {
-  exampleLow: "bg-grade-e",
-  exampleMid: "bg-grade-c",
-  exampleHigh: "bg-grade-a",
-};
-
-function scorePillClass(score: number): string {
-  if (score >= 75) return "bg-grade-a-soft text-grade-a";
-  if (score >= 50) return "bg-grade-c-soft text-grade-c";
-  return "bg-grade-e-soft text-grade-e";
-}
-
-function scoreDotClass(score: number): string {
-  if (score >= 75) return "bg-grade-a";
-  if (score >= 50) return "bg-grade-c";
-  return "bg-grade-e";
-}
-
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const t = createT(dict);
   const raw = createRaw(dict);
-  const [counts, dogs, cats, popBrands, popFoods] = await Promise.all([
+
+  const [counts, all, topDogs, topCats, popBrands, exHigh, exMid, exLow] = await Promise.all([
     productCounts(),
-    topProducts("dog", 3),
-    topProducts("cat", 3),
-    popularBrands(18),
-    popularFoods(),
+    allProducts(),
+    topProducts("dog", 4),
+    topProducts("cat", 8),
+    popularBrands(14),
+    getProduct(HERO_EXAMPLES[2].slug),
+    getProduct(HERO_EXAMPLES[1].slug),
+    getProduct(HERO_EXAMPLES[0].slug),
   ]);
-  const posts = listPosts(lang).slice(0, 3);
+
+  const allList = [...all.dog, ...all.cat];
+  const totalCount = allList.length;
+  const scoredCount = allList.filter((p) => p.score !== null).length;
+
+  const ledgerProducts = [exHigh, exMid, exLow].filter((p): p is NonNullable<typeof p> => Boolean(p && p.score !== null));
+  const wetFeature = topCats.find((p) => p.foodType === "wet" && p.image) ?? topCats.find((p) => p.foodType === "wet") ?? topCats[0];
+  const dryFeature =
+    topCats.find((p) => p.foodType === "dry" && p.image && p.score !== null) ??
+    topDogs.find((p) => p.foodType === "dry" && p.image && p.score !== null) ??
+    topCats[0];
+
+  const posts = listPosts(lang).slice(0, 4);
+  const leadPost = posts[0];
+  const sidePosts = posts.slice(1, 4);
   const faq = raw<Array<{ q: string; a: string }>>("home.faq");
 
-  const steps = [
-    { icon: <IconSearch className="h-6 w-6" />, title: t("home.step1Title"), text: t("home.step1Text") },
-    { icon: <IconShield className="h-6 w-6" />, title: t("home.step2Title"), text: t("home.step2Text") },
-    { icon: <IconPaw className="h-6 w-6" />, title: t("home.step3Title"), text: t("home.step3Text") },
+  const dryProteinDm = dryFeature?.nutrition?.dm.protein;
+  const dryFatDm = dryFeature?.nutrition?.dm.fat;
+  const dryKcal = dryFeature?.nutrition?.kcalPer100g;
+  const dryScore = dryFeature?.score ?? 84;
+  const fmtDate = (d: Date) =>
+    d.toLocaleDateString(LOCALE_TAGS[lang], { year: "numeric", month: "short", day: "numeric" });
+
+  const fourAnswers: FourAnswerItem[] = [
+    {
+      id: "nutrition",
+      label: t("home.v2.tabNutrition"),
+      bigValue: dryProteinDm ? `${dryProteinDm.toFixed(1)}%` : `${dryScore}/100`,
+      headline: t("home.v2.ansNutritionHead", { score: dryScore }),
+      detail: t("home.v2.ansNutritionBody", {
+        fat: dryFatDm ? `${dryFatDm.toFixed(1)}%` : "—",
+        kcal: dryKcal ? `${Math.round(dryKcal)}` : "—",
+      }),
+    },
+    {
+      id: "ingredients",
+      label: t("home.v2.tabIngredients"),
+      bigValue: `${dryScore}/100`,
+      headline: t("home.v2.ansIngredientsHead"),
+      detail: t("home.v2.ansIngredientsBody"),
+    },
+    {
+      id: "portion",
+      label: t("home.v2.tabPortion"),
+      bigValue: "46 g",
+      headline: t("home.v2.ansPortionHead"),
+      detail: t("home.v2.ansPortionBody"),
+    },
+    {
+      id: "cost",
+      label: t("home.v2.tabCost"),
+      bigValue: "€0,52",
+      headline: t("home.v2.ansCostHead"),
+      detail: t("home.v2.ansCostBody"),
+    },
   ];
 
-  const sciencePoints = [
-    { title: t("home.scienceBullet1Title"), text: t("home.scienceBullet1Text") },
-    { title: t("home.scienceBullet2Title"), text: t("home.scienceBullet2Text") },
-    { title: t("home.scienceBullet3Title"), text: t("home.scienceBullet3Text") },
-  ];
-
-  // Site-wide facts for search engines live on the home page only (not repeated in every page's HTML)
   const faqLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -98,476 +122,338 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       },
       {
         "@type": "FAQPage",
-        mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\*\*|\[([^\]]+)\]\([^)]+\)/g, "$1") } })),
+        mainEntity: faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\*\*|\[([^\]]+)\]\([^)]+\)/g, "$1") },
+        })),
       },
     ],
   };
 
   return (
     <>
-      {/* Hero Section */}
-      <section className="border-b border-line bg-cream">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 pb-14 pt-10 sm:px-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.9fr)] lg:pb-20 lg:pt-16">
-          <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-3.5 py-1.5 font-sans text-sm font-medium text-brand-deep shadow-sm">
-              <IconShield className="h-4 w-4 text-brand" /> {t("home.badge")}
-            </p>
-            <h1 className="mt-5 font-display text-4xl font-semibold leading-tight tracking-tight text-brand-deep sm:text-5xl lg:text-[3.35rem]">
-              {t("home.title")}
-            </h1>
-            <p className="mt-4 max-w-xl font-sans text-lg leading-relaxed text-ink-soft">{t("home.subtitle")}</p>
+      {/* 1. Full-Bleed Forest Poster Hero */}
+      <section className="w-full bg-brand text-[#F7F4EA]">
+        <div className="mx-auto flex max-w-[1440px] flex-col items-center px-4 py-14 sm:px-6 lg:min-h-[640px] lg:justify-center lg:px-14 lg:py-16">
+          <h1 className="flex flex-col items-center justify-center gap-4 text-center lg:flex-row lg:items-end lg:gap-6">
+            <span className="font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-[-0.035em] text-[#F7F4EA] sm:text-6xl lg:pb-4 lg:text-right lg:text-[96px] xl:text-[112px]">
+              {t("home.v2.heroLeft1")}
+              <br />
+              {t("home.v2.heroLeft2")}
+            </span>
+            <HeroPetsIllustration className="h-auto w-[230px] shrink-0 sm:w-[290px] lg:w-[360px]" />
+            <span className="font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-[-0.035em] text-[#F7F4EA] sm:text-6xl lg:pb-4 lg:text-left lg:text-[96px] xl:text-[112px]">
+              {t("home.v2.heroRight1")}
+              <br />
+              {t("home.v2.heroRight2")}
+            </span>
+          </h1>
 
-            <div className="mt-7 max-w-2xl">
-              <SearchBox />
-              <p className="mt-3 flex items-center gap-2 font-sans text-sm text-ink-soft">
-                <IconBarcode className="h-4 w-4 shrink-0 text-brand" /> {t("home.searchHint")}
-              </p>
-
-              {/* Interactive Example Chips ("Try an example") with colored score dots */}
-              <div className="mt-5">
-                <p className="font-sans text-sm font-medium text-ink-soft">{t("home.examplesLabel")}</p>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {HERO_EXAMPLES.map((ex) => (
-                    <Link
-                      key={ex.slug}
-                      href={localePath(lang, `/foods/${ex.slug}`)}
-                      prefetch={false}
-                      className="inline-flex items-center gap-2 rounded-full border border-[#E2DDD5] bg-paper px-3.5 py-2 font-sans text-sm font-medium text-ink shadow-sm transition hover:border-brand-mid hover:bg-brand-soft hover:text-brand-deep"
-                    >
-                      <span className={`inline-block h-2.5 w-2.5 shrink-0 rounded-full ${EXAMPLE_DOT[ex.key]}`} aria-hidden />
-                      <span>{t(`home.${ex.key}`)}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* Quick Category Pills */}
-            <div className="mt-7 flex flex-wrap gap-2.5">
-              <Link
-                href={`${localePath(lang, "/foods")}?species=dog`}
-                className="rounded-lg border border-[#E2DDD5] bg-paper px-4 py-2.5 font-sans text-sm font-semibold text-brand-deep shadow-sm transition hover:border-brand-mid hover:bg-brand-soft"
-              >
-                {t("home.browseDogs")}
-              </Link>
-              <Link
-                href={`${localePath(lang, "/foods")}?species=cat`}
-                className="rounded-lg border border-[#E2DDD5] bg-paper px-4 py-2.5 font-sans text-sm font-semibold text-brand-deep shadow-sm transition hover:border-brand-mid hover:bg-brand-soft"
-              >
-                {t("home.browseCats")}
-              </Link>
-              <Link
-                href={localePath(lang, "/foods/brand")}
-                className="rounded-lg border border-[#E2DDD5] bg-paper px-4 py-2.5 font-sans text-sm font-semibold text-brand-deep shadow-sm transition hover:border-brand-mid hover:bg-brand-soft"
-              >
-                {t("nav.allBrands")}
-              </Link>
-              <Link
-                href={localePath(lang, "/my-pet")}
-                className="inline-flex items-center gap-2 rounded-lg bg-brand px-4 py-2.5 font-sans text-sm font-semibold text-white shadow-sm transition hover:bg-brand-deep"
-              >
-                <IconPaw className="h-4 w-4" /> {t("home.ctaPet")}
-              </Link>
-            </div>
+          <div className="mt-9 w-full max-w-[720px] text-ink">
+            <SearchBox />
           </div>
 
-          {/* Friendly, Human-Readable Trust Card */}
-          <div className="mx-auto w-full max-w-md lg:mx-0 lg:ml-auto">
-            <div className="rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-7">
-              <div className="flex items-center gap-4">
-                <Image src="/logo.png" alt="" width={60} height={60} priority className="rounded-xl border border-line" />
-                <div>
-                  <span className="inline-block rounded-full bg-brand-soft px-3 py-0.5 font-sans text-xs font-semibold text-brand-deep">
-                    {t("home.engineerBadge")}
-                  </span>
-                  <h2 className="mt-1 font-display text-xl font-semibold leading-snug text-brand-deep">
-                    {t("home.howTitle")}
-                  </h2>
-                </div>
-              </div>
-
-              <dl className="mt-5 grid grid-cols-2 gap-3">
-                <div className="rounded-xl border border-line bg-cream p-4">
-                  <dt className="font-sans text-xs font-medium text-ink-soft">{t("home.statFoods")}</dt>
-                  <dd className="mt-1 font-sans text-2xl font-bold tabular-nums text-brand-deep">
-                    {counts.products.toLocaleString(lang)}
-                  </dd>
-                </div>
-                <div className="rounded-xl border border-line bg-cream p-4">
-                  <dt className="font-sans text-xs font-medium text-ink-soft">{t("home.statBrands")}</dt>
-                  <dd className="mt-1 font-sans text-2xl font-bold tabular-nums text-brand-deep">
-                    {counts.brands}
-                  </dd>
-                </div>
-              </dl>
-
-              <ul className="mt-5 space-y-2.5 font-sans text-sm text-ink-soft">
-                <li className="flex items-start gap-2.5">
-                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-grade-a" />
-                  <span>{t("home.scienceBullet1Title")}</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-grade-a" />
-                  <span>{t("home.scienceBullet2Title")}</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-grade-a" />
-                  <span>{t("home.scienceBullet3Title")}</span>
-                </li>
-              </ul>
-
-              <div className="mt-5 border-t border-line pt-4">
-                <Link
-                  href={localePath(lang, "/how-we-score")}
-                  className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-                >
-                  {t("home.howScore")} <IconArrow className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-          </div>
+          <p className="mt-4 text-center font-sans text-sm text-[#C7DBCE] tabular-nums sm:text-[15px]">
+            {t("home.v2.heroCount", {
+              total: totalCount.toLocaleString(lang),
+              scored: scoredCount.toLocaleString(lang),
+            })}
+          </p>
         </div>
       </section>
 
-      {/* How ScanABowl Works + Science-Based Score (Vertical stack on mobile, 3 columns on md+) */}
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16" aria-labelledby="how-h">
-        <h2 id="how-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
-          {t("home.howTitle")}
-        </h2>
-
-        <ol className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-3">
-          {steps.map((s, i) => (
-            <li key={i} className="rounded-xl border border-line bg-paper p-6 shadow-card">
-              <div className="flex items-center gap-3">
-                <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand-deep">
-                  {s.icon}
-                </span>
-                <span className="rounded-full bg-stone px-3 py-1 font-sans text-xs font-semibold text-ink-soft">
-                  {t("home.step", { n: i + 1 })}
-                </span>
-              </div>
-              <h3 className="mt-4 font-display text-xl font-semibold leading-snug text-ink">{s.title}</h3>
-              <p className="mt-2 font-sans text-[0.95rem] leading-relaxed text-ink-soft">{s.text}</p>
-            </li>
-          ))}
-        </ol>
-
-        {/* How does our science-based score work? */}
-        <div className="mt-10 rounded-2xl border border-line bg-brand-tint p-6 sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <h3 className="font-display text-2xl font-semibold leading-tight text-brand-deep">
-              {t("home.scienceTitle")}
-            </h3>
-            <Link
-              href={localePath(lang, "/how-we-score")}
-              className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-            >
-              {t("home.howScore")} <IconArrow className="h-4 w-4" />
-            </Link>
-          </div>
-
-          <ul className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3">
-            {sciencePoints.map((pt, i) => (
-              <li key={i} className="rounded-xl border border-line bg-paper p-5 shadow-card">
-                <p className="flex items-start gap-2 font-display text-lg font-semibold leading-snug text-brand-deep">
-                  <IconCheck className="mt-1 h-5 w-5 shrink-0 text-grade-a" />
-                  <span>{pt.title}</span>
-                </p>
-                <p className="mt-2 font-sans text-sm leading-relaxed text-ink-soft">{pt.text}</p>
-              </li>
-            ))}
-          </ul>
-
-          <div className="mt-6 flex flex-col gap-3 border-t border-line pt-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="font-sans text-sm leading-relaxed text-ink">
-              <span className="mr-2 inline-block rounded-full bg-brand px-3 py-0.5 font-sans text-xs font-semibold text-white">
-                {t("home.engineerBadge")}
-              </span>
-              {t("home.engineerText")}
-            </p>
-            <Link
-              href={localePath(lang, "/about")}
-              className="shrink-0 font-sans text-sm font-semibold text-brand hover:underline"
-            >
-              {t("nav.about")} →
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Highest Scored Foods */}
-      <section className="border-y border-line bg-paper" aria-labelledby="top-h">
-        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 id="top-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
-                {t("home.topTitle")}
-              </h2>
-              <p className="mt-2 max-w-2xl font-sans text-ink-soft">{t("home.topText")}</p>
-            </div>
-            <Link
-              href={localePath(lang, "/how-we-score")}
-              className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-            >
-              {t("home.howScore")} <IconArrow className="h-4 w-4" />
-            </Link>
-          </div>
-          <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-            {([["dog", dogs], ["cat", cats]] as const).map(([sp, list]) => (
-              <div key={sp}>
-                <h3 className="mb-3 font-display text-xl font-semibold text-ink">
-                  {t(sp === "dog" ? "home.topDogs" : "home.topCats")}
-                </h3>
-                <ul className="space-y-3">
-                  {list.map((p) => (
-                    <li key={p.id}>
-                      <ProductCard entry={detailToIndex(p)} species={sp} lang={lang} t={t} />
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  href={`${localePath(lang, "/foods")}?species=${sp}`}
-                  className="mt-4 inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-                >
-                  {t(sp === "dog" ? "home.allDogs" : "home.allCats")} <IconArrow className="h-4 w-4" />
-                </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Best Food For ... Guides */}
-      <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6 sm:pt-16" aria-labelledby="guides-h">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h2 id="guides-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
-              {t("home.guidesTitle")}
-            </h2>
-            <p className="mt-2 max-w-2xl font-sans text-ink-soft">{t("home.guidesText")}</p>
-          </div>
-          <Link
-            href={localePath(lang, "/best")}
-            className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-          >
-            {t("home.guidesAll")} <IconArrow className="h-4 w-4" />
-          </Link>
-        </div>
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
-          {(["cat", "dog"] as const).map((sp) => (
-            <div key={sp} className="rounded-xl border border-line bg-paper p-5 shadow-card">
-              <h3 className="mb-3 font-sans text-sm font-semibold text-brand-deep">
-                {t(sp === "cat" ? "guides.forCats" : "guides.forDogs")}
-              </h3>
-              <ul className="flex flex-wrap gap-2">
-                {GUIDES.filter((g) => g.species === sp).map((g) => (
-                  <li key={g.slug}>
-                    <Link
-                      href={localePath(lang, `/best/${g.slug}`)}
-                      className="inline-block rounded-full border border-[#E2DDD5] bg-cream px-3.5 py-2 font-sans text-sm font-medium text-ink transition hover:border-brand-mid hover:bg-brand-soft hover:text-brand-deep"
-                    >
-                      {GUIDE_TEXT[lang][g.slug]?.h1}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        {/* Allergen-Free Discovery Bar */}
-        <div className="mt-6 rounded-xl border border-line bg-paper p-5 shadow-card sm:p-6">
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <div>
-              <h3 className="font-display text-xl font-semibold text-brand-deep">{t("home.allergenTitle")}</h3>
-              <p className="mt-1 font-sans text-sm text-ink-soft">{t("home.allergenText")}</p>
-            </div>
-          </div>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {ALLERGEN_SLUGS.map((slug) => (
-              <li key={slug}>
-                <Link
-                  href={localePath(lang, `/foods/without/${slug}`)}
-                  prefetch={false}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[#E2DDD5] bg-cream px-3.5 py-2 font-sans text-sm font-medium text-ink transition hover:border-brand-mid hover:bg-brand-soft hover:text-brand-deep"
-                >
-                  <span>{t("finder.without")} {allergenInText(t, slug, lang)}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* Personalise for Your Pet */}
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16" aria-labelledby="pers-h">
-        <div className="grid grid-cols-1 items-center gap-8 rounded-2xl bg-brand-deep p-7 text-white shadow-lift sm:p-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-          <div>
-            <h2 id="pers-h" className="font-display text-3xl font-semibold leading-tight sm:text-4xl">
-              {t("home.persTitle")}
-            </h2>
-            <p className="mt-4 max-w-xl font-sans text-base leading-relaxed text-white/90 sm:text-lg">
-              {t("home.persText")}
-            </p>
-            <Link
-              href={localePath(lang, "/my-pet")}
-              className="mt-6 inline-flex items-center gap-2 rounded-lg bg-paper px-6 py-3 font-sans text-sm font-semibold text-brand-deep shadow-sm transition hover:bg-brand-soft sm:text-base"
-            >
-              <IconPaw className="h-5 w-5 text-brand" /> {t("home.persButton")}
-            </Link>
-          </div>
-          <ul className="space-y-3 rounded-xl bg-white/10 p-5 font-sans text-sm text-white/95 sm:text-base">
-            {(["home.persA", "home.persB", "home.persC", "home.persD"] as const).map((k) => (
-              <li key={k} className="flex gap-3">
-                <span aria-hidden className="font-bold text-brand-soft">✓</span>
-                <span>{t(k)}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* Blog */}
-      {posts.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 pb-14 sm:px-6 sm:pb-16" aria-labelledby="blog-h">
-          <div className="flex items-end justify-between gap-3">
-            <h2 id="blog-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
-              {t("home.blogTitle")}
+      {/* 2. Live Score Ledger */}
+      {ledgerProducts.length > 0 && (
+        <section className="mx-auto max-w-[1440px] px-4 pt-14 sm:px-6 lg:px-14 lg:pt-20" aria-labelledby="ledger-h">
+          <div className="flex flex-wrap items-baseline justify-between gap-3 border-b-[1.5px] border-rule pb-4">
+            <h2 id="ledger-h" className="font-display text-sm font-bold text-ink sm:text-[15px]">
+              {t("home.v2.ledgerTitle")}
             </h2>
             <Link
-              href={localePath(lang, "/blog")}
-              className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
+              href={localePath(lang, "/foods")}
+              className="border-b-[1.5px] border-ink pb-0.5 text-sm font-semibold text-ink transition hover:border-brand hover:text-brand"
             >
-              {t("home.allPosts")} <IconArrow className="h-4 w-4" />
+              {t("home.v2.ledgerAll", { scored: scoredCount.toLocaleString(lang) })} →
             </Link>
           </div>
-          <ul className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-3">
-            {posts.map((p) => (
-              <li key={p.slug}>
-                <BlogCard post={p} lang={lang} t={t} />
-              </li>
-            ))}
+
+          <ul className="divide-y divide-line">
+            {ledgerProducts.map((p) => {
+              const sc = p.score ?? 0;
+              const dmProt = p.nutrition?.dm.protein;
+              const kcal = p.nutrition?.kcalPer100g;
+              return (
+                <li key={p.slug}>
+                  <Link
+                    href={localePath(lang, `/foods/${p.slug}`)}
+                    prefetch={false}
+                    className="grid grid-cols-[56px_minmax(0,1fr)_auto] items-center gap-4 py-4 transition-colors hover:bg-stone/70 sm:px-2 lg:grid-cols-[64px_minmax(0,1.7fr)_minmax(0,1fr)_200px_64px] lg:gap-6"
+                  >
+                    <div className="flex h-16 w-14 items-center justify-center rounded bg-paper p-1">
+                      {p.image ? (
+                        <Image src={p.image} alt={p.name} width={48} height={56} className="max-h-14 w-auto object-contain" />
+                      ) : (
+                        <span className="text-xs font-semibold text-ink-faint">{p.brand.slice(0, 2)}</span>
+                      )}
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-xs text-ink-faint sm:text-sm">
+                        {p.brand} · {foodTypeLabel(t, p.foodType)} · {speciesLabel(t, p.species)}
+                      </p>
+                      <p className="truncate font-display text-lg font-semibold tracking-[-0.015em] text-ink sm:text-[21px]">
+                        {p.name}
+                      </p>
+                    </div>
+                    <div className="hidden text-sm tabular-nums text-ink-soft lg:block">
+                      {dmProt ? `${dmProt.toFixed(1)}% ${t("compare.protein").toLowerCase()} DM` : ""}
+                      {dmProt && kcal ? " · " : ""}
+                      {kcal ? `${Math.round(kcal)} kcal` : ""}
+                    </div>
+                    <div className="hidden lg:block">
+                      <ScoreRuler score={sc} />
+                    </div>
+                    <div className="justify-self-end">
+                      <ScoreBlock score={sc} ariaLabel={`${sc} / 100`} />
+                    </div>
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}
 
-      {/* FAQ */}
-      <section className="border-t border-line bg-paper" aria-labelledby="faq-h">
-        <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-16">
-          <h2 id="faq-h" className="font-display text-3xl font-semibold leading-tight text-brand-deep">
-            {t("home.faqTitle")}
+      {/* 3. The Dry-Matter Story (Armonia 12-col Asymmetric Grid — zero founder photo) */}
+      <section className="mx-auto max-w-[1440px] px-4 pt-20 sm:px-6 lg:px-14 lg:pt-32" aria-labelledby="dm-h">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-6">
+          <div className="flex h-[320px] flex-col items-center justify-center rounded-[10px] bg-stone p-8 lg:col-span-4 lg:h-[380px]">
+            {wetFeature?.image ? (
+              <Image
+                src={wetFeature.image}
+                alt={wetFeature.name}
+                width={220}
+                height={250}
+                className="max-h-[240px] w-auto object-contain"
+              />
+            ) : (
+              <span className="font-display text-3xl font-bold text-brand-deep">~80% H₂O</span>
+            )}
+            <p className="mt-4 text-sm text-ink-faint">{t("home.v2.dmWetCaption")}</p>
+          </div>
+
+          <div className="lg:col-span-4 lg:px-2 lg:pt-2">
+            <h2 id="dm-h" className="font-display text-3xl font-semibold leading-[1.06] tracking-[-0.028em] text-ink sm:text-4xl lg:text-[44px]">
+              {t("home.v2.dmTitle")}
+            </h2>
+            <p className="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">{t("home.v2.dmBody")}</p>
+            <div className="mt-6">
+              <Link
+                href={localePath(lang, "/how-we-score")}
+                className="inline-flex items-center gap-1.5 border-b-[1.5px] border-ink pb-0.5 text-base font-semibold text-ink transition hover:border-brand hover:text-brand"
+              >
+                {t("home.v2.dmLink")} →
+              </Link>
+            </div>
+          </div>
+
+          <div className="flex h-[360px] flex-col items-center justify-center rounded-[10px] bg-stone p-8 lg:col-span-4 lg:h-[520px]">
+            {dryFeature?.image ? (
+              <Image
+                src={dryFeature.image}
+                alt={dryFeature.name}
+                width={260}
+                height={360}
+                className="max-h-[360px] w-auto object-contain"
+              />
+            ) : (
+              <span className="font-display text-3xl font-bold text-brand-deep">~8% H₂O</span>
+            )}
+            <p className="mt-4 text-sm text-ink-faint">{t("home.v2.dmDryCaption")}</p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 border-t border-line pt-6 sm:grid-cols-2 lg:col-span-8 lg:-mt-28">
+            <div>
+              <p className="font-display text-sm font-bold text-ink">{t("type.wet")}</p>
+              <p className="mt-1 text-base tabular-nums text-ink-soft">
+                <Rich text={t("home.v2.dmWetFact")} />
+              </p>
+            </div>
+            <div>
+              <p className="font-display text-sm font-bold text-ink">{t("type.dry")}</p>
+              <p className="mt-1 text-base tabular-nums text-ink-soft">
+                <Rich text={t("home.v2.dmDryFact")} />
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. One Food, Four Answers */}
+      {dryFeature && (
+        <section className="mx-auto max-w-[1440px] px-4 py-20 sm:px-6 lg:px-14 lg:py-32" aria-labelledby="answers-h">
+          <h2 id="answers-h" className="mb-10 font-display text-3xl font-semibold tracking-[-0.028em] text-ink sm:text-4xl lg:text-[48px]">
+            {t("home.v2.answersTitle")}
           </h2>
-          <div className="mt-6 divide-y divide-line rounded-xl border border-line bg-cream/60">
-            {faq.map((f, i) => (
-              <details key={i} className="group p-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-sans text-base font-semibold text-ink">
-                  <span>{f.q}</span>
-                  <span aria-hidden className="text-xl text-brand transition group-open:rotate-45">+</span>
+          <HomeFourAnswers
+            productName={dryFeature.name}
+            productBrand={dryFeature.brand}
+            productSlug={dryFeature.slug}
+            imageSrc={dryFeature.image}
+            items={fourAnswers}
+          />
+        </section>
+      )}
+
+      {/* 5. Pet Profile Band — Full-Bleed Forest-Deep with Hobbe-style Organic CTA */}
+      <section className="w-full bg-brand-deep text-[#F7F4EA]" aria-labelledby="pet-band-h">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-10 px-4 py-16 sm:px-6 lg:min-h-[420px] lg:grid-cols-12 lg:gap-6 lg:px-14 lg:py-20">
+          <div className="lg:col-span-6">
+            <h2 id="pet-band-h" className="max-w-lg font-display text-3xl font-bold leading-[1.04] tracking-[-0.03em] sm:text-4xl lg:text-[48px]">
+              {t("home.v2.petBandTitle")}
+            </h2>
+            <div className="mt-7">
+              <Link
+                href={localePath(lang, "/my-pet")}
+                className="inline-flex items-center gap-2.5 bg-[#F7F4EA] px-7 py-4 font-display text-base font-extrabold text-brand-deep transition hover:bg-cream"
+                style={{ borderRadius: "26px 22px 28px 20px / 22px 28px 20px 26px" }}
+              >
+                {t("home.v2.petBandCta")} →
+              </Link>
+            </div>
+          </div>
+
+          <div className="border-t border-[#F7F4EA]/25 lg:col-span-5 lg:col-start-8">
+            <div className="flex items-baseline justify-between gap-4 border-b border-[#F7F4EA]/25 py-6">
+              <div>
+                <p className="font-display text-xl font-bold">Dashi</p>
+                <p className="text-sm text-[#B8CEBF]">{t("home.v2.petEx1Sub")}</p>
+              </div>
+              <div className="text-right tabular-nums">
+                <p className="font-display text-2xl font-bold">46 g / {t("home.v2.day")}</p>
+                <p className="text-sm text-[#B8CEBF]">196 kcal</p>
+              </div>
+            </div>
+            <div className="flex items-baseline justify-between gap-4 border-b border-[#F7F4EA]/25 py-6">
+              <div>
+                <p className="font-display text-xl font-bold">Milo</p>
+                <p className="text-sm text-[#B8CEBF]">{t("home.v2.petEx2Sub")}</p>
+              </div>
+              <div className="text-right tabular-nums">
+                <p className="font-display text-2xl font-bold">50 g / {t("home.v2.day")}</p>
+                <p className="text-sm text-[#B8CEBF]">214 kcal</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Journal (AgriNova Rhythm, Zero Cards) */}
+      {leadPost && (
+        <section className="mx-auto max-w-[1440px] px-4 pt-20 sm:px-6 lg:px-14 lg:pt-28" aria-labelledby="journal-h">
+          <div className="flex items-baseline justify-between gap-4">
+            <h2 id="journal-h" className="font-display text-3xl font-semibold tracking-[-0.028em] text-ink sm:text-4xl lg:text-[48px]">
+              {t("nav.blog")}
+            </h2>
+            <Link
+              href={localePath(lang, "/blog")}
+              className="border-b-[1.5px] border-ink pb-0.5 text-base font-semibold text-ink transition hover:border-brand hover:text-brand"
+            >
+              {t("home.allPosts")} →
+            </Link>
+          </div>
+
+          <div className="mt-9 grid grid-cols-1 gap-10 lg:grid-cols-12">
+            <article className="lg:col-span-7">
+              <Link href={localePath(lang, `/blog/${leadPost.slug}`)} className="group block">
+                <div className="overflow-hidden rounded-[10px] bg-stone">
+                  {leadPost.cover ? (
+                    <Image
+                      src={leadPost.cover}
+                      alt={leadPost.title}
+                      width={820}
+                      height={460}
+                      className="aspect-[16/9] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    />
+                  ) : (
+                    <div className="flex aspect-[16/9] items-center justify-center bg-stone text-ink-faint">ScanABowl</div>
+                  )}
+                </div>
+                <p className="mt-4 text-sm text-ink-faint">{fmtDate(leadPost.date)}</p>
+                <h3 className="mt-1.5 font-display text-2xl font-semibold leading-tight tracking-[-0.02em] text-ink group-hover:text-brand sm:text-3xl">
+                  {leadPost.title}
+                </h3>
+                <p className="mt-2.5 max-w-2xl text-base leading-relaxed text-ink-soft">{leadPost.description}</p>
+              </Link>
+            </article>
+
+            <div className="border-t border-line lg:col-span-5">
+              {sidePosts.map((post) => (
+                <article key={post.slug} className="border-b border-line py-6">
+                  <Link href={localePath(lang, `/blog/${post.slug}`)} className="group block">
+                    <p className="text-sm text-ink-faint">{fmtDate(post.date)}</p>
+                    <h3 className="mt-1.5 font-display text-xl font-semibold leading-snug tracking-[-0.015em] text-ink group-hover:text-brand sm:text-2xl">
+                      {post.title}
+                    </h3>
+                    <p className="mt-1.5 line-clamp-2 text-[15px] text-ink-soft">{post.description}</p>
+                  </Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 7. FAQ & Quick Brand Index (Hairline Editorial) */}
+      <section className="mx-auto max-w-[1440px] px-4 pt-20 sm:px-6 lg:px-14 lg:pt-28" aria-labelledby="faq-h">
+        <div className="grid grid-cols-1 gap-10 border-t border-line pt-14 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <h2 id="faq-h" className="font-display text-3xl font-semibold tracking-[-0.025em] text-ink">
+              {t("home.faqTitle")}
+            </h2>
+            <p className="mt-3 text-base text-ink-soft">{t("home.popularSubtitle")}</p>
+            <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <Link href={localePath(lang, "/label-decoder")} className="border-b border-ink pb-0.5 text-ink hover:border-brand hover:text-brand">
+                {t("nav.labelDecoder")} →
+              </Link>
+              <Link href={localePath(lang, "/brands")} className="border-b border-ink pb-0.5 text-ink hover:border-brand hover:text-brand">
+                {t("nav.brands")} →
+              </Link>
+            </div>
+          </div>
+
+          <div className="divide-y divide-line border-t border-line lg:col-span-8">
+            {faq.map((item) => (
+              <details key={item.q} className="group py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-semibold text-ink">
+                  <span>{item.q}</span>
+                  <span aria-hidden="true" className="text-xl text-ink-faint transition-transform group-open:rotate-45">+</span>
                 </summary>
-                <p className="mt-3 font-sans text-[0.95rem] leading-relaxed text-ink-soft">
-                  <Rich text={f.a.replaceAll("{lang}", lang)} />
-                </p>
+                <div className="mt-3 max-w-2xl text-base leading-relaxed text-ink-soft">
+                  <Rich text={item.a} />
+                </div>
               </details>
             ))}
           </div>
         </div>
-      </section>
 
-      {/* Popular Foods & Brands for Quick Discovery */}
-      <section className="border-t border-line bg-stone/60" aria-labelledby="popular-h">
-        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 id="popular-h" className="font-display text-2xl font-semibold leading-tight text-brand-deep sm:text-3xl">
-                {t("home.popularTitle")}
-              </h2>
-              <p className="mt-1.5 max-w-2xl font-sans text-sm text-ink-soft sm:text-base">
-                {t("home.popularSubtitle")}
-              </p>
-            </div>
-            <Link
-              href={localePath(lang, "/foods/brand")}
-              className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-brand hover:underline"
-            >
-              {t("nav.allBrands")} ({counts.brands}) <IconArrow className="h-4 w-4" />
+        <div className="mt-14 border-t border-line pt-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <h3 className="font-display text-sm font-bold text-ink">{t("home.popularBrandsHeading")}</h3>
+            <Link href={localePath(lang, "/foods/brand")} className="text-sm font-semibold text-brand hover:underline">
+              {t("nav.allBrands")} ({counts.brands}) →
             </Link>
           </div>
-
-          <div className="mt-7 grid grid-cols-1 gap-8 lg:grid-cols-2">
-            <div>
-              <h3 className="mb-3 font-sans text-sm font-semibold text-ink-soft">
-                {t("home.popularFoodsHeading")}
-              </h3>
-              <ul className="flex flex-wrap gap-2">
-                {popFoods.map((item) => (
-                  <li key={item.slug}>
-                    <Link
-                      href={localePath(lang, `/foods/${item.slug}`)}
-                      prefetch={false}
-                      className="inline-flex items-center gap-2 rounded-full border border-[#E2DDD5] bg-paper px-3.5 py-2 font-sans text-sm font-medium text-ink shadow-sm transition hover:border-brand-mid hover:text-brand-deep"
-                    >
-                      <span className={`inline-block h-2 w-2 shrink-0 rounded-full ${scoreDotClass(item.score)}`} aria-hidden />
-                      <span>{item.label}</span>
-                      <span className={`rounded-full px-2 py-0.5 font-sans text-xs font-bold tabular-nums ${scorePillClass(item.score)}`}>
-                        {item.score}/100
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="mb-3 font-sans text-sm font-semibold text-ink-soft">
-                {t("home.popularBrandsHeading")}
-              </h3>
-              <ul className="flex flex-wrap gap-2">
-                {popBrands.map((b) => (
-                  <li key={b.slug}>
-                    <Link
-                      href={localePath(lang, `/foods/brand/${b.slug}`)}
-                      prefetch={false}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#E2DDD5] bg-paper px-3.5 py-2 font-sans text-sm font-medium text-ink shadow-sm transition hover:border-brand-mid hover:bg-brand-soft hover:text-brand-deep"
-                    >
-                      <span>{b.name}</span>
-                      {b.avg !== null && (
-                        <span className="font-sans text-xs font-semibold tabular-nums text-ink-faint">({b.avg})</span>
-                      )}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Interactive Label Decoder & Brands Submission Banners */}
-      <section className="mx-auto max-w-6xl space-y-5 px-4 py-14 sm:px-6">
-        <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-brand/25 bg-brand-tint p-6 shadow-card sm:flex-row sm:items-center sm:p-8">
-          <div>
-            <h2 className="font-display text-2xl font-semibold text-brand-deep">{t("home.decoderTitle")}</h2>
-            <p className="mt-1 max-w-2xl font-sans text-ink-soft">{t("home.decoderText")}</p>
-          </div>
-          <Link
-            href={localePath(lang, "/label-decoder")}
-            className="shrink-0 rounded-lg bg-brand px-5 py-2.5 font-sans text-sm font-semibold text-white shadow-sm transition hover:bg-brand-deep"
-          >
-            {t("home.decoderButton")}
-          </Link>
-        </div>
-
-        <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-line bg-paper p-6 shadow-card sm:flex-row sm:items-center sm:p-8">
-          <div>
-            <h2 className="font-display text-2xl font-semibold text-brand-deep">{t("home.brandTitle")}</h2>
-            <p className="mt-1 max-w-2xl font-sans text-ink-soft">{t("home.brandText")}</p>
-          </div>
-          <Link
-            href={localePath(lang, "/brands")}
-            className="shrink-0 rounded-lg border border-brand bg-paper px-5 py-2.5 font-sans text-sm font-semibold text-brand transition hover:bg-brand-soft"
-          >
-            {t("home.brandButton")}
-          </Link>
+          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-ink-soft">
+            {popBrands.map((b) => (
+              <li key={b.slug}>
+                <Link href={localePath(lang, `/foods/brand/${b.slug}`)} prefetch={false} className="hover:text-ink hover:underline">
+                  {b.name}
+                  {b.avg !== null && <span className="ml-1 tabular-nums text-ink-faint">({b.avg})</span>}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

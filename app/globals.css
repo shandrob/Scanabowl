@@ -1,57 +1,58 @@
 @import "tailwindcss";
 
-/* Scanabowl Human-Friendly Editorial Design System (Wirecutter / Consumentenbond / Yuka standard) */
+/* ScanABowl v2 Nordic-Editorial Design System (Schibsted Grotesk + Source Sans 3) */
 @theme {
-  /* Primary Brand & Warm Editorial Accents */
-  --color-brand: #1E4D3B;
-  --color-brand-mid: #27634C;
-  --color-brand-deep: #163A2C;
-  --color-brand-soft: #E8F0EC;
-  --color-brand-tint: #F1F6F3;
+  /* Primary Brand & Botanical Forest Accents */
+  --color-brand: #1D5130;
+  --color-brand-mid: #27633D;
+  --color-brand-deep: #12301F;
+  --color-brand-soft: #E3ECE5;
+  --color-brand-tint: #EEF4F0;
+  --color-bowl-blue: #2F7397;
   --color-accent: #C84B31;
   --color-accent-soft: #FCECE8;
 
-  /* Warm Cream / Oatmeal Canvas & Pure White Cards */
-  --color-cream: #FAF8F5;
-  --color-stone: #F2EFE9;
+  /* Warm Parchment Canvas, Deep Linen Stages & Crisp Paper */
+  --color-cream: #F0EDE2;
+  --color-stone: #E4E0D1;
   --color-paper: #FFFFFF;
 
-  /* Soft Warm Stone Borders (Rule reserved strictly for Nutrition Facts tables) */
-  --color-line: #E6E2DA;
-  --color-rule: #18181B;
+  /* Editorial Hairlines & Strong Rules */
+  --color-line: #CFCABA;
+  --color-rule: #14211A;
 
-  /* Warm Charcoal Ink & Readable Metadata */
-  --color-ink: #18181B;
-  --color-ink-soft: #4B4A46;
-  --color-ink-faint: #6E6C66;
+  /* Deep Forest-Charcoal Ink Hierarchy */
+  --color-ink: #14211A;
+  --color-ink-soft: #3F4A42;
+  --color-ink-faint: #5F665E;
 
   /* Retail & Semantic Accents */
   --color-bol: #0000A4;
-  --color-warn: #D97706;
+  --color-warn: #B45309;
   --color-warn-soft: #FEF3C7;
-  --color-danger: #DC2626;
+  --color-danger: #B91C1C;
   --color-danger-soft: #FEE2E2;
 
-  /* Score Badges (Yuka-style clarity) */
-  --color-grade-a: #16A34A;
+  /* Score Colors (Solid Block + 0–100 Ruler) */
+  --color-grade-a: #15803D;
   --color-grade-a-soft: #DCFCE7;
-  --color-grade-b: #4D7C0F;
-  --color-grade-b-soft: #ECFCCB;
-  --color-grade-c: #D97706;
+  --color-grade-b: #047857;
+  --color-grade-b-soft: #D1FAE5;
+  --color-grade-c: #B45309;
   --color-grade-c-soft: #FEF3C7;
-  --color-grade-d: #EA580C;
+  --color-grade-d: #C2410C;
   --color-grade-d-soft: #FFEDD5;
-  --color-grade-e: #DC2626;
+  --color-grade-e: #B91C1C;
   --color-grade-e-soft: #FEE2E2;
 
   /* Typographic Stack */
-  --font-display: var(--font-fraunces), Georgia, serif;
-  --font-sans: var(--font-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 
-  /* Subtle warm card shadows */
-  --shadow-card: 0 1px 3px rgb(24 24 27 / 0.04), 0 4px 12px -4px rgb(24 24 27 / 0.06);
-  --shadow-lift: 0 4px 12px -2px rgb(24 24 27 / 0.08), 0 12px 24px -8px rgb(24 24 27 / 0.12);
+  /* Flat Editorial Surfaces (Zero Drop Shadows on Standard Cards) */
+  --shadow-card: none;
+  --shadow-lift: 0 8px 24px -8px rgb(20 33 26 / 0.16);
 }
 
 html {

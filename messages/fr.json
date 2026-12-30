@@ -48,9 +48,27 @@
     "showMore": "Afficher {count} de plus",
     "breadcrumb": "Fil d’Ariane"
   },
-  "type": { "dry": "Croquettes", "wet": "Pâtée / aliment humide", "frozen": "Surgelé / cru", "semi": "Semi-humide", "other": "Autre" },
-  "stage": { "youngDog": "Chiot / junior", "youngCat": "Chaton / junior", "adult": "Adulte", "senior": "Senior", "all": "Tous les âges" },
-  "category": { "complete": "Aliment complet", "complementary": "Aliment complémentaire", "treat": "Friandise / snack", "supplement": "Complément", "veterinary": "Aliment vétérinaire" },
+  "type": {
+    "dry": "Croquettes",
+    "wet": "Pâtée / aliment humide",
+    "frozen": "Surgelé / cru",
+    "semi": "Semi-humide",
+    "other": "Autre"
+  },
+  "stage": {
+    "youngDog": "Chiot / junior",
+    "youngCat": "Chaton / junior",
+    "adult": "Adulte",
+    "senior": "Senior",
+    "all": "Tous les âges"
+  },
+  "category": {
+    "complete": "Aliment complet",
+    "complementary": "Aliment complémentaire",
+    "treat": "Friandise / snack",
+    "supplement": "Complément",
+    "veterinary": "Aliment vétérinaire"
+  },
   "grade": {
     "A": "Excellent",
     "B": "Bon",
@@ -74,7 +92,11 @@
     "aria": "Note {score} sur 100, évaluée comme {grade}",
     "none": "Pas de note",
     "notScoredShort": "Non noté",
-    "pillars": { "nutrition": "Profil nutritionnel", "ingredients": "Qualité des ingrédients", "formulation": "Formule propre" }
+    "pillars": {
+      "nutrition": "Profil nutritionnel",
+      "ingredients": "Qualité des ingrédients",
+      "formulation": "Formule propre"
+    }
   },
   "allergen": {
     "beef": "Bœuf",
@@ -207,7 +229,42 @@
         "q": "Comment fonctionne le filtre d’allergies ?",
         "a": "Choisissez les allergènes de votre animal dans son profil. Les aliments qui les mentionnent sont masqués. Par défaut, nous masquons aussi les aliments à la formulation vague, comme « viandes et sous-produits animaux », car ils peuvent cacher l’ingrédient auquel votre animal réagit."
       }
-    ]
+    ],
+    "v2": {
+      "heroLeft1": "SACHEZ",
+      "heroLeft2": "CE QU’IL",
+      "heroRight1": "Y A DANS",
+      "heroRight2": "LA GAMELLE",
+      "heroCount": "{total} aliments référencés. {scored} entièrement notés.",
+      "ledgerTitle": "Exemples en direct de la base",
+      "ledgerAll": "Voir les {scored} aliments notés",
+      "dmWetCaption": "Pâtée · ~80 % d’humidité",
+      "dmDryCaption": "Croquettes · ~8 % d’humidité",
+      "dmTitle": "L’étiquette dit 10 %. La gamelle dit 50 %.",
+      "dmBody": "La pâtée paraît pauvre en protéines sur la boîte uniquement parce qu’elle contient beaucoup d’eau. ScanABowl convertit chaque analyse en matière sèche.",
+      "dmLink": "Comment nous calculons les notes",
+      "dmWetFact": "10 % de protéines à 80 % d’humidité = **50 % de matière sèche**.",
+      "dmDryFact": "30 % de protéines à 8 % d’humidité = **32,6 % de matière sèche**.",
+      "answersTitle": "Un aliment, quatre réponses",
+      "tabNutrition": "Nutrition",
+      "tabIngredients": "Ingrédients",
+      "tabPortion": "Ration par jour",
+      "tabCost": "Coût par jour",
+      "ansNutritionHead": "Protéines sur matière sèche · Note {score}/100",
+      "ansNutritionBody": "{fat} de lipides (matière sèche) et {kcal} kcal pour 100 g. Évalué selon les recommandations FEDIAF.",
+      "ansIngredientsHead": "Transparence de l’étiquette vérifiée",
+      "ansIngredientsBody": "Les protéines animales nommées obtiennent une meilleure note que les sous-produits vagues.",
+      "ansPortionHead": "Exemple pour un chat adulte (3,2 kg)",
+      "ansPortionBody": "Calculé selon le poids métabolique, l’activité, la condition corporelle et la pâtée mixte (y compris 40 g).",
+      "ansCostHead": "Le vrai coût par jour, pas par sac",
+      "ansCostBody": "Un sac plus cher mais plus dense en nutriments revient souvent moins cher par jour.",
+      "openBreakdown": "Voir l’analyse complète",
+      "petBandTitle": "Même aliment. Autre animal. Autre ration.",
+      "petBandCta": "Créer le profil de votre animal",
+      "petEx1Sub": "Chat adulte · 3,2 kg · maigre (+20 %)",
+      "petEx2Sub": "Chat adulte · 4,8 kg · stérilisé · idéal",
+      "day": "jour"
+    }
   },
   "finder": {
     "without": "Sans",
@@ -257,7 +314,11 @@
     "emptyTitle": "Aucun aliment ne correspond à ces filtres",
     "emptyText": "Essayez de retirer un filtre ou de chercher autre chose.",
     "suggestMissing": "Vous ne trouvez pas votre aliment ? Dites-le-nous →",
-    "error": "La liste des aliments n’a pas pu être chargée. Vérifiez votre connexion et rechargez la page."
+    "error": "La liste des aliments n’a pas pu être chargée. Vérifiez votre connexion et rechargez la page.",
+    "colPack": "Paquet",
+    "colFood": "Marque & aliment",
+    "colScale": "Échelle",
+    "colScore": "Note"
   },
   "product": {
     "legendVague": "Nommé de façon vague : on ne voit pas exactement ce qu'il contient",
@@ -288,7 +349,12 @@
     "nothingBad": "Aucun point faible n’a été trouvé.",
     "ingredientsTitle": "Ingrédients",
     "estimateNote": "Estimé d’après l’ordre sur l’étiquette et les pourcentages déclarés. La viande fraîche contient environ 70 % d’eau ; nous comparons donc ingrédients secs et frais sur la base de la matière sèche.",
-    "group": { "animal": "Animal", "fat": "Graisses et huiles", "plant": "Végétal", "other": "Additifs et autres" },
+    "group": {
+      "animal": "Animal",
+      "fat": "Graisses et huiles",
+      "plant": "Végétal",
+      "other": "Additifs et autres"
+    },
     "originalText": "Afficher le texte des ingrédients tel qu’imprimé",
     "originalLanguageNote": "Affiché dans la langue de l’emballage.",
     "noIngredients": "La liste d’ingrédients de cet aliment n’est pas encore disponible.",
@@ -354,7 +420,10 @@
     "calcium": "Calcium",
     "phosphorus": "Phosphore",
     "energy": "Énergie",
-    "kcal": { "label": "d’après l’étiquette", "calculated": "calculée avec l’équation FEDIAF/NRC" },
+    "kcal": {
+      "label": "d’après l’étiquette",
+      "calculated": "calculée avec l’équation FEDIAF/NRC"
+    },
     "estimated": "estimé",
     "estimatedNote": "Non indiqué sur l’étiquette ou calculé – une valeur typique pour ce type d’aliment a été utilisée.",
     "fediafTitle": "Comparé aux minimums FEDIAF",
@@ -564,9 +633,18 @@
     "activityLow": "Calme",
     "activityMod": "Normal",
     "activityHigh": "Très actif",
-    "activityLowHint": { "dog": "Moins d’1 heure de promenade par jour", "cat": "Dort beaucoup, uniquement à l’intérieur" },
-    "activityModHint": { "dog": "1 à 3 heures d’exercice par jour", "cat": "Jeux et déplacements normaux" },
-    "activityHighHint": { "dog": "Plus de 3 heures, chien de sport ou de travail", "cat": "Très actif, beaucoup dehors" },
+    "activityLowHint": {
+      "dog": "Moins d’1 heure de promenade par jour",
+      "cat": "Dort beaucoup, uniquement à l’intérieur"
+    },
+    "activityModHint": {
+      "dog": "1 à 3 heures d’exercice par jour",
+      "cat": "Jeux et déplacements normaux"
+    },
+    "activityHighHint": {
+      "dog": "Plus de 3 heures, chien de sport ou de travail",
+      "cat": "Très actif, beaucoup dehors"
+    },
     "condition": "Condition corporelle",
     "condUnder": "Trop maigre",
     "condUnderHint": "Côtes bien visibles",
@@ -598,7 +676,11 @@
     "previewAllergies": "Allergies",
     "previewEmpty": "Renseignez un nom et un poids pour voir un aperçu.",
     "none": "Aucune",
-    "stage": { "young": "En croissance (chiot / chaton)", "adult": "Adulte", "senior": "Senior" },
+    "stage": {
+      "young": "En croissance (chiot / chaton)",
+      "adult": "Adulte",
+      "senior": "Senior"
+    },
     "privacyNote": "Stocké uniquement dans ce navigateur sur cet appareil. Rien n’est envoyé à un serveur, et nous ne pouvons pas voir le profil de votre animal."
   },
   "blog": {
@@ -639,7 +721,9 @@
       },
       {
         "h": "1. Profil nutritionnel (35 points)",
-        "p": ["Nous convertissons l’analyse en matière sèche et en énergie (kcal) afin de comparer équitablement pâtée et croquettes. Si l’étiquette n’indique pas la valeur énergétique, nous la calculons avec l’équation publiée par la FEDIAF (basée sur le NRC 2006). Nous comparons ensuite aux FEDIAF Nutritional Guidelines (2021) :"],
+        "p": [
+          "Nous convertissons l’analyse en matière sèche et en énergie (kcal) afin de comparer équitablement pâtée et croquettes. Si l’étiquette n’indique pas la valeur énergétique, nous la calculons avec l’équation publiée par la FEDIAF (basée sur le NRC 2006). Nous comparons ensuite aux FEDIAF Nutritional Guidelines (2021) :"
+        ],
         "ul": [
           "**Protéines** – le minimum FEDIAF pour les chiens adultes est de 18 à 21 g pour 100 g de matière sèche (45 à 52 g pour 1 000 kcal), pour les chats adultes de 25 à 33 g (62,5 à 83 g pour 1 000 kcal). Les animaux en croissance ont besoin de plus. Les points augmentent au-dessus du minimum puis se stabilisent : plus de protéines n’est pas automatiquement mieux pour un chien en bonne santé.",
           "**Matières grasses** – minimum FEDIAF de 5,5 g pour 100 g de matière sèche pour les chiens adultes (8,5 g pour les chiots) et 9 g pour les chats. Une teneur très élevée est pénalisée, car elle favorise la prise de poids et peut déclencher une pancréatite.",
@@ -651,7 +735,9 @@
       },
       {
         "h": "2. Qualité des ingrédients (50 points)",
-        "p": ["Les ingrédients sont listés par poids décroissant *tel que mélangé* – y compris l’eau de la viande fraîche, qui représente environ 70 % de son poids. Nous estimons donc la part de chaque ingrédient d’après sa position et les pourcentages déclarés, et comparons sur la base de la matière sèche. C’est pourquoi un aliment qui commence par « poulet frais » n’est pas forcément riche en viande."],
+        "p": [
+          "Les ingrédients sont listés par poids décroissant *tel que mélangé* – y compris l’eau de la viande fraîche, qui représente environ 70 % de son poids. Nous estimons donc la part de chaque ingrédient d’après sa position et les pourcentages déclarés, et comparons sur la base de la matière sèche. C’est pourquoi un aliment qui commence par « poulet frais » n’est pas forcément riche en viande."
+        ],
         "ul": [
           "**Origine des protéines (12 points)** – la part estimée des protéines provenant d’ingrédients animaux plutôt que de concentrés végétaux comme le gluten ou la protéine de pois. Les chats ont besoin d’une part plus élevée que les chiens.",
           "**Part animale de la matière sèche (12 points)** – quelle part de la recette elle-même est d’origine animale.",
@@ -662,7 +748,9 @@
       },
       {
         "h": "3. Formule propre (15 points)",
-        "p": ["Nous partons de 15 points et retirons pour ce dont un animal n’a pas besoin :"],
+        "p": [
+          "Nous partons de 15 points et retirons pour ce dont un animal n’a pas besoin :"
+        ],
         "ul": [
           "**Sucre ajouté** (sucre, caramel, sirop) – aucun besoin nutritionnel ; les chats ne perçoivent même pas le goût sucré.",
           "**Colorants artificiels** – ils n’embellissent l’aliment que pour le propriétaire.",
@@ -672,27 +760,41 @@
       },
       {
         "h": "Ingrédients toxiques",
-        "p": ["Si un ingrédient est toxique pour l’espèce – par exemple l’oignon, le xylitol ou le chocolat, les raisins secs pour les chiens, l’ail ou le propylène glycol pour les chats – la note est plafonnée à 25, quoi qu’il y ait d’autre dans la recette."]
+        "p": [
+          "Si un ingrédient est toxique pour l’espèce – par exemple l’oignon, le xylitol ou le chocolat, les raisins secs pour les chiens, l’ail ou le propylène glycol pour les chats – la note est plafonnée à 25, quoi qu’il y ait d’autre dans la recette."
+        ]
       },
       {
         "h": "Chiens et chats sont notés différemment",
-        "p": ["Les chats sont des carnivores stricts aux besoins spécifiques (taurine, acide arachidonique, vitamine A préformée, besoin en protéines plus élevé), alors que les chiens sont plus flexibles. C’est pourquoi les pondérations pour les glucides et les protéines animales diffèrent selon l’espèce. Nous ne donnons aucun point pour « sans céréales » en tant que tel : les céréales ne sont pas nocives pour la plupart des animaux, et « sans céréales » n’est pas un label de qualité. Vous pouvez néanmoins filtrer dessus, par exemple en cas d’allergie au blé."]
+        "p": [
+          "Les chats sont des carnivores stricts aux besoins spécifiques (taurine, acide arachidonique, vitamine A préformée, besoin en protéines plus élevé), alors que les chiens sont plus flexibles. C’est pourquoi les pondérations pour les glucides et les protéines animales diffèrent selon l’espèce. Nous ne donnons aucun point pour « sans céréales » en tant que tel : les céréales ne sont pas nocives pour la plupart des animaux, et « sans céréales » n’est pas un label de qualité. Vous pouvez néanmoins filtrer dessus, par exemple en cas d’allergie au blé."
+        ]
       },
       {
         "h": "Ce qui n’est pas noté",
-        "p": ["Les aliments vétérinaires ou diététiques, les friandises, les compléments et les aliments complémentaires ne sont pas notés. Leur but est différent, une note générale serait trompeuse. Un aliment sans liste d’ingrédients ne peut pas être noté. Quand l’analyse manque, la partie nutritionnelle est une estimation prudente et nous affichons une fiabilité plus faible."]
+        "p": [
+          "Les aliments vétérinaires ou diététiques, les friandises, les compléments et les aliments complémentaires ne sont pas notés. Leur but est différent, une note générale serait trompeuse. Un aliment sans liste d’ingrédients ne peut pas être noté. Quand l’analyse manque, la partie nutritionnelle est une estimation prudente et nous affichons une fiabilité plus faible."
+        ]
       },
       {
         "h": "Le profil de votre animal",
-        "p": ["La note de base ne change jamais. Dans le profil de l’animal, nous ajoutons une adéquation personnelle de quelques points au plus, en plus ou en moins, pour ce que l’étiquette ne peut pas savoir : l’âge (aliment de croissance pour un adulte, ou l’inverse), un objectif de poids, la taille du chien, les problèmes urinaires du chat et un estomac sensible. Les calories quotidiennes suivent les tables énergétiques FEDIAF (par exemple 110 kcal par kg^0,75 pour un chien adulte moyen et 75 kcal par kg^0,67 pour un chat d’appartement stérilisé)."]
+        "p": [
+          "La note de base ne change jamais. Dans le profil de l’animal, nous ajoutons une adéquation personnelle de quelques points au plus, en plus ou en moins, pour ce que l’étiquette ne peut pas savoir : l’âge (aliment de croissance pour un adulte, ou l’inverse), un objectif de poids, la taille du chien, les problèmes urinaires du chat et un estomac sensible. Les calories quotidiennes suivent les tables énergétiques FEDIAF (par exemple 110 kcal par kg^0,75 pour un chien adulte moyen et 75 kcal par kg^0,67 pour un chat d’appartement stérilisé)."
+        ]
       },
       {
         "h": "Allergies",
-        "p": ["Dans le profil de l’animal, vous choisissez les ingrédients auxquels il réagit. Nous les reconnaissons tous dans les formulations d’étiquettes en néerlandais, anglais, allemand et français. Les aliments qui nomment un allergène sont toujours masqués. Des mentions vagues comme « viandes et sous-produits animaux », « céréales » ou « volaille » pourraient le contenir ; avec le réglage par défaut, ces aliments sont donc aussi masqués. Les graisses et huiles de cet animal, comme la graisse de poulet, comptent aussi, car elles peuvent contenir des traces de protéines.", "Les allergènes alimentaires les plus fréquents sont, chez le chien, le bœuf, les produits laitiers, le poulet et le blé, et chez le chat le bœuf, le poisson et le poulet (Mueller et al., 2016). Une allergie alimentaire ne peut être diagnostiquée que par un régime d’éviction avec votre vétérinaire."]
+        "p": [
+          "Dans le profil de l’animal, vous choisissez les ingrédients auxquels il réagit. Nous les reconnaissons tous dans les formulations d’étiquettes en néerlandais, anglais, allemand et français. Les aliments qui nomment un allergène sont toujours masqués. Des mentions vagues comme « viandes et sous-produits animaux », « céréales » ou « volaille » pourraient le contenir ; avec le réglage par défaut, ces aliments sont donc aussi masqués. Les graisses et huiles de cet animal, comme la graisse de poulet, comptent aussi, car elles peuvent contenir des traces de protéines.",
+          "Les allergènes alimentaires les plus fréquents sont, chez le chien, le bœuf, les produits laitiers, le poulet et le blé, et chez le chat le bœuf, le poisson et le poulet (Mueller et al., 2016). Une allergie alimentaire ne peut être diagnostiquée que par un régime d’éviction avec votre vétérinaire."
+        ]
       },
       {
         "h": "Données, indépendance et erreurs",
-        "p": ["Les données produits proviennent d’informations produits publiques et de fabricants qui soumettent leurs produits. Nous vérifions toujours les soumissions avant publication, et la même formule s’applique à chaque aliment – aucune marque ne peut influencer sa note.", "Une erreur ? Utilisez le lien « Signaler une correction » sur la page produit. Nous corrigeons rapidement."]
+        "p": [
+          "Les données produits proviennent d’informations produits publiques et de fabricants qui soumettent leurs produits. Nous vérifions toujours les soumissions avant publication, et la même formule s’applique à chaque aliment – aucune marque ne peut influencer sa note.",
+          "Une erreur ? Utilisez le lien « Signaler une correction » sur la page produit. Nous corrigeons rapidement."
+        ]
       }
     ],
     "refsTitle": "Sources scientifiques",
@@ -797,7 +899,10 @@
     "errorTitle": "Nous n’avons pas pu envoyer votre message",
     "errorText": "Un problème est survenu de notre côté. Vous pouvez toujours nous joindre par e-mail :",
     "errorMail": "Écrire à {email}",
-    "err": { "required": "Ce champ est obligatoire.", "invalid": "Cette valeur n’est pas valide." }
+    "err": {
+      "required": "Ce champ est obligatoire.",
+      "invalid": "Cette valeur n’est pas valide."
+    }
   },
   "contact": {
     "metaTitle": "Contact",
@@ -824,11 +929,15 @@
       },
       {
         "h": "Comment nous sommes financés",
-        "p": ["ScanABowl est un projet indépendant et entièrement gratuit. Les marques ne peuvent pas payer pour obtenir une meilleure note ou un meilleur classement."]
+        "p": [
+          "ScanABowl est un projet indépendant et entièrement gratuit. Les marques ne peuvent pas payer pour obtenir une meilleure note ou un meilleur classement."
+        ]
       },
       {
         "h": "Participez",
-        "p": ["L’aliment de votre animal est absent ? [Proposez-le](/{lang}/suggest). Vous fabriquez des aliments pour animaux ? [Ajoutez vos produits](/{lang}/brands). Une erreur ? Signalez-la via la [page contact](/{lang}/contact)."]
+        "p": [
+          "L’aliment de votre animal est absent ? [Proposez-le](/{lang}/suggest). Vous fabriquez des aliments pour animaux ? [Ajoutez vos produits](/{lang}/brands). Une erreur ? Signalez-la via la [page contact](/{lang}/contact)."
+        ]
       }
     ]
   },
@@ -845,15 +954,23 @@
     "sections": [
       {
         "h": "Le profil de votre animal",
-        "p": ["Le profil de votre animal (nom, âge, poids, allergies) est stocké uniquement dans votre navigateur (stockage local) sur votre propre appareil. Il n’est jamais envoyé à nos serveurs, nous ne pouvons donc pas le voir. Effacer les données de votre navigateur le supprime."]
+        "p": [
+          "Le profil de votre animal (nom, âge, poids, allergies) est stocké uniquement dans votre navigateur (stockage local) sur votre propre appareil. Il n’est jamais envoyé à nos serveurs, nous ne pouvons donc pas le voir. Effacer les données de votre navigateur le supprime."
+        ]
       },
       {
         "h": "Formulaires",
-        "p": ["Si vous envoyez une proposition, une correction, un message de contact ou une soumission de marque, nous recevons les informations que vous saisissez (y compris votre adresse e-mail, si vous la donnez). Nous ne les utilisons que pour examiner votre envoi et vous répondre. Les informations produit que vous soumettez peuvent être publiées sur le site après vérification ; les données personnelles ne le sont pas.", "Les photos que vous joignez nous parviennent en pièce jointe par e-mail. Nous les utilisons pour reprendre les informations du produit. Nous ne publions la photo du recto comme photo du produit qu’avec votre accord. Photographiez uniquement l’emballage, pas de personnes."]
+        "p": [
+          "Si vous envoyez une proposition, une correction, un message de contact ou une soumission de marque, nous recevons les informations que vous saisissez (y compris votre adresse e-mail, si vous la donnez). Nous ne les utilisons que pour examiner votre envoi et vous répondre. Les informations produit que vous soumettez peuvent être publiées sur le site après vérification ; les données personnelles ne le sont pas.",
+          "Les photos que vous joignez nous parviennent en pièce jointe par e-mail. Nous les utilisons pour reprendre les informations du produit. Nous ne publions la photo du recto comme photo du produit qu’avec votre accord. Photographiez uniquement l’emballage, pas de personnes."
+        ]
       },
       {
         "h": "Cookies et suivi",
-        "p": ["Nous n'utilisons aucun cookie publicitaire ou de suivi. Nous enregistrons un petit cookie fonctionnel (la langue choisie, pendant un an) et des éléments de stockage local pour le profil de votre animal et votre liste de comparaison. Comme ils sont strictement fonctionnels, aucune bannière cookies n'est nécessaire.", "Pour savoir quelles pages sont consultées et quels aliments sont recherchés sans être trouvés, nous utilisons **Vercel Web Analytics**. Cet outil fonctionne sans cookies et ne relie rien à votre personne : les visiteurs sont seulement comptés avec un code anonyme supprimé après 24 heures. Nous voyons des totaux, comme les visites par page, le pays et la région, le navigateur et le type d'appareil. Nous n'enregistrons pas les recherches, sauf les termes et codes-barres qui n'ont donné aucun résultat : cela nous indique quels aliments ajouter."]
+        "p": [
+          "Nous n'utilisons aucun cookie publicitaire ou de suivi. Nous enregistrons un petit cookie fonctionnel (la langue choisie, pendant un an) et des éléments de stockage local pour le profil de votre animal et votre liste de comparaison. Comme ils sont strictement fonctionnels, aucune bannière cookies n'est nécessaire.",
+          "Pour savoir quelles pages sont consultées et quels aliments sont recherchés sans être trouvés, nous utilisons **Vercel Web Analytics**. Cet outil fonctionne sans cookies et ne relie rien à votre personne : les visiteurs sont seulement comptés avec un code anonyme supprimé après 24 heures. Nous voyons des totaux, comme les visites par page, le pays et la région, le navigateur et le type d'appareil. Nous n'enregistrons pas les recherches, sauf les termes et codes-barres qui n'ont donné aucun résultat : cela nous indique quels aliments ajouter."
+        ]
       },
       {
         "h": "Prestataires",
@@ -868,11 +985,15 @@
       },
       {
         "h": "Durée de conservation",
-        "p": ["Nous ne conservons les messages que le temps nécessaire à leur traitement, et pas plus de deux ans, sauf obligation légale contraire."]
+        "p": [
+          "Nous ne conservons les messages que le temps nécessaire à leur traitement, et pas plus de deux ans, sauf obligation légale contraire."
+        ]
       },
       {
         "h": "Vos droits",
-        "p": ["Conformément au RGPD, vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur suppression, et vous opposer à leur utilisation. Écrivez-nous à l’adresse ci-dessous. Vous pouvez aussi déposer une plainte auprès de l’autorité néerlandaise de protection des données (Autoriteit Persoonsgegevens)."]
+        "p": [
+          "Conformément au RGPD, vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur suppression, et vous opposer à leur utilisation. Écrivez-nous à l’adresse ci-dessous. Vous pouvez aussi déposer une plainte auprès de l’autorité néerlandaise de protection des données (Autoriteit Persoonsgegevens)."
+        ]
       }
     ]
   },
@@ -884,27 +1005,39 @@
     "sections": [
       {
         "h": "Information, pas un conseil",
-        "p": ["ScanABowl fournit des informations générales sur les aliments pour animaux. Les notes et commentaires ne constituent pas un avis vétérinaire et ne remplacent pas une consultation chez votre vétérinaire. Consultez toujours un vétérinaire avant de modifier l’alimentation d’un animal atteint d’une maladie."]
+        "p": [
+          "ScanABowl fournit des informations générales sur les aliments pour animaux. Les notes et commentaires ne constituent pas un avis vétérinaire et ne remplacent pas une consultation chez votre vétérinaire. Consultez toujours un vétérinaire avant de modifier l’alimentation d’un animal atteint d’une maladie."
+        ]
       },
       {
         "h": "Exactitude",
-        "p": ["Nous faisons de notre mieux pour que les données soient correctes, mais les recettes changent et les informations d’étiquette peuvent être incomplètes ou erronées. La note reflète les informations dont nous disposons. Vérifiez toujours l’emballage avant d’acheter ou de nourrir. Nous ne garantissons pas que les informations soient complètes, actuelles ou exemptes d’erreurs."]
+        "p": [
+          "Nous faisons de notre mieux pour que les données soient correctes, mais les recettes changent et les informations d’étiquette peuvent être incomplètes ou erronées. La note reflète les informations dont nous disposons. Vérifiez toujours l’emballage avant d’acheter ou de nourrir. Nous ne garantissons pas que les informations soient complètes, actuelles ou exemptes d’erreurs."
+        ]
       },
       {
         "h": "Liens vers des tiers et boutiques",
-        "p": ["Les liens vers zooplus, bol.com et d’autres sites sont fournis par commodité. Les prix, le stock et la livraison sont déterminés par la boutique. Tout achat est un contrat entre vous et la boutique ; ScanABowl n’y est pas partie."]
+        "p": [
+          "Les liens vers zooplus, bol.com et d’autres sites sont fournis par commodité. Les prix, le stock et la livraison sont déterminés par la boutique. Tout achat est un contrat entre vous et la boutique ; ScanABowl n’y est pas partie."
+        ]
       },
       {
         "h": "Informations soumises",
-        "p": ["Si vous soumettez des informations produit en tant qu’entreprise, vous confirmez y être autorisé(e) et qu’elles sont exactes. Vous accordez à ScanABowl le droit de publier et de noter ces informations. Une soumission ne garantit ni la publication ni une note particulière."]
+        "p": [
+          "Si vous soumettez des informations produit en tant qu’entreprise, vous confirmez y être autorisé(e) et qu’elles sont exactes. Vous accordez à ScanABowl le droit de publier et de noter ces informations. Une soumission ne garantit ni la publication ni une note particulière."
+        ]
       },
       {
         "h": "Propriété intellectuelle",
-        "p": ["Le design, les textes, la méthode de notation et le logiciel de ScanABowl sont protégés. Vous pouvez partager des liens et de courtes citations avec mention de la source. La copie massive de la base de données n’est pas autorisée sans permission."]
+        "p": [
+          "Le design, les textes, la méthode de notation et le logiciel de ScanABowl sont protégés. Vous pouvez partager des liens et de courtes citations avec mention de la source. La copie massive de la base de données n’est pas autorisée sans permission."
+        ]
       },
       {
         "h": "Responsabilité et droit applicable",
-        "p": ["Dans la mesure permise par la loi, ScanABowl n’est pas responsable des dommages résultant de l’utilisation de ce site ou de la confiance accordée à son contenu. Le droit néerlandais s’applique et les litiges sont portés devant le tribunal néerlandais compétent."]
+        "p": [
+          "Dans la mesure permise par la loi, ScanABowl n’est pas responsable des dommages résultant de l’utilisation de ce site ou de la confiance accordée à son contenu. Le droit néerlandais s’applique et les litiges sont portés devant le tribunal néerlandais compétent."
+        ]
       }
     ]
   },

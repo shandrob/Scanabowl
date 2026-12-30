@@ -125,7 +125,7 @@ export function PetManager() {
     }
   };
 
-  const wetPresets = draft.species === "cat" ? [0, 85, 100, 170] : [0, 100, 200, 400];
+  const wetPresets = draft.species === "cat" ? [0, 40, 85, 100, 170] : [0, 100, 200, 400];
 
   const set = <K extends keyof PetProfile>(key: K, value: PetProfile[K]) => setEdit({ ...draft, [key]: value });
   const setSpecies = (sp: Species) =>
@@ -354,7 +354,7 @@ export function PetManager() {
           {draft.preferredType !== "wet" && (
             <div>
               <span className={labelCls}>{t("pet.mixedWetLabel")}</span>
-              <div className="grid grid-cols-4 gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 {wetPresets.map((g) => {
                   const activeWet = (draft.wetGramsPerDay ?? 0) === g;
                   return (
@@ -362,18 +362,36 @@ export function PetManager() {
                       key={g}
                       type="button"
                       onClick={() => set("wetGramsPerDay", g === 0 ? undefined : g)}
-                      className={`rounded-xl border px-3 py-2 font-sans text-sm font-semibold tabular-nums transition ${
+                      className={`rounded-md border px-3 py-2 font-sans text-sm font-semibold tabular-nums transition ${
                         activeWet
-                          ? "border-brand bg-brand-soft text-brand-deep ring-2 ring-brand/25"
-                          : "border-line bg-paper text-ink-soft hover:border-brand/40"
+                          ? "border-brand bg-brand text-[#F7F4EA]"
+                          : "border-line bg-paper text-ink-soft hover:border-brand/50 hover:text-ink"
                       }`}
                     >
                       {g === 0 ? t("order.mixedOff") : `${g} g`}
                     </button>
                   );
                 })}
+                <div className="relative inline-flex items-center">
+                  <input
+                    type="number"
+                    min={0}
+                    max={2000}
+                    step={5}
+                    inputMode="numeric"
+                    aria-label={t("pet.mixedWetLabel")}
+                    placeholder="40"
+                    value={draft.wetGramsPerDay ?? ""}
+                    onChange={(e) => {
+                      const v = Number(e.target.value);
+                      set("wetGramsPerDay", Number.isFinite(v) && v > 0 ? Math.min(2000, Math.round(v)) : undefined);
+                    }}
+                    className="h-10 w-24 rounded-md border border-line bg-paper pl-3 pr-7 font-sans text-sm font-semibold tabular-nums text-ink focus:border-brand focus:outline-none"
+                  />
+                  <span className="pointer-events-none absolute right-2.5 font-sans text-xs font-semibold text-ink-faint">g</span>
+                </div>
               </div>
-              <p className="mt-1 text-xs text-ink-faint">{t("pet.mixedWetHint")}</p>
+              <p className="mt-1.5 text-xs text-ink-faint">{t("pet.mixedWetHint")}</p>
             </div>
           )}
           <div>

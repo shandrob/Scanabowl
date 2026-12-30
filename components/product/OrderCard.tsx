@@ -160,7 +160,7 @@ function OrderCardBody({
     }
   }
 
-  const wetPresets = species === "cat" ? [0, 85, 100, 170] : [0, 100, 200, 400];
+  const wetPresets = species === "cat" ? [0, 40, 85, 100, 170] : [0, 100, 200, 400];
   const daysPerPack =
     dailyGrams && dailyGrams > 0 && gramsInPack && gramsInPack > 0 ? Math.max(1, Math.round(gramsInPack / dailyGrams)) : null;
   const costPerDay =
@@ -263,22 +263,40 @@ function OrderCardBody({
               <span className="block font-sans text-xs font-medium text-ink">
                 {t(foodType === "wet" ? "order.mixedWetLabel" : "order.mixedDryLabel")}
               </span>
-              <div className="mt-1.5 grid grid-cols-4 gap-1.5">
+              <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
                 {wetPresets.map((g) => (
                   <button
                     key={g}
                     type="button"
                     aria-pressed={wetGrams === g}
                     onClick={() => setWetGrams(g)}
-                    className={`rounded-lg px-2 py-1.5 font-sans text-xs font-semibold tabular-nums transition ${
+                    className={`rounded-md px-2.5 py-1.5 font-sans text-xs font-semibold tabular-nums transition ${
                       wetGrams === g
-                        ? "bg-brand text-white shadow-sm"
-                        : "border border-[#E2DDD5] bg-paper text-ink-soft hover:border-brand-mid hover:text-ink"
+                        ? "bg-brand text-[#F7F4EA]"
+                        : "border border-line bg-paper text-ink-soft hover:border-brand hover:text-ink"
                     }`}
                   >
                     {g === 0 ? t("order.mixedOff") : `${g} g`}
                   </button>
                 ))}
+                <div className="relative inline-flex items-center">
+                  <input
+                    type="number"
+                    min={0}
+                    max={2000}
+                    step={5}
+                    inputMode="numeric"
+                    aria-label={t(foodType === "wet" ? "order.mixedWetLabel" : "order.mixedDryLabel")}
+                    value={wetGrams > 0 ? wetGrams : ""}
+                    placeholder="40"
+                    onChange={(e) => {
+                      const v = Number(e.target.value);
+                      setWetGrams(Number.isFinite(v) && v > 0 ? Math.min(2000, Math.round(v)) : 0);
+                    }}
+                    className="h-8 w-20 rounded-md border border-line bg-paper pl-2.5 pr-6 font-sans text-xs font-semibold tabular-nums text-ink focus:border-brand focus:outline-none"
+                  />
+                  <span className="pointer-events-none absolute right-2 font-sans text-[11px] font-semibold text-ink-faint">g</span>
+                </div>
               </div>
             </div>
 

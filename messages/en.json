@@ -48,9 +48,27 @@
     "showMore": "Show {count} more",
     "breadcrumb": "Breadcrumb"
   },
-  "type": { "dry": "Dry food", "wet": "Wet food", "frozen": "Frozen / raw", "semi": "Semi-moist", "other": "Other" },
-  "stage": { "youngDog": "Puppy / junior", "youngCat": "Kitten / junior", "adult": "Adult", "senior": "Senior", "all": "All life stages" },
-  "category": { "complete": "Complete food", "complementary": "Complementary food", "treat": "Treat / snack", "supplement": "Supplement", "veterinary": "Veterinary diet" },
+  "type": {
+    "dry": "Dry food",
+    "wet": "Wet food",
+    "frozen": "Frozen / raw",
+    "semi": "Semi-moist",
+    "other": "Other"
+  },
+  "stage": {
+    "youngDog": "Puppy / junior",
+    "youngCat": "Kitten / junior",
+    "adult": "Adult",
+    "senior": "Senior",
+    "all": "All life stages"
+  },
+  "category": {
+    "complete": "Complete food",
+    "complementary": "Complementary food",
+    "treat": "Treat / snack",
+    "supplement": "Supplement",
+    "veterinary": "Veterinary diet"
+  },
   "grade": {
     "A": "Excellent",
     "B": "Good",
@@ -74,7 +92,11 @@
     "aria": "Score {score} out of 100, rated {grade}",
     "none": "No score",
     "notScoredShort": "Not scored",
-    "pillars": { "nutrition": "Nutrient profile", "ingredients": "Ingredient quality", "formulation": "Clean formulation" }
+    "pillars": {
+      "nutrition": "Nutrient profile",
+      "ingredients": "Ingredient quality",
+      "formulation": "Clean formulation"
+    }
   },
   "allergen": {
     "beef": "Beef",
@@ -207,7 +229,42 @@
         "q": "How does the allergy filter work?",
         "a": "Choose your pet’s allergens in the pet profile. Foods that list them are hidden. By default we also hide foods with vague wording such as “meat and animal derivatives”, because these can hide the ingredient your pet reacts to."
       }
-    ]
+    ],
+    "v2": {
+      "heroLeft1": "KNOW",
+      "heroLeft2": "WHAT’S",
+      "heroRight1": "IN THE",
+      "heroRight2": "BOWL",
+      "heroCount": "{total} foods listed. {scored} fully scored.",
+      "ledgerTitle": "Live score examples from the database",
+      "ledgerAll": "Browse all {scored} scored foods",
+      "dmWetCaption": "Wet food · ~80% moisture",
+      "dmDryCaption": "Dry kibble · ~8% moisture",
+      "dmTitle": "The label says 10%. The bowl says 50%.",
+      "dmBody": "Wet food looks low in protein on the tin only because most of its weight is water. ScanABowl strips moisture from every guaranteed analysis so you compare real nutrition on a dry-matter basis.",
+      "dmLink": "How we calculate scores",
+      "dmWetFact": "10% protein at 80% moisture = **50% dry matter**.",
+      "dmDryFact": "30% protein at 8% moisture = **32.6% dry matter**.",
+      "answersTitle": "One food, four answers",
+      "tabNutrition": "Nutrition",
+      "tabIngredients": "Ingredients",
+      "tabPortion": "Daily portion",
+      "tabCost": "Cost per day",
+      "ansNutritionHead": "Dry-matter protein · Score {score}/100",
+      "ansNutritionBody": "{fat} fat (dry matter) and {kcal} kcal per 100 g. Evaluated against FEDIAF guidelines.",
+      "ansIngredientsHead": "Checked for transparent labelling",
+      "ansIngredientsBody": "Named animal proteins score higher than vague category derivatives or artificial additives.",
+      "ansPortionHead": "Example for an adult cat (3.2 kg)",
+      "ansPortionBody": "Calculated from metabolic weight, activity, body condition, and mixed wet food (including 40 g).",
+      "ansCostHead": "True cost per day, not per bag",
+      "ansCostBody": "A pricier bag with higher nutrient density often costs less per day than cheap filler-heavy food.",
+      "openBreakdown": "Open full breakdown",
+      "petBandTitle": "Same food. Different pet. Different portion.",
+      "petBandCta": "Build your pet’s profile",
+      "petEx1Sub": "Adult cat · 3.2 kg · underweight (+20%)",
+      "petEx2Sub": "Adult cat · 4.8 kg · neutered · ideal",
+      "day": "day"
+    }
   },
   "finder": {
     "without": "Without",
@@ -257,7 +314,11 @@
     "emptyTitle": "No foods match these filters",
     "emptyText": "Try removing a filter or searching for something else.",
     "suggestMissing": "Can’t find your food? Tell us about it →",
-    "error": "The food list could not be loaded. Please check your connection and reload the page."
+    "error": "The food list could not be loaded. Please check your connection and reload the page.",
+    "colPack": "Pack",
+    "colFood": "Brand & food",
+    "colScale": "Score scale",
+    "colScore": "Score"
   },
   "product": {
     "legendVague": "Vaguely named: you can't see exactly what is in it",
@@ -288,7 +349,12 @@
     "nothingBad": "No weak points were found.",
     "ingredientsTitle": "Ingredients",
     "estimateNote": "Estimated from the order on the label and declared percentages. Fresh meat is about 70% water, so dried and fresh ingredients are compared on a dry-matter basis.",
-    "group": { "animal": "Animal", "fat": "Fats & oils", "plant": "Plants", "other": "Additives & other" },
+    "group": {
+      "animal": "Animal",
+      "fat": "Fats & oils",
+      "plant": "Plants",
+      "other": "Additives & other"
+    },
     "originalText": "Show the ingredient text as printed",
     "originalLanguageNote": "Shown in the language of the pack.",
     "noIngredients": "The ingredient list of this food is not available yet.",
@@ -354,7 +420,10 @@
     "calcium": "Calcium",
     "phosphorus": "Phosphorus",
     "energy": "Energy",
-    "kcal": { "label": "from the label", "calculated": "calculated with the FEDIAF/NRC equation" },
+    "kcal": {
+      "label": "from the label",
+      "calculated": "calculated with the FEDIAF/NRC equation"
+    },
     "estimated": "estimated",
     "estimatedNote": "Not printed on the label or calculated – a typical value for this type of food was used.",
     "fediafTitle": "Compared with FEDIAF minimums",
@@ -564,9 +633,18 @@
     "activityLow": "Calm",
     "activityMod": "Normal",
     "activityHigh": "Very active",
-    "activityLowHint": { "dog": "Under 1 hour of walking a day", "cat": "Mostly sleeps, strictly indoors" },
-    "activityModHint": { "dog": "1–3 hours of exercise a day", "cat": "Normal play and roaming" },
-    "activityHighHint": { "dog": "3+ hours, sport or working dog", "cat": "Very active, lots of outdoor time" },
+    "activityLowHint": {
+      "dog": "Under 1 hour of walking a day",
+      "cat": "Mostly sleeps, strictly indoors"
+    },
+    "activityModHint": {
+      "dog": "1–3 hours of exercise a day",
+      "cat": "Normal play and roaming"
+    },
+    "activityHighHint": {
+      "dog": "3+ hours, sport or working dog",
+      "cat": "Very active, lots of outdoor time"
+    },
     "condition": "Body condition",
     "condUnder": "Too thin",
     "condUnderHint": "Ribs clearly visible",
@@ -598,7 +676,11 @@
     "previewAllergies": "Allergies",
     "previewEmpty": "Fill in a name and weight to see a preview.",
     "none": "None",
-    "stage": { "young": "Growing (puppy / kitten)", "adult": "Adult", "senior": "Senior" },
+    "stage": {
+      "young": "Growing (puppy / kitten)",
+      "adult": "Adult",
+      "senior": "Senior"
+    },
     "privacyNote": "Stored only in this browser on this device. Nothing is sent to a server, and we cannot see your pet’s profile."
   },
   "blog": {
@@ -639,7 +721,9 @@
       },
       {
         "h": "1. Nutrient profile (35 points)",
-        "p": ["We convert the analysis to dry matter and to energy (kcal), so wet and dry foods can be compared fairly. If the label gives no energy value, we calculate it with the equation published by FEDIAF (based on NRC 2006). We then compare with the FEDIAF Nutritional Guidelines (2021):"],
+        "p": [
+          "We convert the analysis to dry matter and to energy (kcal), so wet and dry foods can be compared fairly. If the label gives no energy value, we calculate it with the equation published by FEDIAF (based on NRC 2006). We then compare with the FEDIAF Nutritional Guidelines (2021):"
+        ],
         "ul": [
           "**Protein** – the FEDIAF minimum for adult dogs is 18–21 g per 100 g dry matter (45–52 g per 1,000 kcal), for adult cats 25–33 g (62.5–83 g per 1,000 kcal). Growing animals need more. Points rise above the minimum and then level off: more protein is not automatically better for a healthy dog.",
           "**Fat** – FEDIAF minimum 5.5 g per 100 g dry matter for adult dogs (8.5 g for puppies) and 9 g for cats. Very high fat is penalised, as it promotes weight gain and can trigger pancreatitis.",
@@ -651,7 +735,9 @@
       },
       {
         "h": "2. Ingredient quality (50 points)",
-        "p": ["Ingredients are listed in descending order of weight *as mixed* – including the water in fresh meat, which makes up about 70% of its weight. So we estimate the share of each ingredient from its position and declared percentages, and compare on a dry-matter basis. That is why a food that starts with “fresh chicken” is not necessarily a meat-heavy food."],
+        "p": [
+          "Ingredients are listed in descending order of weight *as mixed* – including the water in fresh meat, which makes up about 70% of its weight. So we estimate the share of each ingredient from its position and declared percentages, and compare on a dry-matter basis. That is why a food that starts with “fresh chicken” is not necessarily a meat-heavy food."
+        ],
         "ul": [
           "**Protein origin (12 points)** – the estimated share of the food’s protein that comes from animal ingredients rather than plant concentrates such as gluten or pea protein. Cats need a higher share than dogs.",
           "**Animal share of the dry matter (12 points)** – how much of the recipe itself is animal-derived.",
@@ -662,7 +748,9 @@
       },
       {
         "h": "3. Clean formulation (15 points)",
-        "p": ["We start at 15 points and deduct for things a pet does not need:"],
+        "p": [
+          "We start at 15 points and deduct for things a pet does not need:"
+        ],
         "ul": [
           "**Added sugar** (sugar, caramel, syrup) – no nutritional need; cats cannot even taste sweetness.",
           "**Artificial colourants** – they only make the food look better to the owner.",
@@ -672,27 +760,41 @@
       },
       {
         "h": "Toxic ingredients",
-        "p": ["If an ingredient is toxic for the species – for example onion, xylitol or chocolate, raisins for dogs, garlic or propylene glycol for cats – the score is capped at 25, whatever else is in the recipe."]
+        "p": [
+          "If an ingredient is toxic for the species – for example onion, xylitol or chocolate, raisins for dogs, garlic or propylene glycol for cats – the score is capped at 25, whatever else is in the recipe."
+        ]
       },
       {
         "h": "Dogs and cats are scored differently",
-        "p": ["Cats are obligate carnivores with specific needs (taurine, arachidonic acid, preformed vitamin A, a higher protein requirement), while dogs are more flexible. That is why the weights for carbohydrates and animal protein differ per species. We give no points for “grain-free” as such: grains are not harmful for most pets, and grain-free is not a quality mark. We do let you filter on it, for example for wheat allergies."]
+        "p": [
+          "Cats are obligate carnivores with specific needs (taurine, arachidonic acid, preformed vitamin A, a higher protein requirement), while dogs are more flexible. That is why the weights for carbohydrates and animal protein differ per species. We give no points for “grain-free” as such: grains are not harmful for most pets, and grain-free is not a quality mark. We do let you filter on it, for example for wheat allergies."
+        ]
       },
       {
         "h": "What is not scored",
-        "p": ["Veterinary and prescription diets, treats, supplements and complementary foods are not scored. Their purpose is different, so a general score would mislead. Foods without an ingredient list cannot be scored. When the analysis is missing, the nutrient part is a cautious estimate and we show a lower reliability."]
+        "p": [
+          "Veterinary and prescription diets, treats, supplements and complementary foods are not scored. Their purpose is different, so a general score would mislead. Foods without an ingredient list cannot be scored. When the analysis is missing, the nutrient part is a cautious estimate and we show a lower reliability."
+        ]
       },
       {
         "h": "Your pet’s profile",
-        "p": ["The base score never changes. In your pet’s profile we add a personal match of at most a few points up or down for what the label cannot know: life stage (a growth food for an adult pet, or the other way round), a weight goal, dog size, urinary problems in cats and a sensitive stomach. Daily calories follow the FEDIAF energy tables (for example 110 kcal per kg^0.75 for an average adult dog, and 75 kcal per kg^0.67 for a neutered indoor cat)."]
+        "p": [
+          "The base score never changes. In your pet’s profile we add a personal match of at most a few points up or down for what the label cannot know: life stage (a growth food for an adult pet, or the other way round), a weight goal, dog size, urinary problems in cats and a sensitive stomach. Daily calories follow the FEDIAF energy tables (for example 110 kcal per kg^0.75 for an average adult dog, and 75 kcal per kg^0.67 for a neutered indoor cat)."
+        ]
       },
       {
         "h": "Allergies",
-        "p": ["In the pet profile you choose the ingredients your pet reacts to. We recognise each of them in Dutch, English, German and French label wording. Foods that name an allergen are always hidden. Vague wording such as “meat and animal derivatives”, “cereals” or “poultry” could contain it, so with the default setting those foods are hidden too. Fats and oils from that animal, such as chicken fat, count as well, because they can carry traces of protein.", "The most common food allergens are, for dogs, beef, dairy, chicken and wheat, and for cats beef, fish and chicken (Mueller et al., 2016). A food allergy can only be diagnosed by an elimination diet with your vet."]
+        "p": [
+          "In the pet profile you choose the ingredients your pet reacts to. We recognise each of them in Dutch, English, German and French label wording. Foods that name an allergen are always hidden. Vague wording such as “meat and animal derivatives”, “cereals” or “poultry” could contain it, so with the default setting those foods are hidden too. Fats and oils from that animal, such as chicken fat, count as well, because they can carry traces of protein.",
+          "The most common food allergens are, for dogs, beef, dairy, chicken and wheat, and for cats beef, fish and chicken (Mueller et al., 2016). A food allergy can only be diagnosed by an elimination diet with your vet."
+        ]
       },
       {
         "h": "Data, independence and errors",
-        "p": ["Product data comes from public product information and from manufacturers who submit their products. We always check submissions before they are published, and the same formula is applied to every food – no brand can influence its score.", "Spotted an error? Use the “Report a correction” link on the product page. We fix mistakes quickly."]
+        "p": [
+          "Product data comes from public product information and from manufacturers who submit their products. We always check submissions before they are published, and the same formula is applied to every food – no brand can influence its score.",
+          "Spotted an error? Use the “Report a correction” link on the product page. We fix mistakes quickly."
+        ]
       }
     ],
     "refsTitle": "Scientific sources",
@@ -797,7 +899,10 @@
     "errorTitle": "We could not send your message",
     "errorText": "Something went wrong on our side. You can still reach us by email:",
     "errorMail": "Email {email}",
-    "err": { "required": "This field is required.", "invalid": "This value is not valid." }
+    "err": {
+      "required": "This field is required.",
+      "invalid": "This value is not valid."
+    }
   },
   "contact": {
     "metaTitle": "Contact",
@@ -824,11 +929,15 @@
       },
       {
         "h": "How we are funded",
-        "p": ["ScanABowl is an independent project and is completely free to use. Brands cannot pay for a better score or placement."]
+        "p": [
+          "ScanABowl is an independent project and is completely free to use. Brands cannot pay for a better score or placement."
+        ]
       },
       {
         "h": "Get involved",
-        "p": ["Is your pet’s food missing? [Suggest it](/{lang}/suggest). Do you make pet food? [Add your products](/{lang}/brands). Found a mistake? Tell us via the [contact page](/{lang}/contact)."]
+        "p": [
+          "Is your pet’s food missing? [Suggest it](/{lang}/suggest). Do you make pet food? [Add your products](/{lang}/brands). Found a mistake? Tell us via the [contact page](/{lang}/contact)."
+        ]
       }
     ]
   },
@@ -845,15 +954,23 @@
     "sections": [
       {
         "h": "Your pet’s profile",
-        "p": ["The profile of your pet (name, age, weight, allergies) is stored only in your browser (local storage) on your own device. It is never sent to our servers, so we cannot see it. Clearing your browser data deletes it."]
+        "p": [
+          "The profile of your pet (name, age, weight, allergies) is stored only in your browser (local storage) on your own device. It is never sent to our servers, so we cannot see it. Clearing your browser data deletes it."
+        ]
       },
       {
         "h": "Forms",
-        "p": ["If you send a suggestion, correction, contact message or brand submission, we receive the information you enter (including your email address, if you give it). We use it only to review your submission and to reply to you. Product information you submit may be published on the site after we have checked it; personal details are not.", "Photos you attach arrive as attachments in our e-mail. We use them to copy the product information. We only publish the photo of the front as a product photo if you give permission. Please photograph only the pack, not people."]
+        "p": [
+          "If you send a suggestion, correction, contact message or brand submission, we receive the information you enter (including your email address, if you give it). We use it only to review your submission and to reply to you. Product information you submit may be published on the site after we have checked it; personal details are not.",
+          "Photos you attach arrive as attachments in our e-mail. We use them to copy the product information. We only publish the photo of the front as a product photo if you give permission. Please photograph only the pack, not people."
+        ]
       },
       {
         "h": "Cookies and tracking",
-        "p": ["We use no advertising or tracking cookies. We store one small functional cookie (your chosen language, for one year) and local-storage items for your pet profile and your comparison list. Because these are strictly functional, no cookie banner is needed.", "To see which pages are visited and which foods people search for but cannot find, we use **Vercel Web Analytics**. It works without cookies and links nothing to you as a person: visitors are only counted with an anonymous code that is discarded after 24 hours. We see totals, such as visits per page, country and region, browser and type of device. We do not store searches, except search terms and barcodes that found nothing: that tells us which foods to add."]
+        "p": [
+          "We use no advertising or tracking cookies. We store one small functional cookie (your chosen language, for one year) and local-storage items for your pet profile and your comparison list. Because these are strictly functional, no cookie banner is needed.",
+          "To see which pages are visited and which foods people search for but cannot find, we use **Vercel Web Analytics**. It works without cookies and links nothing to you as a person: visitors are only counted with an anonymous code that is discarded after 24 hours. We see totals, such as visits per page, country and region, browser and type of device. We do not store searches, except search terms and barcodes that found nothing: that tells us which foods to add."
+        ]
       },
       {
         "h": "Service providers",
@@ -868,11 +985,15 @@
       },
       {
         "h": "Retention",
-        "p": ["We keep messages only as long as needed to handle them, and no longer than two years unless the law requires otherwise."]
+        "p": [
+          "We keep messages only as long as needed to handle them, and no longer than two years unless the law requires otherwise."
+        ]
       },
       {
         "h": "Your rights",
-        "p": ["Under the GDPR you may ask us for access to, correction or deletion of your personal data, and object to its use. Email us at the address below. You can also complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)."]
+        "p": [
+          "Under the GDPR you may ask us for access to, correction or deletion of your personal data, and object to its use. Email us at the address below. You can also complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)."
+        ]
       }
     ]
   },
@@ -884,27 +1005,39 @@
     "sections": [
       {
         "h": "Information, not advice",
-        "p": ["ScanABowl provides general information about pet food. The scores and comments are not veterinary advice and are no substitute for a consultation with your vet. Always consult a vet before changing the diet of a pet with a medical condition."]
+        "p": [
+          "ScanABowl provides general information about pet food. The scores and comments are not veterinary advice and are no substitute for a consultation with your vet. Always consult a vet before changing the diet of a pet with a medical condition."
+        ]
       },
       {
         "h": "Accuracy",
-        "p": ["We work hard to keep the data correct, but product recipes change and label information can be incomplete or contain errors. The score reflects the information we have. Always check the pack before you buy or feed. We do not guarantee that information is complete, current or free of errors."]
+        "p": [
+          "We work hard to keep the data correct, but product recipes change and label information can be incomplete or contain errors. The score reflects the information we have. Always check the pack before you buy or feed. We do not guarantee that information is complete, current or free of errors."
+        ]
       },
       {
         "h": "Third-party links and shops",
-        "p": ["Links to zooplus, bol.com and other sites are provided for convenience. Prices, stock and delivery are determined by the shop. Any purchase is a contract between you and the shop; ScanABowl is not a party to it."]
+        "p": [
+          "Links to zooplus, bol.com and other sites are provided for convenience. Prices, stock and delivery are determined by the shop. Any purchase is a contract between you and the shop; ScanABowl is not a party to it."
+        ]
       },
       {
         "h": "Submitted information",
-        "p": ["If you submit product information as a company, you confirm that you are authorised to do so and that it is accurate. You grant ScanABowl the right to publish and score this information. Submitting does not guarantee publication or a particular score."]
+        "p": [
+          "If you submit product information as a company, you confirm that you are authorised to do so and that it is accurate. You grant ScanABowl the right to publish and score this information. Submitting does not guarantee publication or a particular score."
+        ]
       },
       {
         "h": "Intellectual property",
-        "p": ["The design, text, scoring method and software of ScanABowl are protected. You may share links and short quotes with attribution. Bulk copying of the database is not permitted without permission."]
+        "p": [
+          "The design, text, scoring method and software of ScanABowl are protected. You may share links and short quotes with attribution. Bulk copying of the database is not permitted without permission."
+        ]
       },
       {
         "h": "Liability and governing law",
-        "p": ["To the extent permitted by law, ScanABowl is not liable for damage resulting from the use of this site or reliance on its content. Dutch law applies, and disputes are handled by the competent Dutch court."]
+        "p": [
+          "To the extent permitted by law, ScanABowl is not liable for damage resulting from the use of this site or reliance on its content. Dutch law applies, and disputes are handled by the competent Dutch court."
+        ]
       }
     ]
   },

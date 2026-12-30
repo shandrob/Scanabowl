@@ -48,9 +48,27 @@
     "showMore": "Toon nog {count}",
     "breadcrumb": "Kruimelpad"
   },
-  "type": { "dry": "Droogvoer", "wet": "Natvoer", "frozen": "Diepvries / rauw", "semi": "Halfvochtig", "other": "Overig" },
-  "stage": { "youngDog": "Puppy / junior", "youngCat": "Kitten / junior", "adult": "Volwassen", "senior": "Senior", "all": "Alle leeftijden" },
-  "category": { "complete": "Volledig voer", "complementary": "Aanvullend voer", "treat": "Snack", "supplement": "Supplement", "veterinary": "Dieetvoer (dierenarts)" },
+  "type": {
+    "dry": "Droogvoer",
+    "wet": "Natvoer",
+    "frozen": "Diepvries / rauw",
+    "semi": "Halfvochtig",
+    "other": "Overig"
+  },
+  "stage": {
+    "youngDog": "Puppy / junior",
+    "youngCat": "Kitten / junior",
+    "adult": "Volwassen",
+    "senior": "Senior",
+    "all": "Alle leeftijden"
+  },
+  "category": {
+    "complete": "Volledig voer",
+    "complementary": "Aanvullend voer",
+    "treat": "Snack",
+    "supplement": "Supplement",
+    "veterinary": "Dieetvoer (dierenarts)"
+  },
   "grade": {
     "A": "Uitstekend",
     "B": "Goed",
@@ -74,7 +92,11 @@
     "aria": "Score {score} van de 100, beoordeeld als {grade}",
     "none": "Geen score",
     "notScoredShort": "Geen score",
-    "pillars": { "nutrition": "Voedingsprofiel", "ingredients": "Kwaliteit ingrediënten", "formulation": "Schone receptuur" }
+    "pillars": {
+      "nutrition": "Voedingsprofiel",
+      "ingredients": "Kwaliteit ingrediënten",
+      "formulation": "Schone receptuur"
+    }
   },
   "allergen": {
     "beef": "Rund",
@@ -207,7 +229,42 @@
         "q": "Hoe werkt het allergiefilter?",
         "a": "Kies in het huisdierprofiel de allergenen van je dier. Voer waarin die genoemd worden, verdwijnt uit de lijst. Standaard verbergen we ook voer met vage omschrijvingen zoals “vlees en dierlijke bijproducten”, want daarin kan precies het ingrediënt zitten waar je dier op reageert."
       }
-    ]
+    ],
+    "v2": {
+      "heroLeft1": "WEET",
+      "heroLeft2": "WAT ER",
+      "heroRight1": "IN DE",
+      "heroRight2": "BAK ZIT",
+      "heroCount": "{total} voeders in de database. {scored} volledig gescoord.",
+      "ledgerTitle": "Live voorbeelden uit de database",
+      "ledgerAll": "Bekijk alle {scored} gescoorde voeders",
+      "dmWetCaption": "Natvoer · ~80% vocht",
+      "dmDryCaption": "Droogvoer · ~8% vocht",
+      "dmTitle": "Op het etiket staat 10%. In de bak is het 50%.",
+      "dmBody": "Natvoer lijkt op het blik arm aan eiwit, puur omdat het grootste deel uit water bestaat. ScanABowl rekent elk etiket om naar droge stof zodat je eerlijk vergelijkt.",
+      "dmLink": "Zo berekenen we scores",
+      "dmWetFact": "10% eiwit bij 80% vocht = **50% droge stof**.",
+      "dmDryFact": "30% eiwit bij 8% vocht = **32,6% droge stof**.",
+      "answersTitle": "Eén voer, vier antwoorden",
+      "tabNutrition": "Voedingswaarde",
+      "tabIngredients": "Ingrediënten",
+      "tabPortion": "Dagportie",
+      "tabCost": "Kosten per dag",
+      "ansNutritionHead": "Eiwit op droge stof · Score {score}/100",
+      "ansNutritionBody": "{fat} vet (droge stof) en {kcal} kcal per 100 g. Beoordeeld volgens FEDIAF-richtlijnen.",
+      "ansIngredientsHead": "Volledig doorgelicht op etiketkwaliteit",
+      "ansIngredientsBody": "Benoemde dierlijke eiwitten scoren hoger dan vage bijproducten of kunstmatige toevoegingen.",
+      "ansPortionHead": "Voorbeeld voor een volwassen kat (3,2 kg)",
+      "ansPortionBody": "Berekend op metabool gewicht, activiteit, lichaamsconditie én eventueel gemengd natvoer (ook 40 g).",
+      "ansCostHead": "Echte kosten per dag, niet per zak",
+      "ansCostBody": "Een duurdere zak met hogere voedingswaarde is per dag vaak voordeliger dan goedkope vullers.",
+      "openBreakdown": "Bekijk de volledige analyse",
+      "petBandTitle": "Hetzelfde voer. Ander dier. Andere portie.",
+      "petBandCta": "Maak je huisdierprofiel",
+      "petEx1Sub": "Volwassen kat · 3,2 kg · ondergewicht (+20%)",
+      "petEx2Sub": "Volwassen kat · 4,8 kg · gesteriliseerd · ideaal",
+      "day": "dag"
+    }
   },
   "finder": {
     "without": "Zonder",
@@ -257,7 +314,11 @@
     "emptyTitle": "Geen voeders gevonden met deze filters",
     "emptyText": "Haal een filter weg of zoek op iets anders.",
     "suggestMissing": "Kun je je voer niet vinden? Vertel het ons →",
-    "error": "De voerlijst kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw."
+    "error": "De voerlijst kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw.",
+    "colPack": "Verpakking",
+    "colFood": "Merk & voer",
+    "colScale": "Scoreschaal",
+    "colScore": "Score"
   },
   "product": {
     "legendVague": "Vaag omschreven: je ziet niet precies wat erin zit",
@@ -288,7 +349,12 @@
     "nothingBad": "Er zijn geen zwakke punten gevonden.",
     "ingredientsTitle": "Ingrediënten",
     "estimateNote": "Geschat op basis van de volgorde op het etiket en opgegeven percentages. Vers vlees bestaat voor ongeveer 70% uit water, daarom vergelijken we gedroogde en verse ingrediënten op droge-stofbasis.",
-    "group": { "animal": "Dierlijk", "fat": "Vetten & oliën", "plant": "Plantaardig", "other": "Toevoegingen & overig" },
+    "group": {
+      "animal": "Dierlijk",
+      "fat": "Vetten & oliën",
+      "plant": "Plantaardig",
+      "other": "Toevoegingen & overig"
+    },
     "originalText": "Toon de ingrediëntentekst zoals gedrukt",
     "originalLanguageNote": "Weergegeven in de taal van de verpakking.",
     "noIngredients": "De ingrediëntenlijst van dit voer is nog niet beschikbaar.",
@@ -354,7 +420,10 @@
     "calcium": "Calcium",
     "phosphorus": "Fosfor",
     "energy": "Energie",
-    "kcal": { "label": "van het etiket", "calculated": "berekend met de FEDIAF/NRC-formule" },
+    "kcal": {
+      "label": "van het etiket",
+      "calculated": "berekend met de FEDIAF/NRC-formule"
+    },
     "estimated": "geschat",
     "estimatedNote": "Niet vermeld op het etiket of berekend – er is een typische waarde voor dit soort voer gebruikt.",
     "fediafTitle": "Vergeleken met FEDIAF-minima",
@@ -564,9 +633,18 @@
     "activityLow": "Rustig",
     "activityMod": "Normaal",
     "activityHigh": "Zeer actief",
-    "activityLowHint": { "dog": "Minder dan 1 uur wandelen per dag", "cat": "Slaapt veel, alleen binnen" },
-    "activityModHint": { "dog": "1–3 uur beweging per dag", "cat": "Normaal spelen en rondlopen" },
-    "activityHighHint": { "dog": "3+ uur, sport- of werkhond", "cat": "Zeer actief, veel buiten" },
+    "activityLowHint": {
+      "dog": "Minder dan 1 uur wandelen per dag",
+      "cat": "Slaapt veel, alleen binnen"
+    },
+    "activityModHint": {
+      "dog": "1–3 uur beweging per dag",
+      "cat": "Normaal spelen en rondlopen"
+    },
+    "activityHighHint": {
+      "dog": "3+ uur, sport- of werkhond",
+      "cat": "Zeer actief, veel buiten"
+    },
     "condition": "Lichaamsconditie",
     "condUnder": "Te mager",
     "condUnderHint": "Ribben duidelijk zichtbaar",
@@ -598,7 +676,11 @@
     "previewAllergies": "Allergieën",
     "previewEmpty": "Vul een naam en gewicht in om een voorbeeld te zien.",
     "none": "Geen",
-    "stage": { "young": "Groeiend (puppy / kitten)", "adult": "Volwassen", "senior": "Senior" },
+    "stage": {
+      "young": "Groeiend (puppy / kitten)",
+      "adult": "Volwassen",
+      "senior": "Senior"
+    },
     "privacyNote": "Alleen opgeslagen in deze browser op dit apparaat. Er wordt niets naar een server gestuurd, en wij kunnen het profiel van je dier niet zien."
   },
   "blog": {
@@ -639,7 +721,9 @@
       },
       {
         "h": "1. Voedingsprofiel (35 punten)",
-        "p": ["We rekenen de analyse om naar droge stof en naar energie (kcal), zodat natvoer en droogvoer eerlijk vergeleken kunnen worden. Staat er geen energiewaarde op het etiket, dan berekenen we die met de door FEDIAF gepubliceerde formule (gebaseerd op NRC 2006). Daarna vergelijken we met de FEDIAF Nutritional Guidelines (2021):"],
+        "p": [
+          "We rekenen de analyse om naar droge stof en naar energie (kcal), zodat natvoer en droogvoer eerlijk vergeleken kunnen worden. Staat er geen energiewaarde op het etiket, dan berekenen we die met de door FEDIAF gepubliceerde formule (gebaseerd op NRC 2006). Daarna vergelijken we met de FEDIAF Nutritional Guidelines (2021):"
+        ],
         "ul": [
           "**Eiwit** – het FEDIAF-minimum voor volwassen honden is 18–21 g per 100 g droge stof (45–52 g per 1.000 kcal), voor volwassen katten 25–33 g (62,5–83 g per 1.000 kcal). Groeiende dieren hebben meer nodig. Punten stijgen boven het minimum en vlakken dan af: meer eiwit is voor een gezonde hond niet automatisch beter.",
           "**Vet** – FEDIAF-minimum 5,5 g per 100 g droge stof voor volwassen honden (8,5 g voor pups) en 9 g voor katten. Zeer veel vet wordt afgestraft, omdat het gewichtstoename bevordert en alvleesklierontsteking kan uitlokken.",
@@ -651,7 +735,9 @@
       },
       {
         "h": "2. Kwaliteit van de ingrediënten (50 punten)",
-        "p": ["Ingrediënten staan op volgorde van aflopend gewicht *zoals gemengd* – inclusief het water in vers vlees, dat ongeveer 70% van het gewicht uitmaakt. Daarom schatten we het aandeel van elk ingrediënt uit de plek in de lijst en de opgegeven percentages, en vergelijken we op droge-stofbasis. Daarom is een voer dat begint met “verse kip” niet per se vleesrijk."],
+        "p": [
+          "Ingrediënten staan op volgorde van aflopend gewicht *zoals gemengd* – inclusief het water in vers vlees, dat ongeveer 70% van het gewicht uitmaakt. Daarom schatten we het aandeel van elk ingrediënt uit de plek in de lijst en de opgegeven percentages, en vergelijken we op droge-stofbasis. Daarom is een voer dat begint met “verse kip” niet per se vleesrijk."
+        ],
         "ul": [
           "**Herkomst van het eiwit (12 punten)** – het geschatte deel van het eiwit dat uit dierlijke ingrediënten komt in plaats van uit plantaardige concentraten zoals gluten of erwteneiwit. Katten hebben een hoger aandeel nodig dan honden.",
           "**Dierlijk aandeel van de droge stof (12 punten)** – hoeveel van de receptuur zelf van dierlijke oorsprong is.",
@@ -662,7 +748,9 @@
       },
       {
         "h": "3. Schone receptuur (15 punten)",
-        "p": ["We beginnen met 15 punten en trekken af voor dingen die een huisdier niet nodig heeft:"],
+        "p": [
+          "We beginnen met 15 punten en trekken af voor dingen die een huisdier niet nodig heeft:"
+        ],
         "ul": [
           "**Toegevoegde suiker** (suiker, karamel, siroop) – geen voedingskundige noodzaak; katten kunnen zelfs geen zoetheid proeven.",
           "**Kunstmatige kleurstoffen** – ze laten het voer alleen voor de eigenaar mooier lijken.",
@@ -672,27 +760,41 @@
       },
       {
         "h": "Giftige ingrediënten",
-        "p": ["Als een ingrediënt giftig is voor de diersoort – bijvoorbeeld ui, xylitol of chocolade, rozijnen voor honden, knoflook of propyleenglycol voor katten – wordt de score begrensd op 25, wat er verder ook in de receptuur zit."]
+        "p": [
+          "Als een ingrediënt giftig is voor de diersoort – bijvoorbeeld ui, xylitol of chocolade, rozijnen voor honden, knoflook of propyleenglycol voor katten – wordt de score begrensd op 25, wat er verder ook in de receptuur zit."
+        ]
       },
       {
         "h": "Honden en katten worden verschillend beoordeeld",
-        "p": ["Katten zijn strikte vleeseters met specifieke behoeften (taurine, arachidonzuur, voorgevormd vitamine A, een hogere eiwitbehoefte), terwijl honden flexibeler zijn. Daarom verschillen de gewichten voor koolhydraten en dierlijk eiwit per diersoort. We geven geen punten voor “graanvrij” als zodanig: granen zijn voor de meeste dieren niet schadelijk en graanvrij is geen kwaliteitskeurmerk. We laten je er wel op filteren, bijvoorbeeld bij een tarweallergie."]
+        "p": [
+          "Katten zijn strikte vleeseters met specifieke behoeften (taurine, arachidonzuur, voorgevormd vitamine A, een hogere eiwitbehoefte), terwijl honden flexibeler zijn. Daarom verschillen de gewichten voor koolhydraten en dierlijk eiwit per diersoort. We geven geen punten voor “graanvrij” als zodanig: granen zijn voor de meeste dieren niet schadelijk en graanvrij is geen kwaliteitskeurmerk. We laten je er wel op filteren, bijvoorbeeld bij een tarweallergie."
+        ]
       },
       {
         "h": "Wat geen score krijgt",
-        "p": ["Dieetvoer van de dierenarts, snacks, supplementen en aanvullend voer krijgen geen score. Hun doel is anders, dus een algemene score zou misleiden. Voer zonder ingrediëntenlijst kan niet beoordeeld worden. Ontbreekt de analyse, dan is het voedingsdeel een voorzichtige schatting en tonen we een lagere betrouwbaarheid."]
+        "p": [
+          "Dieetvoer van de dierenarts, snacks, supplementen en aanvullend voer krijgen geen score. Hun doel is anders, dus een algemene score zou misleiden. Voer zonder ingrediëntenlijst kan niet beoordeeld worden. Ontbreekt de analyse, dan is het voedingsdeel een voorzichtige schatting en tonen we een lagere betrouwbaarheid."
+        ]
       },
       {
         "h": "Het profiel van je huisdier",
-        "p": ["De basisscore verandert nooit. In het huisdierprofiel voegen we een persoonlijke match toe van hooguit enkele punten omhoog of omlaag, voor wat het etiket niet kan weten: levensfase (groeivoer voor een volwassen dier, of andersom), een gewichtsdoel, hondengrootte, urineproblemen bij katten en een gevoelige maag. De dagelijkse calorieën volgen de FEDIAF-energietabellen (bijvoorbeeld 110 kcal per kg^0,75 voor een gemiddelde volwassen hond en 75 kcal per kg^0,67 voor een gesteriliseerde binnenkat)."]
+        "p": [
+          "De basisscore verandert nooit. In het huisdierprofiel voegen we een persoonlijke match toe van hooguit enkele punten omhoog of omlaag, voor wat het etiket niet kan weten: levensfase (groeivoer voor een volwassen dier, of andersom), een gewichtsdoel, hondengrootte, urineproblemen bij katten en een gevoelige maag. De dagelijkse calorieën volgen de FEDIAF-energietabellen (bijvoorbeeld 110 kcal per kg^0,75 voor een gemiddelde volwassen hond en 75 kcal per kg^0,67 voor een gesteriliseerde binnenkat)."
+        ]
       },
       {
         "h": "Allergieën",
-        "p": ["In het huisdierprofiel kies je de ingrediënten waar je dier op reageert. We herkennen ze allemaal in de Nederlandse, Engelse, Duitse en Franse formulering op etiketten. Voer waarin een allergeen bij naam genoemd wordt, wordt altijd verborgen. Vage omschrijvingen zoals “vlees en dierlijke bijproducten”, “granen” of “gevogelte” kunnen het bevatten, dus bij de standaardinstelling worden ook die voeders verborgen. Vetten en oliën van dat dier, zoals kippenvet, tellen ook mee, omdat ze sporen eiwit kunnen bevatten.", "De meest voorkomende voedselallergenen zijn bij honden rund, zuivel, kip en tarwe, en bij katten rund, vis en kip (Mueller et al., 2016). Een voedselallergie kan alleen met een eliminatiedieet samen met je dierenarts worden vastgesteld."]
+        "p": [
+          "In het huisdierprofiel kies je de ingrediënten waar je dier op reageert. We herkennen ze allemaal in de Nederlandse, Engelse, Duitse en Franse formulering op etiketten. Voer waarin een allergeen bij naam genoemd wordt, wordt altijd verborgen. Vage omschrijvingen zoals “vlees en dierlijke bijproducten”, “granen” of “gevogelte” kunnen het bevatten, dus bij de standaardinstelling worden ook die voeders verborgen. Vetten en oliën van dat dier, zoals kippenvet, tellen ook mee, omdat ze sporen eiwit kunnen bevatten.",
+          "De meest voorkomende voedselallergenen zijn bij honden rund, zuivel, kip en tarwe, en bij katten rund, vis en kip (Mueller et al., 2016). Een voedselallergie kan alleen met een eliminatiedieet samen met je dierenarts worden vastgesteld."
+        ]
       },
       {
         "h": "Gegevens, onafhankelijkheid en fouten",
-        "p": ["Productgegevens komen uit openbare productinformatie en van fabrikanten die hun producten indienen. We controleren inzendingen altijd voordat ze gepubliceerd worden, en dezelfde formule geldt voor elk voer – geen enkel merk kan zijn score beïnvloeden.", "Een fout gezien? Gebruik de link “Meld een correctie” op de productpagina. We herstellen fouten snel."]
+        "p": [
+          "Productgegevens komen uit openbare productinformatie en van fabrikanten die hun producten indienen. We controleren inzendingen altijd voordat ze gepubliceerd worden, en dezelfde formule geldt voor elk voer – geen enkel merk kan zijn score beïnvloeden.",
+          "Een fout gezien? Gebruik de link “Meld een correctie” op de productpagina. We herstellen fouten snel."
+        ]
       }
     ],
     "refsTitle": "Wetenschappelijke bronnen",
@@ -797,7 +899,10 @@
     "errorTitle": "We konden je bericht niet versturen",
     "errorText": "Er ging iets mis aan onze kant. Je kunt ons nog steeds per e-mail bereiken:",
     "errorMail": "Mail naar {email}",
-    "err": { "required": "Dit veld is verplicht.", "invalid": "Deze waarde is niet geldig." }
+    "err": {
+      "required": "Dit veld is verplicht.",
+      "invalid": "Deze waarde is niet geldig."
+    }
   },
   "contact": {
     "metaTitle": "Contact",
@@ -824,11 +929,15 @@
       },
       {
         "h": "Hoe we gefinancierd worden",
-        "p": ["ScanABowl is een onafhankelijk project en is volledig gratis te gebruiken. Merken kunnen niet betalen voor een hogere score of plaatsing."]
+        "p": [
+          "ScanABowl is een onafhankelijk project en is volledig gratis te gebruiken. Merken kunnen niet betalen voor een hogere score of plaatsing."
+        ]
       },
       {
         "h": "Doe mee",
-        "p": ["Ontbreekt het voer van je huisdier? [Stel het voor](/{lang}/suggest). Maak je zelf dierenvoer? [Voeg je producten toe](/{lang}/brands). Een fout gevonden? Laat het ons weten via de [contactpagina](/{lang}/contact)."]
+        "p": [
+          "Ontbreekt het voer van je huisdier? [Stel het voor](/{lang}/suggest). Maak je zelf dierenvoer? [Voeg je producten toe](/{lang}/brands). Een fout gevonden? Laat het ons weten via de [contactpagina](/{lang}/contact)."
+        ]
       }
     ]
   },
@@ -845,15 +954,23 @@
     "sections": [
       {
         "h": "Het profiel van je huisdier",
-        "p": ["Het profiel van je huisdier (naam, leeftijd, gewicht, allergieën) wordt alleen in je browser (local storage) op je eigen apparaat opgeslagen. Het wordt nooit naar onze servers gestuurd, dus wij kunnen het niet zien. Als je je browsergegevens wist, verdwijnt het."]
+        "p": [
+          "Het profiel van je huisdier (naam, leeftijd, gewicht, allergieën) wordt alleen in je browser (local storage) op je eigen apparaat opgeslagen. Het wordt nooit naar onze servers gestuurd, dus wij kunnen het niet zien. Als je je browsergegevens wist, verdwijnt het."
+        ]
       },
       {
         "h": "Formulieren",
-        "p": ["Als je een voorstel, correctie, contactbericht of merkinzending verstuurt, ontvangen we de gegevens die je invult (inclusief je e-mailadres, als je die opgeeft). We gebruiken die alleen om je inzending te beoordelen en je te antwoorden. Productinformatie die je indient kan na onze controle op de site gepubliceerd worden; persoonsgegevens niet.", "Foto's die je meestuurt, komen als bijlage in onze e-mail terecht. We gebruiken ze om de productgegevens over te nemen. De foto van de voorkant publiceren we alleen als productfoto als je daar toestemming voor geeft. Fotografeer alleen de verpakking, geen personen."]
+        "p": [
+          "Als je een voorstel, correctie, contactbericht of merkinzending verstuurt, ontvangen we de gegevens die je invult (inclusief je e-mailadres, als je die opgeeft). We gebruiken die alleen om je inzending te beoordelen en je te antwoorden. Productinformatie die je indient kan na onze controle op de site gepubliceerd worden; persoonsgegevens niet.",
+          "Foto's die je meestuurt, komen als bijlage in onze e-mail terecht. We gebruiken ze om de productgegevens over te nemen. De foto van de voorkant publiceren we alleen als productfoto als je daar toestemming voor geeft. Fotografeer alleen de verpakking, geen personen."
+        ]
       },
       {
         "h": "Cookies en tracking",
-        "p": ["We gebruiken geen advertentie- of trackingcookies. We slaan één klein functioneel cookie op (je gekozen taal, een jaar lang) en local-storage-items voor je huisdierprofiel en je vergelijkingslijst. Omdat deze strikt functioneel zijn, is geen cookiebanner nodig.", "Om te zien welke pagina's bezocht worden en welk voer mensen zoeken maar niet vinden, gebruiken we **Vercel Web Analytics**. Dat werkt zonder cookies en koppelt niets aan jou als persoon: bezoekers worden alleen geteld met een anonieme code die na 24 uur wordt weggegooid. We zien totalen, zoals het aantal bezoeken per pagina, het land en de regio, de browser en het soort apparaat. Zoekopdrachten slaan we niet op, behalve zoekwoorden en barcodes die niets opleverden: zo weten we welk voer we moeten toevoegen."]
+        "p": [
+          "We gebruiken geen advertentie- of trackingcookies. We slaan één klein functioneel cookie op (je gekozen taal, een jaar lang) en local-storage-items voor je huisdierprofiel en je vergelijkingslijst. Omdat deze strikt functioneel zijn, is geen cookiebanner nodig.",
+          "Om te zien welke pagina's bezocht worden en welk voer mensen zoeken maar niet vinden, gebruiken we **Vercel Web Analytics**. Dat werkt zonder cookies en koppelt niets aan jou als persoon: bezoekers worden alleen geteld met een anonieme code die na 24 uur wordt weggegooid. We zien totalen, zoals het aantal bezoeken per pagina, het land en de regio, de browser en het soort apparaat. Zoekopdrachten slaan we niet op, behalve zoekwoorden en barcodes die niets opleverden: zo weten we welk voer we moeten toevoegen."
+        ]
       },
       {
         "h": "Dienstverleners",
@@ -868,11 +985,15 @@
       },
       {
         "h": "Bewaartermijn",
-        "p": ["We bewaren berichten alleen zolang nodig is om ze af te handelen, en niet langer dan twee jaar, tenzij de wet anders vereist."]
+        "p": [
+          "We bewaren berichten alleen zolang nodig is om ze af te handelen, en niet langer dan twee jaar, tenzij de wet anders vereist."
+        ]
       },
       {
         "h": "Jouw rechten",
-        "p": ["Op grond van de AVG kun je ons vragen om inzage in, correctie of verwijdering van je persoonsgegevens, en bezwaar maken tegen het gebruik ervan. Mail ons op het onderstaande adres. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens."]
+        "p": [
+          "Op grond van de AVG kun je ons vragen om inzage in, correctie of verwijdering van je persoonsgegevens, en bezwaar maken tegen het gebruik ervan. Mail ons op het onderstaande adres. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens."
+        ]
       }
     ]
   },
@@ -884,27 +1005,39 @@
     "sections": [
       {
         "h": "Informatie, geen advies",
-        "p": ["ScanABowl geeft algemene informatie over dierenvoer. De scores en toelichtingen zijn geen diergeneeskundig advies en vervangen geen bezoek aan je dierenarts. Raadpleeg altijd een dierenarts voordat je het voer van een dier met een medische aandoening wijzigt."]
+        "p": [
+          "ScanABowl geeft algemene informatie over dierenvoer. De scores en toelichtingen zijn geen diergeneeskundig advies en vervangen geen bezoek aan je dierenarts. Raadpleeg altijd een dierenarts voordat je het voer van een dier met een medische aandoening wijzigt."
+        ]
       },
       {
         "h": "Juistheid",
-        "p": ["We doen ons best om de gegevens correct te houden, maar recepturen veranderen en etiketinformatie kan onvolledig zijn of fouten bevatten. De score weerspiegelt de informatie die wij hebben. Controleer altijd de verpakking voordat je koopt of voert. We garanderen niet dat informatie volledig, actueel of foutloos is."]
+        "p": [
+          "We doen ons best om de gegevens correct te houden, maar recepturen veranderen en etiketinformatie kan onvolledig zijn of fouten bevatten. De score weerspiegelt de informatie die wij hebben. Controleer altijd de verpakking voordat je koopt of voert. We garanderen niet dat informatie volledig, actueel of foutloos is."
+        ]
       },
       {
         "h": "Links naar derden en winkels",
-        "p": ["Links naar zooplus, bol.com en andere sites staan er voor het gemak. Prijzen, voorraad en levering worden door de winkel bepaald. Elke aankoop is een overeenkomst tussen jou en de winkel; ScanABowl is daarbij geen partij."]
+        "p": [
+          "Links naar zooplus, bol.com en andere sites staan er voor het gemak. Prijzen, voorraad en levering worden door de winkel bepaald. Elke aankoop is een overeenkomst tussen jou en de winkel; ScanABowl is daarbij geen partij."
+        ]
       },
       {
         "h": "Ingezonden informatie",
-        "p": ["Als je als bedrijf productinformatie indient, bevestig je dat je daartoe bevoegd bent en dat zij juist is. Je geeft ScanABowl het recht deze informatie te publiceren en te beoordelen. Indienen geeft geen garantie op publicatie of een bepaalde score."]
+        "p": [
+          "Als je als bedrijf productinformatie indient, bevestig je dat je daartoe bevoegd bent en dat zij juist is. Je geeft ScanABowl het recht deze informatie te publiceren en te beoordelen. Indienen geeft geen garantie op publicatie of een bepaalde score."
+        ]
       },
       {
         "h": "Intellectueel eigendom",
-        "p": ["Het ontwerp, de teksten, de scoremethode en de software van ScanABowl zijn beschermd. Je mag links en korte citaten delen met bronvermelding. Massaal kopiëren van de database is niet toegestaan zonder toestemming."]
+        "p": [
+          "Het ontwerp, de teksten, de scoremethode en de software van ScanABowl zijn beschermd. Je mag links en korte citaten delen met bronvermelding. Massaal kopiëren van de database is niet toegestaan zonder toestemming."
+        ]
       },
       {
         "h": "Aansprakelijkheid en toepasselijk recht",
-        "p": ["Voor zover de wet dat toestaat, is ScanABowl niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site of het vertrouwen op de inhoud. Nederlands recht is van toepassing en geschillen worden voorgelegd aan de bevoegde Nederlandse rechter."]
+        "p": [
+          "Voor zover de wet dat toestaat, is ScanABowl niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze site of het vertrouwen op de inhoud. Nederlands recht is van toepassing en geschillen worden voorgelegd aan de bevoegde Nederlandse rechter."
+        ]
       }
     ]
   },

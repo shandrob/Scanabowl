@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { GRADE_STYLE } from "@/components/ui/grade";
 import { IconAlert, IconCheck, IconInfo, IconX } from "@/components/ui/Icons";
-import { ScoreRing } from "@/components/ui/ScoreRing";
+import { ScoreRuler, scoreColorHex } from "@/components/ui/ScoreBlock";
 import type { ProductDetail } from "@/lib/data/types";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import type { TFunction } from "@/lib/i18n/t";
@@ -53,27 +53,42 @@ export function ScorePanel({ p, t, lang, rank }: { p: ProductDetail; t: TFunctio
   // advice that does not change the score (e.g. "give a dry-fed cat enough to drink")
   const tips = p.flags.filter((f) => f.severity === "info" && f.code !== "values_estimated");
   return (
-    <section aria-labelledby="score-h" className="rounded-2xl border border-line bg-paper p-6 shadow-card sm:p-8">
-      <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-        <ScoreRing score={p.score} grade={p.grade} size={128} animate label={scoreAria(t, p.score, p.grade)} />
-        <div className="min-w-0 flex-1">
-          <h2 id="score-h" className="font-sans text-xs font-semibold text-ink-soft">{t("product.scoreTitle")}</h2>
-          <p className={`mt-1 font-display text-3xl font-semibold tracking-tight ${g.text}`}>{gradeLabel(t, p.grade)}</p>
-          <p className="mt-1 text-sm text-ink-soft">{t(`grade.desc.${p.grade}`)}</p>
+    <section aria-labelledby="score-h" className="border-t-[1.5px] border-rule pt-7">
+      <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex items-baseline gap-4">
+          <span
+            role="img"
+            aria-label={scoreAria(t, p.score, p.grade)}
+            style={{ color: scoreColorHex(p.score) }}
+            className="font-display text-[88px] font-bold leading-[0.86] tracking-[-0.05em] tabular-nums sm:text-[116px]"
+          >
+            {p.score}
+          </span>
+          <div>
+            <h2 id="score-h" className="font-sans text-xs font-semibold uppercase tracking-wider text-ink-faint">{t("product.scoreTitle")}</h2>
+            <p className={`mt-0.5 font-display text-2xl font-bold tracking-tight ${g.text}`}>{gradeLabel(t, p.grade)}</p>
+            <p className="mt-0.5 text-sm text-ink-soft">{t(`grade.desc.${p.grade}`)}</p>
+          </div>
+        </div>
+
+        <div className="text-sm sm:text-right">
           {rank && (
-            // dry food is ranked among dry food, wet among wet: the list a buyer actually chooses from
-            <p className="mt-2 font-sans text-xs font-semibold text-brand-deep">
+            <p className="font-sans text-xs font-semibold text-brand-deep">
               <Link href={`${localePath(lang, "/foods")}?species=${p.species}&type=${p.foodType}`} prefetch={false} className="hover:underline">
                 {t("product.rankInType", { rank: rank.rank, total: rank.total.toLocaleString(lang), type: foodTypeLabel(t, p.foodType), species: speciesLabel(t, p.species, true) })}
               </Link>
             </p>
           )}
-          <p className="mt-2 inline-flex items-center gap-1.5 font-sans text-xs text-ink-faint">
+          <p className="mt-1 inline-flex items-center gap-1.5 font-sans text-xs text-ink-faint">
             <IconInfo className="h-3.5 w-3.5" />
             {t(`confidence.${p.confidence}`)} ·{" "}
             <Link href={localePath(lang, "/how-we-score")} className="underline hover:text-ink">{t("product.howCalculated")}</Link>
           </p>
         </div>
+      </div>
+
+      <div className="mt-5">
+        <ScoreRuler score={p.score} />
       </div>
 
       {hazards.length > 0 && (

@@ -7,11 +7,11 @@ import { SITE } from "@/lib/site";
 export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
   const col = (title: string, links: Array<[string, string]>) => (
     <div>
-      <h2 className="font-sans text-sm font-semibold text-brand-deep">{title}</h2>
-      <ul className="mt-3 space-y-2 text-[0.95rem]">
+      <h2 className="font-display text-sm font-bold text-ink">{title}</h2>
+      <ul className="mt-4 space-y-2.5 text-[15px]">
         {links.map(([href, label]) => (
           <li key={href}>
-            <Link href={localePath(lang, href)} className="text-ink-soft transition-colors hover:text-brand-deep hover:underline">
+            <Link href={localePath(lang, href)} className="text-ink-soft transition-colors hover:text-ink hover:underline">
               {label}
             </Link>
           </li>
@@ -20,15 +20,15 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
     </div>
   );
   return (
-    <footer className="mt-20 border-t border-line bg-paper">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <footer className="mt-24 overflow-hidden border-t border-line bg-cream">
+      <div className="mx-auto max-w-[1440px] px-4 pt-16 sm:px-6 lg:px-14">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Link href={localePath(lang)} className="flex items-center gap-2.5">
-              <Image src="/logo.png" alt="" width={32} height={32} className="rounded-lg border border-line" />
-              <span className="font-display text-lg font-semibold tracking-tight text-brand-deep">ScanABowl</span>
+              <Image src="/logo.png" alt="" width={32} height={32} className="rounded" />
+              <span className="font-display text-lg font-extrabold tracking-[-0.02em] text-brand-deep">ScanABowl</span>
             </Link>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-soft">{t("footer.blurb")}</p>
+            <p className="mt-3.5 max-w-sm text-[15px] leading-relaxed text-ink-soft">{t("footer.blurb")}</p>
           </div>
           {col(t("footer.explore"), [
             ["/foods", t("nav.foods")],
@@ -54,7 +54,7 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
             ["/affiliate", t("nav.affiliate")],
           ])}
         </div>
-        <div className="mt-10 border-t border-line pt-6 text-xs leading-relaxed text-ink-faint">
+        <div className="mt-12 border-t border-line pt-6 text-xs leading-relaxed text-ink-faint">
           <p>{t("footer.disclaimer")}</p>
           <p className="mt-2">
             {t("footer.photos").split("{source}")[0]}
@@ -67,6 +67,12 @@ export function Footer({ lang, t }: { lang: Locale; t: TFunction }) {
             {SITE.company.kvk ? ` · KvK ${SITE.company.kvk}` : ""}
             {SITE.company.vat ? ` · ${t("footer.vat")} ${SITE.company.vat}` : ""}
           </p>
+        </div>
+        <div
+          aria-hidden="true"
+          className="pointer-events-none mt-8 select-none font-display text-[clamp(4.4rem,16.8vw,15.2rem)] font-extrabold leading-[0.78] tracking-[-0.045em] text-brand-deep -mb-4 sm:-mb-8 lg:-mb-10"
+        >
+          ScanABowl
         </div>
       </div>
     </footer>
